@@ -37,6 +37,15 @@ on:
         description: "Busca de música no Openverse, em inglês (ex.: ambient choir). Vazio = sem música"
         required: false
         default: ""
+      fonte:
+        description: "Fonte das imagens/vídeos"
+        required: false
+        default: "pixabay"
+        type: choice
+        options:
+          - pixabay
+          - commons
+          - openverse
       video_pct:
         description: "% de clipes em vídeo real do Pixabay (100 = imagens só se faltarem vídeos)"
         required: false
@@ -77,18 +86,19 @@ jobs:
       - name: Garantir ffmpeg
         run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
 
-      - name: Baixar vídeos reais do Pixabay
+      - name: Baixar imagens e vídeos
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           ASPECT: ${{ inputs.aspect }}
           CLIP: ${{ inputs.clip_seconds }}
           RATE: ${{ inputs.rate }}
           VIDEO_PCT: ${{ inputs.video_pct }}
+          FONTE: ${{ inputs.fonte }}
         run: |
           pip install requests
           python scripts/fetch_media.py \
             --text work/texto.txt --terms work/temas.txt \
-            --aspect "$ASPECT" --clip "$CLIP" --rate "$RATE" --video-pct "$VIDEO_PCT" \
+            --aspect "$ASPECT" --clip "$CLIP" --rate "$RATE" --video-pct "$VIDEO_PCT" --source "$FONTE" \
             --out work/img --materials work/materials.txt --credits work/credits.txt
 
       - name: Música do Openverse (se pedido)

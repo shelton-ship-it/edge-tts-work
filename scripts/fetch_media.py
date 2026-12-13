@@ -5,10 +5,13 @@ import itertools
 import math
 import os
 import re
+import subprocess
 import sys
 import time
 
 import requests
+
+import sources
 
 DEFAULT_TERMS = [
     "angel light sky", "star night desert", "shepherd sheep sunset",
@@ -107,13 +110,14 @@ def main():
     ap.add_argument("--clip", type=float, default=10)
     ap.add_argument("--rate", type=float, default=0.95)
     ap.add_argument("--video-pct", type=int, default=100, help="% de clipes que são vídeo (0-100)")
+    ap.add_argument("--source", default="pixabay", choices=["pixabay", "commons", "openverse"])
     ap.add_argument("--out", required=True)
     ap.add_argument("--materials", required=True)
     ap.add_argument("--credits", required=True)
     args = ap.parse_args()
 
     key = os.environ.get("PIXABAY_API_KEY", "").strip()
-    if not key:
+    if not key and args.source == "pixabay":
         sys.exit("PIXABAY_API_KEY em falta (Settings > Secrets > Actions).")
 
     with open(args.text, encoding="utf-8") as f:
@@ -149,7 +153,53 @@ def main():
             return True
         return False
 
+    def add_free(kind, term, item):
+        """Commons/Openverse: baixa; os vídeos são convertidos para mp4."""
+        dest = os.path.abspath(os.path.join(args.out, f"{len(files) + 1:03d}_{slug(term)}.{item['ext']}"))
+        raw = dest + ".src" if kind == "vid" else dest
+        time.sleep(1)
+        if not download(item["url"], raw):
+            return False
+        if kind == "vid":
+            ok = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-t", "20", "-an",
+                                 "-vf", "scale='min(1920,iw)':-2,fps=30", "-c:v", "libx264",
+                                 "-preset", "veryfast", "-pix_fmt", "yuv420p", dest]).returncode == 0
+            os.remove(raw)
+            if not ok:
+                return False
+        seen.add((kind, item["id"]))
+        files.append(dest)
+        credits.append(f"{os.path.basename(dest)}\t{kind}\t{item['user']}\t{item['lic']}\t{item['page']}")
+        return True
+
     for term, share in zip(terms, shares):
+        source, query = args.source, term
+        prefix, sep, rest = term.partition(":")  # ex.: "commons: Nossa Senhora Aparecida"
+        if sep and prefix.strip().lower() in ("pixabay", "commons", "openverse"):
+            source, query = prefix.strip().lower(), rest.strip()
+        if source != "pixabay":
+            got = {"vid": 0, "img": 0}
+            try:
+                for kind, want in (("vid", round(share * pct / 100)), ("img", share)):
+                    if kind == "vid" and (source != "commons" or not want):
+                        continue
+                    want = want if kind == "vid" else share - got["vid"]
+                    found = sources.commons(query, kind == "vid") if source == "commons" else sources.openverse(query)
+                    for item in found:
+                        if got[kind] >= want:
+                            break
+                        if (kind, item["id"]) not in seen and add_free(kind, query, item):
+                            got[kind] += 1
+            except Exception as e:  # noqa: BLE001
+                print(f"[{query}] erro em {source}: {e}", file=sys.stderr)
+            print(f"[{source}: {query}] {got['img']} imagens + {got['vid']} vídeos")
+            if not sum(got.values()):
+                print(f"::warning::Sem resultados em {source} para '{query}'.")
+            continue
+        if not key:
+            print(f"::warning::'{query}' precisa de PIXABAY_API_KEY.")
+            continue
+        term = query
         n_vid = round(share * pct / 100)
         n_img = share - n_vid
         imgs, vids = [], []
@@ -199,7 +249,7 @@ def main():
     with open(args.materials, "w", encoding="utf-8") as f:
         f.write(",".join(seq))
     with open(args.credits, "w", encoding="utf-8") as f:
-        f.write("Imagens e vídeos: Pixabay (https://pixabay.com)\n\n" + "\n".join(credits) + "\n")
+        f.write("Imagens e vídeos (CC BY / BY-SA exigem crédito na descrição do vídeo):\n\n" + "\n".join(credits) + "\n")
     print(f"{len(files)} ficheiros únicos, {len(seq)} na sequência final")
 
 

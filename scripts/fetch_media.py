@@ -123,14 +123,20 @@ def main():
     # vídeos curtos podem durar menos que o clip: margem de 15 %
     needed = min(400, math.ceil(est_seconds / args.clip * 1.15) + 6)
     terms = read_lines(args.terms) or DEFAULT_TERMS
-    per_term = max(1, math.ceil(needed / len(terms)))
+    # reparte a narração por TODOS os termos, na ordem; a margem fica no último
+    slots = max(1, math.ceil(est_seconds / args.clip))
+    if len(terms) > slots:
+        print(f"::warning::{len(terms)} termos para ~{slots} clipes: alguns ficam de fora.")
+        step = len(terms) / slots
+        terms = [terms[int((i + 0.5) * step)] for i in range(slots)]
+    base, extra = divmod(slots, len(terms))
+    shares = [base + (1 if i < extra else 0) for i in range(len(terms))]
+    shares[-1] += max(0, needed - slots)
     pct = max(0, min(100, args.video_pct))
-    n_vid = round(per_term * pct / 100)
-    n_img = per_term - n_vid
     vertical = args.aspect == "9:16"
     orientation = "vertical" if vertical else "horizontal"
     os.makedirs(args.out, exist_ok=True)
-    print(f"~{est_seconds:.0f}s -> {needed} clipes, {len(terms)} termos, por termo: {n_img} imagens + {n_vid} vídeos")
+    print(f"~{est_seconds:.0f}s -> {slots} clipes na narração (+{needed - slots} de reserva), {len(terms)} termos")
 
     seen, files, credits = set(), [], []
 
@@ -143,7 +149,9 @@ def main():
             return True
         return False
 
-    for term in terms:
+    for term, share in zip(terms, shares):
+        n_vid = round(share * pct / 100)
+        n_img = share - n_vid
         imgs, vids = [], []
         try:
             if n_vid:

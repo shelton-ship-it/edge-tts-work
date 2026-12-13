@@ -1,0 +1,165 @@
+name: VIDEO
+
+run-name: "VIDEO ${{ inputs.aspect }} ${{ inputs.voice }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "Texto da narração"
+        required: true
+      voice:
+        description: "Voz"
+        required: true
+        default: "pt-BR-AntonioNeural"
+        type: choice
+        options:
+          - pt-BR-AntonioNeural
+          - pt-BR-FranciscaNeural
+      aspect:
+        description: "Formato"
+        required: true
+        default: "16:9"
+        type: choice
+        options:
+          - "16:9"
+          - "9:16"
+          - "1:1"
+      temas:
+        description: "Termos de busca no Pixabay, um por linha, na ordem da narração (vazio = lista padrão)"
+        required: false
+        default: ""
+      bgm:
+        description: "Ficheiro de música na pasta bgm/ (tem prioridade sobre a busca no Openverse)"
+        required: false
+        default: ""
+      bgm_busca:
+        description: "Busca de música no Openverse, em inglês (ex.: ambient choir). Vazio = sem música"
+        required: false
+        default: ""
+      video_pct:
+        description: "% de clipes em vídeo real do Pixabay (100 = imagens só se faltarem vídeos)"
+        required: false
+        default: "100"
+      clip_seconds:
+        description: "Segundos por clipe"
+        required: false
+        default: "10"
+      rate:
+        description: "Velocidade da voz (1.0 = normal)"
+        required: false
+        default: "0.95"
+
+env:
+  MPT_SHA: d2a6c3d8c96a98626b860bdf322c05ac0c416ab7
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Preparar entradas
+        env:
+          TEXT: ${{ inputs.text }}
+          TEMAS: ${{ inputs.temas }}
+        run: |
+          mkdir -p work/img
+          printf '%s' "$TEXT" > work/texto.txt
+          printf '%s' "$TEMAS" > work/temas.txt
+          echo "Caracteres: $(wc -m < work/texto.txt)"
+
+      - name: Garantir ffmpeg
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
+      - name: Baixar vídeos reais do Pixabay
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          ASPECT: ${{ inputs.aspect }}
+          CLIP: ${{ inputs.clip_seconds }}
+          RATE: ${{ inputs.rate }}
+          VIDEO_PCT: ${{ inputs.video_pct }}
+        run: |
+          pip install requests
+          python scripts/fetch_media.py \
+            --text work/texto.txt --terms work/temas.txt \
+            --aspect "$ASPECT" --clip "$CLIP" --rate "$RATE" --video-pct "$VIDEO_PCT" \
+            --out work/img --materials work/materials.txt --credits work/credits.txt
+
+      - name: Música do Openverse (se pedido)
+        if: ${{ inputs.bgm == '' && inputs.bgm_busca != '' }}
+        env:
+          BUSCA: ${{ inputs.bgm_busca }}
+        run: |
+          python scripts/fetch_music.py --query "$BUSCA" --out work/bgm.mp3 --credits work/credits.txt
+
+      - name: Instalar MoneyPrinterTurbo (versão fixa)
+        run: |
+          git init mpt
+          cd mpt
+          git remote add origin https://github.com/harry0703/MoneyPrinterTurbo
+          git fetch --depth 1 origin "$MPT_SHA"
+          git checkout FETCH_HEAD
+          pip install -r requirements.txt
+          cp config.example.toml config.toml
+          # fonte das legendas (Lora Itálico); se falhar, usa a fonte padrão
+          curl -fsSL -o resource/fonts/Lora-Italic.ttf \
+            "https://github.com/google/fonts/raw/main/ofl/lora/Lora-Italic%5Bwght%5D.ttf" \
+            || echo "Lora indisponível, a usar fonte padrão"
+
+      - name: Gerar vídeo (MoneyPrinterTurbo)
+        env:
+          VOICE: ${{ inputs.voice }}
+          ASPECT: ${{ inputs.aspect }}
+          CLIP: ${{ inputs.clip_seconds }}
+          RATE: ${{ inputs.rate }}
+        working-directory: mpt
+        run: |
+          FONT_ARGS=""
+          if [ -f resource/fonts/Lora-Italic.ttf ]; then FONT_ARGS="--font-name Lora-Italic.ttf"; fi
+          python cli.py \
+            --video-script "$(cat ../work/texto.txt)" \
+            --video-terms "maria,nazareth,faith" \
+            --video-source local \
+            --video-materials "$(cat ../work/materials.txt)" \
+            --video-aspect "$ASPECT" \
+            --video-concat-mode sequential \
+            --video-fit-mode cover \
+            --image-motion zoom \
+            --video-transition-mode fade-in \
+            --video-clip-duration "$CLIP" \
+            --voice-name "$VOICE" \
+            --voice-rate "$RATE" \
+            --bgm-type none \
+            --subtitle-enabled \
+            --subtitle-position bottom \
+            --subtitle-display-mode sentence \
+            --text-fore-color "#F5E9C8" \
+            --stroke-color "#000000" \
+            --stroke-width 2 \
+            --font-size 54 \
+            $FONT_ARGS
+          find storage/tasks -name 'final-*.mp4' | head -1 > ../work/final_path.txt
+          test -s ../work/final_path.txt
+
+      - name: Pós-processamento (áudio e imagem)
+        env:
+          BGM: ${{ inputs.bgm }}
+        run: |
+          FINAL="mpt/$(cat work/final_path.txt)"
+          BGM_PATH=""
+          if [ -n "$BGM" ]; then BGM_PATH="bgm/$BGM"; elif [ -f work/bgm.mp3 ]; then BGM_PATH="work/bgm.mp3"; fi
+          bash scripts/post.sh "$FINAL" "$BGM_PATH" work/video-final.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_id }}
+          path: |
+            work/video-final.mp4
+            work/credits.txt
+          retention-days: 1

@@ -1,0 +1,42 @@
+name: TTS
+
+run-name: "TTS ${{ inputs.voice }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "Texto a converter"
+        required: true
+      voice:
+        description: "Voz"
+        required: true
+        default: "pt-BR-AntonioNeural"
+        type: choice
+        options:
+          - pt-BR-AntonioNeural
+          - pt-BR-FranciscaNeural
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install edge-tts
+
+      - name: Gerar áudio
+        env:
+          TEXT: ${{ inputs.text }}
+          VOICE: ${{ inputs.voice }}
+        run: |
+          printf '%s' "$TEXT" > texto.txt
+          edge-tts --file texto.txt --voice "$VOICE" --write-media audio.mp3
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-${{ github.run_id }}
+          path: audio.mp3
+          retention-days: 1

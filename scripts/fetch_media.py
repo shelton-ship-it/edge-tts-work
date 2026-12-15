@@ -173,15 +173,17 @@ def main():
         return True
 
     for term, share in zip(terms, shares):
-        source, query = args.source, term
+        source, query, vids_ok = args.source, term, False
         prefix, sep, rest = term.partition(":")  # ex.: "commons: Nossa Senhora Aparecida"
-        if sep and prefix.strip().lower() in ("pixabay", "commons", "openverse"):
+        if sep and prefix.strip().lower() in ("pixabay", "commons", "commonsvideo", "openverse"):
             source, query = prefix.strip().lower(), rest.strip()
+            if source == "commonsvideo":  # vídeos do Commons só quando pedidos assim
+                source, vids_ok = "commons", True
         if source != "pixabay":
             got = {"vid": 0, "img": 0}
             try:
                 for kind, want in (("vid", round(share * pct / 100)), ("img", share)):
-                    if kind == "vid" and (source != "commons" or not want):
+                    if kind == "vid" and (not vids_ok or not want):
                         continue
                     want = want if kind == "vid" else share - got["vid"]
                     found = sources.commons(query, kind == "vid") if source == "commons" else sources.openverse(query)

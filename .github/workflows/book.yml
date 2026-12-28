@@ -1,0 +1,58 @@
+name: BOOK
+
+on:
+  workflow_dispatch:
+    inputs:
+      livro:
+        description: "Nome do arquivo em books/ (sem .json)"
+        required: true
+        default: "guia-confissao"
+      imagens:
+        description: "Buscar pinturas no Wikimedia Commons (domínio público)"
+        required: false
+        default: true
+        type: boolean
+
+jobs:
+  book:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      LIVRO: ${{ inputs.livro }}
+      IMAGENS: ${{ inputs.imagens }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validar nome do livro
+        run: |
+          echo "$LIVRO" | grep -Eq '^[a-z0-9-]+$' || { echo "Nome inválido"; exit 1; }
+          test -f "books/$LIVRO.json" || { echo "books/$LIVRO.json não existe"; exit 1; }
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b
+          pip install weasyprint requests
+
+      - name: Bíblia Figueiredo (CC BY 4.0)
+        run: |
+          mkdir -p bible
+          curl -fsSL -o bible/biblia.json https://github.com/revinsoftware/biblia-figueiredo/releases/download/v0.9.0/biblia.json
+
+      - name: Gerar o livro
+        run: |
+          FLAGS=""
+          [ "$IMAGENS" = "false" ] && FLAGS="--no-images"
+          python scripts/build_book.py "books/$LIVRO.json" --bible bible/biblia.json --out out $FLAGS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: livro-${{ inputs.livro }}
+          path: |
+            out/*.pdf
+            out/*-creditos.txt
+          retention-days: 14

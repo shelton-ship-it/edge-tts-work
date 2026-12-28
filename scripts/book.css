@@ -56,7 +56,7 @@ strong { color: var(--navy); }
 .toc { break-before: page; page: tpage; }
 .tocT { font-size: 20pt; color: var(--navy); margin: 0 0 6mm; }
 .toc ul { list-style: none; margin: 0; padding: 0; }
-.toc li { margin-bottom: 3.2mm; font-size: 10.6pt; }
+.toc li { margin-bottom: 2.1mm; font-size: 10pt; line-height: 1.35; }
 .tl::after { content: leader(dotted) " "; color: #b9a060; }
 a.pn { text-decoration: none; color: var(--gold); font-weight: 600; }
 a.pn::after { content: target-counter(attr(href url), page); }
@@ -132,4 +132,64 @@ ul.q li { display: flex; gap: 2.6mm; align-items: flex-start; margin-bottom: 2.2
 .alogo { width: 24mm; height: 24mm; border-radius: 50%; }
 .about h1 { margin-top: 5mm; string-set: run ""; }
 .about p { text-align: center; font-size: 10.6pt; }
-.wl { break-inside: avoid; }
+
+/* ================= design próprio (cards únicos) ================= */
+h2 { border-bottom: 0; padding-bottom: 0; }
+h2::before { content: ""; display: inline-block; width: 3mm; height: 3mm; margin-right: 2.4mm; vertical-align: middle;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><path d='M5 0 L10 5 L5 10 L0 5Z' fill='%23c9a227'/></svg>") center/contain no-repeat; }
+h2::after { content: ""; display: block; height: 0; border-bottom: 0.3mm solid var(--gold2); margin-top: 1.3mm; }
+
+.box { background: none; border: 0; border-radius: 0; padding: 0; margin: 5mm 0; break-inside: avoid; }
+.box .bd p { margin: 0; font-size: 9.8pt; }
+.box p { margin: 0; font-size: 9.8pt; }
+
+/* Para saber mais: margem de manuscrito (filete duplo + losangos) */
+.box.saiba { border-top: 1.1mm double var(--gold2); border-bottom: 1.1mm double var(--gold2); padding: 2.6mm 5mm; text-align: center; background: none; }
+.box.saiba .bt { color: var(--gold); letter-spacing: .14em; font-size: 8.4pt; margin-bottom: 1.2mm; }
+.box.saiba .bt::before, .box.saiba .bt::after { content: ""; display: inline-block; width: 2.4mm; height: 2.4mm; margin: 0 2mm; vertical-align: middle;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><path d='M5 0 L10 5 L5 10 L0 5Z' fill='%23c9a227'/></svg>") center/contain no-repeat; }
+.box.saiba p { font-style: italic; }
+
+/* Dica: fita de marcador de livro */
+.box.dica { margin-top: 9mm; padding: 4.6mm 4mm 2.8mm 5mm; background: #f1efe6; border-left: 0.3mm solid var(--navy); }
+.box.dica .bt { display: inline-block; position: relative; height: 4.6mm; line-height: 4.6mm; margin: -9.4mm 0 1.6mm -6.5mm; padding: 0 3mm 0 3mm; background: var(--navy); color: var(--gold2); font-size: 7.8pt; letter-spacing: .1em; }
+.box.dica .bt::after { content: ""; position: absolute; right: -2.3mm; top: 0; border-top: 2.3mm solid transparent; border-bottom: 2.3mm solid transparent; border-left: 2.3mm solid var(--navy); }
+
+/* Atenção: selo de cera */
+.box.atencao { display: flex; gap: 3.4mm; align-items: flex-start; padding: 3mm 3.6mm; background: #fbf1ec; border: 0.4mm solid #a33a2a; }
+.box.atencao .seal { flex: 0 0 9mm; width: 9mm; height: 9mm; line-height: 9mm; text-align: center; border-radius: 50%; background: #a33a2a; color: var(--gold2); font-weight: 700; font-size: 14pt; border: 0.6mm double var(--gold2); }
+.box.atencao .bd { flex: 1; }
+.box.atencao .bt { color: #a33a2a; font-size: 8.6pt; letter-spacing: .06em; }
+
+/* Oração: janela em arco */
+.prayer { border: 0.6mm solid var(--gold2); border-radius: 18mm 18mm 1.5mm 1.5mm; background: #fbf6e8; padding: 7mm 6mm 4mm; margin: 5mm 0; }
+
+/* Versículo: aspas grandes */
+.verse { border-left: 0; padding: 1mm 0 0 9mm; position: relative; }
+.verse::before { content: "\201C"; position: absolute; left: 0; top: -1.5mm; font-size: 30pt; color: var(--gold2); line-height: 1; font-style: normal; }
+.verse.epig::before { display: none; }
+.verse.epig { padding: 0; }
+
+/* Passos: linha do tempo */
+.steps { border-left: 0.5mm solid var(--gold2); margin: 3mm 0 3mm 4mm; }
+.step { display: block; position: relative; background: none; padding: 0 0 3.4mm 7.5mm; margin: 0; }
+.sn { position: absolute; left: -4.4mm; top: 0; }
+
+/* Abertura de parte */
+.roman { width: 17mm; height: 17mm; line-height: 17mm; margin: 0 auto 2mm; border-radius: 50%; border: 0.6mm double var(--gold2); color: var(--navy); font-size: 14pt; font-weight: 700; text-align: center; }
+.pnum { margin-bottom: 1mm; }
+.open figure img { height: 82mm; }
+
+/* Estampas e imagens no texto */
+.plate { page: plate; break-before: page; text-align: center; padding-top: 3mm; }
+.plate figure { margin: 0 0 3mm; }
+.plate img { width: 100%; max-height: 126mm; object-fit: contain; border: 0.5mm solid var(--gold2); background: #fff; }
+.plate figcaption { font-size: 8.4pt; font-style: italic; color: #777; margin-top: 1.4mm; }
+.plate .verse { text-align: center; padding: 0 6mm; }
+.plate .verse::before { display: none; }
+.plate .verse p { text-align: center; }
+.pnote { text-align: center; font-size: 10pt; font-style: italic; color: var(--navy); padding: 0 8mm; }
+.inl { margin: 4mm 0; text-align: center; break-inside: avoid; }
+.inl img { width: 100%; max-height: 70mm; object-fit: cover; border: 0.4mm solid var(--gold2); }
+.inl figcaption { font-size: 8pt; font-style: italic; color: #777; margin-top: 1mm; }
+@page plate { }

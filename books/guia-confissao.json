@@ -12,8 +12,14 @@
   "year": 2026,
   "edition": "Edição digital 1.0",
   "cover_image": {
-    "q": "Return of the Prodigal Son Rembrandt",
-    "caption": "O Retorno do Filho Pródigo"
+    "q": [
+      "Return of the Prodigal Son Rembrandt",
+      "Rembrandt Prodigal Son Hermitage"
+    ],
+    "any": [
+      "prodigal",
+      "pródigo"
+    ]
   },
   "disclaimer": "Este guia é um auxílio devocional, baseado no Catecismo da Igreja Católica e na tradição da Igreja. Ele não substitui a orientação de um sacerdote. Em caso de dúvida sobre a sua situação, converse com o seu pároco ou com um confessor de confiança.",
   "front": [
@@ -68,6 +74,12 @@
           "x": "Vá direto ao *Roteiro Rápido* nas últimas páginas. Respire. Reze o ato de contrição. Você consegue."
         },
         {
+          "t": "box",
+          "kind": "saiba",
+          "title": "Quer ir com calma?",
+          "x": "Siga o **Plano de 7 Dias** (Parte VII): uma página por dia, com reflexão, versículo, tarefas e oração. No sétimo dia, você vai ao confessionário preparado."
+        },
+        {
           "t": "p",
           "x": "Os quadradinhos (☐) do exame de consciência são para você marcar, lápis na mão, só o que se aplica a você. Se for imprimir o livro, as páginas do exame e os bônus foram pensados para isso."
         }
@@ -82,8 +94,16 @@
         "ref": "Is 1,18"
       },
       "image": {
-        "q": "Parable of the Lost Sheep painting",
-        "caption": "A ovelha reencontrada"
+        "q": [
+          "Parable of the Lost Sheep painting",
+          "Good Shepherd lost sheep painting",
+          "Lost Sheep"
+        ],
+        "any": [
+          "sheep",
+          "shepherd",
+          "ovelha"
+        ]
       },
       "sections": [
         {
@@ -132,6 +152,17 @@
             {
               "t": "p",
               "x": "É uma das perguntas mais comuns: *“Por que não converso diretamente com Deus?”* Você pode e deve conversar com Deus todos os dias. Mas, para o perdão sacramental, Jesus quis algo concreto: um sinal visível, para que você ouça com seus ouvidos as palavras do perdão."
+            },
+            {
+              "t": "image",
+              "q": [
+                "Delivery of the Keys Perugino",
+                "Christ giving the keys to Saint Peter"
+              ],
+              "any": [
+                "keys",
+                "chaves"
+              ]
             },
             {
               "t": "p",
@@ -214,6 +245,23 @@
               "x": "A graça do sacramento não depende de quantos pecados você leva. Alguns confessam coisas pequenas e saem leves. Outros levam décadas de peso e saem leves do mesmo jeito."
             }
           ]
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "Christ and the Woman Taken in Adultery",
+                "Christ and the Woman Taken in Adultery Poussin"
+              ],
+              "any": [
+                "adultery",
+                "adúltera",
+                "woman"
+              ]
+            },
+            "ref": "Jo 8,10-11",
+            "note": "Jesus não ignora o pecado, mas devolve a dignidade a quem pecou."
+          }
         }
       ]
     },
@@ -224,8 +272,15 @@
         "ref": "Jl 2,12-13"
       },
       "image": {
-        "q": "Murillo Return of the Prodigal Son",
-        "caption": "O pai acolhe o filho"
+        "q": [
+          "Murillo Return of the Prodigal Son",
+          "Return of the Prodigal Son Batoni",
+          "Prodigal Son painting"
+        ],
+        "any": [
+          "prodigal",
+          "pródigo"
+        ]
       },
       "sections": [
         {
@@ -439,6 +494,41 @@
               "x": "Em seguida, **agradeça**. Reze uma oração de ação de graças (Parte V). Você acabou de receber um dos maiores presentes da fé."
             }
           ]
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "Parable of the Pharisee and the Publican painting",
+                "Pharisee and the Publican Fetti"
+              ],
+              "any": [
+                "pharisee",
+                "publican",
+                "fariseu",
+                "publicano"
+              ]
+            },
+            "ref": "Lc 18,13-14",
+            "note": "O publicano disse pouco e voltou para casa perdoado."
+          }
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "Jesus Washing Peter's Feet Ford Madox Brown",
+                "Christ washing the feet of the disciples"
+              ],
+              "any": [
+                "feet",
+                "washing",
+                "lava"
+              ]
+            },
+            "ref": "Jo 13,14-15",
+            "note": "A humildade é a porta de entrada do perdão."
+          }
         }
       ]
     },
@@ -449,8 +539,15 @@
         "ref": "Sl 102,8-10"
       },
       "image": {
-        "q": "Guido Reni Archangel Michael",
-        "caption": "São Miguel Arcanjo"
+        "q": [
+          "Guido Reni Archangel Michael",
+          "Archangel Michael painting",
+          "Saint Michael Archangel"
+        ],
+        "any": [
+          "michael",
+          "miguel"
+        ]
       },
       "sections": [
         {
@@ -459,6 +556,19 @@
             {
               "t": "p",
               "x": "As perguntas a seguir seguem os **Dez Mandamentos**, os **Mandamentos da Igreja**, os **Pecados Capitais** e os **deveres do seu estado de vida**. Não é preciso responder a todas. Elas servem para **ajudar a lembrar**."
+            },
+            {
+              "t": "image",
+              "q": [
+                "Moses with the Ten Commandments Rembrandt",
+                "Moses tablets of the law painting"
+              ],
+              "any": [
+                "moses",
+                "tablets",
+                "commandments",
+                "moisés"
+              ]
             },
             {
               "t": "ul",
@@ -788,6 +898,129 @@
           ]
         },
         {
+          "title": "Exame sobre a vida digital",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "O celular entrou na nossa vida inteira, e também na nossa consciência. Olhe para a sua vida digital com honestidade."
+            },
+            {
+              "t": "q",
+              "items": [
+                "Passo **tantas horas** no celular que sobra pouco tempo para Deus, a família e o descanso?",
+                "Vi **conteúdo impuro ou violento** de propósito? Voltei a ver, mesmo me arrependendo?",
+                "Usei as redes para **humilhar, caluniar ou provocar** alguém, ou fiquei calado diante da maldade?",
+                "**Compartilhei sem verificar** correntes, boatos e notícias que podiam ferir inocentes?",
+                "Vivi **comparando** a minha vida com a dos outros e alimentando inveja ou vaidade?",
+                "Passei tempo demais em **jogos, apostas ou compras** online, ou escondi isso da família?",
+                "Usei o celular **na missa**, na oração ou à mesa, ignorando quem estava ao meu lado?",
+                "Mantive **conversas escondidas** que eu não mostraria ao meu cônjuge ou aos meus pais?",
+                "Dormi tarde por causa das telas, prejudicando o meu trabalho, os estudos e a família?",
+                "Usei as redes também para **fazer o bem**: animar, ensinar, rezar, ajudar?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Exame sobre o namoro e as amizades",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Tratei a pessoa com **respeito**, ou apenas como alguém que me faz bem?",
+                "Cedi a pressões para ir além do que a minha consciência aceita?",
+                "Fui **ciumento, controlador ou manipulador**? Humilhei, gritei ou ameacei?",
+                "Mantive **mentiras** na relação? Escondi a verdade de quem eu amo?",
+                "Coloquei a pessoa **no lugar de Deus** ou me afastei da fé por causa dela?",
+                "Reservei tempo para rezar, ir à missa e participar da comunidade?",
+                "Escolhi bem as companhias? Evito os ambientes que me levam a pecar?",
+                "Sou leal com os amigos, ou falo mal deles pelas costas?",
+                "Se o namoro está difícil, **procurei conversar** com maturidade, e não fugir?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Exame para o casal",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Rezamos **juntos**, ao menos de vez em quando? Vamos juntos à missa?",
+                "Escuto o meu cônjuge de verdade, ou só espero a minha vez de falar?",
+                "Perdoei? Peço perdão primeiro, ou espero que o outro ceda?",
+                "Fui **fiel** em atos, em pensamentos e nos meios digitais?",
+                "Guardei **mágoas antigas** e as joguei na cara em novas discussões?",
+                "Fui violento, ofendi, humilhei, fiz chantagem emocional ou usei o silêncio como arma?",
+                "Cuidamos juntos do **dinheiro**, com transparência, sem dívidas escondidas?",
+                "Fui aberto à vida e ao diálogo sobre os filhos, conforme os ensinamentos da Igreja?",
+                "Dividi as tarefas e o cansaço da casa com justiça?",
+                "Respeitei a família do meu cônjuge e evitei colocá-lo contra os seus?"
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "dica",
+              "title": "Casais",
+              "x": "Se vocês vivem uma crise séria, conversem com o padre, com um casal de confiança ou com um serviço de pastoral familiar. Pedir ajuda não é fraqueza."
+            }
+          ]
+        },
+        {
+          "title": "Exame sobre o trabalho e o dinheiro",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Cheguei no horário? Trabalhei com **honestidade**, sem enrolar?",
+                "Usei bens da empresa ou do cargo para uso pessoal?",
+                "Aceitei ou ofereci **propina, “jeitinho” ou favores** indevidos?",
+                "Tratei bem colegas, clientes e subordinados? Assediei ou permiti o assédio?",
+                "Paguei o **salário justo**, o 13º, as férias, o que é devido a quem trabalha para mim?",
+                "Fui **ganancioso**: quis lucrar a qualquer custo, mesmo prejudicando alguém?",
+                "Gastei com o supérfluo enquanto havia necessidade perto de mim?",
+                "Ajudei os pobres de maneira concreta, e não só com palavras?",
+                "Paguei as minhas dívidas, ou fiz promessas de pagamento sem intenção de cumprir?",
+                "O trabalho tomou o lugar da família, da missa e do descanso?"
+              ]
+            }
+          ]
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "Penitent Magdalene painting",
+                "Mary Magdalene penitent painting",
+                "Magdalene Titian"
+              ],
+              "any": [
+                "magdalen",
+                "madalena"
+              ]
+            },
+            "ref": "Lc 7,47-48",
+            "note": "O perdão abre o coração para amar mais."
+          }
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "Calling of Saint Matthew Caravaggio",
+                "Calling of Saint Matthew"
+              ],
+              "any": [
+                "matthew",
+                "mateus"
+              ]
+            },
+            "ref": "Mt 9,12-13",
+            "note": "Jesus procura os doentes. Por isso a confissão é para quem reconhece que precisa."
+          }
+        },
+        {
           "title": "Exame Rápido (para quem tem pouco tempo)",
           "break": true,
           "blocks": [
@@ -848,8 +1081,20 @@
         "ref": "Mt 11,28-30"
       },
       "image": {
-        "q": "Christ Good Shepherd painting",
-        "caption": "O Bom Pastor"
+        "q": [
+          "Christ Good Shepherd painting",
+          "Good Shepherd Murillo",
+          "Christ blessing painting"
+        ],
+        "any": [
+          "shepherd",
+          "pastor",
+          "christ",
+          "cristo"
+        ],
+        "none": [
+          "salvator"
+        ]
       },
       "sections": [
         {
@@ -991,12 +1236,42 @@
               "x": "Antes de se despedir, ele indicará a **penitência**. Se você não entendeu, peça que repita. Guarde bem, e cumpra o quanto antes."
             },
             {
+              "t": "image",
+              "q": [
+                "Incredulity of Saint Thomas Caravaggio",
+                "Christ appears to the disciples painting"
+              ],
+              "any": [
+                "thomas",
+                "disciples",
+                "apostles",
+                "tomé"
+              ]
+            },
+            {
               "t": "box",
               "kind": "saiba",
               "title": "Confissão por celular ou internet?",
               "x": "A absolvição sacramental exige a **presença do sacerdote**. Por isso, a confissão por telefone, chamada de vídeo ou mensagem **não é válida**. Procure um padre pessoalmente, mesmo que seja num horário diferente."
             }
           ]
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "Christ Crucified Velázquez",
+                "Crucifixion Velázquez Prado",
+                "Christ Crucified painting"
+              ],
+              "any": [
+                "crucif",
+                "cruci"
+              ]
+            },
+            "ref": "Lc 23,34",
+            "note": "Da cruz, o primeiro pedido de Jesus foi o perdão."
+          }
         }
       ]
     },
@@ -1007,8 +1282,21 @@
         "ref": "Lc 5,31-32"
       },
       "image": {
-        "q": "Sassoferrato Virgin praying",
-        "caption": "A Virgem em oração"
+        "q": [
+          "Sassoferrato Virgin in Prayer",
+          "Virgin in Prayer painting",
+          "Madonna praying painting"
+        ],
+        "any": [
+          "virgin",
+          "madonna",
+          "mary",
+          "virgem"
+        ],
+        "none": [
+          "salvator",
+          "christ"
+        ]
       },
       "sections": [
         {
@@ -1094,6 +1382,20 @@
           ]
         },
         {
+          "title": "Ladainha da Misericórdia",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Para rezar depois da confissão, em voz baixa, respondendo a cada invocação: *“Tende piedade de nós.”*"
+            },
+            {
+              "t": "prayer",
+              "title": "Ladainha",
+              "x": "Senhor Jesus, Bom Pastor, que procuras a ovelha perdida,\nTende piedade de nós.\nSenhor Jesus, que acolhes os pecadores,\nTende piedade de nós.\nSenhor Jesus, que perdoas setenta vezes sete,\nTende piedade de nós.\nSenhor Jesus, que curas as feridas da alma,\nTende piedade de nós.\nSenhor Jesus, que nos esperas no sacramento do perdão,\nTende piedade de nós.\nPai de misericórdia, fonte de todo o consolo,\nTende piedade de nós.\nEspírito Santo, que renovas o coração,\nTende piedade de nós.\nMaria, refúgio dos pecadores,\nRogai por nós.\nSão Miguel Arcanjo, defensor nosso no combate,\nRogai por nós.\nPara que vivamos como perdoados, Senhor,\nOuvi-nos, Senhor."
+            }
+          ]
+        },
+        {
           "title": "Orações a Nossa Senhora",
           "blocks": [
             {
@@ -1112,6 +1414,24 @@
               "x": "Maria, Mãe de misericórdia,\nrefúgio dos pecadores,\ntoma-me pela mão e leva-me ao teu Filho.\nAjuda-me a lembrar do que preciso confessar,\na falar com humildade\ne a confiar no perdão de Jesus.\nE depois da confissão, ajuda-me a recomeçar\ncom o teu sim no coração.\nAmém."
             }
           ]
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "Nathan rebuking David painting",
+                "The Prophet Nathan reproaching David",
+                "David and Nathan painting"
+              ],
+              "any": [
+                "nathan",
+                "natã",
+                "nathan"
+              ]
+            },
+            "ref": "2Sm 12,13",
+            "note": "O Salmo 50 nasceu de um arrependimento sincero."
+          }
         }
       ]
     },
@@ -1122,8 +1442,15 @@
         "ref": "Mt 18,12-14"
       },
       "image": {
-        "q": "Doré Prodigal Son",
-        "caption": "O filho perdoado"
+        "q": [
+          "Doré Prodigal Son",
+          "Gustave Doré Bible Prodigal Son",
+          "Prodigal Son engraving"
+        ],
+        "any": [
+          "prodigal",
+          "pródigo"
+        ]
       },
       "sections": [
         {
@@ -1137,6 +1464,17 @@
                 "**Repare o que for possível:** devolva, peça perdão, desfaça o mal.",
                 "**Escolha um propósito prático** para as próximas semanas (veja os bônus).",
                 "**Participe da Eucaristia**, que é o alimento de quem foi perdoado."
+              ]
+            },
+            {
+              "t": "image",
+              "q": [
+                "Supper at Emmaus Caravaggio",
+                "Road to Emmaus painting"
+              ],
+              "any": [
+                "emmaus",
+                "emaús"
               ]
             },
             {
@@ -1183,12 +1521,292 @@
           ]
         },
         {
-          "title": "Plano de 7 dias para voltar à confissão",
+          "title": "O exame da noite: cinco minutos que mudam a semana",
           "break": true,
           "blocks": [
             {
               "t": "p",
-              "x": "Se faz muito tempo, não tente fazer tudo em uma tarde. Siga este plano, um passo por dia. Em sete dias, você estará pronto."
+              "x": "Quem examina a consciência todas as noites chega à confissão com a memória fresca, e muitas vezes já nem precisa de lista. Basta um pouco de silêncio, antes de dormir."
+            },
+            {
+              "t": "steps",
+              "items": [
+                [
+                  "1",
+                  "Agradecer",
+                  "Três coisas boas do dia."
+                ],
+                [
+                  "2",
+                  "Pedir luz",
+                  "Uma Ave Maria ou o Espírito Santo."
+                ],
+                [
+                  "3",
+                  "Rever o dia",
+                  "Do acordar ao deitar: onde amei, onde faltei?"
+                ],
+                [
+                  "4",
+                  "Pedir perdão",
+                  "Dizer a Deus, com as suas palavras."
+                ],
+                [
+                  "5",
+                  "Decidir",
+                  "Uma coisa para melhorar amanhã."
+                ]
+              ]
+            },
+            {
+              "t": "prayer",
+              "title": "Oração da noite",
+              "x": "Senhor, obrigado por este dia.\nPerdoa o que fiz de errado e o bem que deixei de fazer.\nGuarda o meu sono e a minha família.\nAmanhã, dá-me a graça de recomeçar.\nAmém."
+            }
+          ]
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "The Good Samaritan Doré",
+                "Parable of the Good Samaritan painting",
+                "Good Samaritan Van Gogh"
+              ],
+              "any": [
+                "samaritan",
+                "samaritano"
+              ]
+            },
+            "ref": "Lc 10,36-37",
+            "note": "Quem foi perdoado aprende a ter compaixão."
+          }
+        }
+      ]
+    },
+    {
+      "num": "VII",
+      "title": "Plano de 7 Dias para Voltar à Confissão",
+      "epigraph": {
+        "ref": "Lc 15,7"
+      },
+      "image": {
+        "q": [
+          "Zacchaeus painting Jesus",
+          "Zacchaeus sycamore painting"
+        ],
+        "any": [
+          "zacchaeus",
+          "zaqueu"
+        ]
+      },
+      "sections": [
+        {
+          "title": "Como funciona",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Se faz muito tempo, não tente fazer tudo em uma tarde. Este plano divide a preparação em **sete dias**, com uma página por dia: uma reflexão curta, um versículo, três tarefas pequenas e uma oração."
+            },
+            {
+              "t": "p",
+              "x": "Cada dia leva uns **dez minutos**. No sétimo dia, você vai ao confessionário, e já chega preparado, com calma e com o coração em ordem."
+            },
+            {
+              "t": "box",
+              "kind": "dica",
+              "title": "Antes de começar",
+              "x": "Escolha **um horário fixo** (de manhã, ou antes de dormir) e um lugar tranquilo. Se perder um dia, não desista: retome do ponto em que parou."
+            }
+          ]
+        },
+        {
+          "title": "Dia 1 · Decidir",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "O primeiro passo é o mais pesado, porque é o único que depende só de você. O filho da parábola não fez um discurso: ele **decidiu** levantar-se e ir. Hoje não é dia de lembrar pecados nem de se sentir mal. É dia de dizer sim ao Pai que espera."
+            },
+            {
+              "t": "verse",
+              "ref": "Lc 15,18"
+            },
+            {
+              "t": "h",
+              "x": "Hoje, faça"
+            },
+            {
+              "t": "q",
+              "items": [
+                "Leia *Antes de começar* e a Parte I do guia.",
+                "Escolha o **dia e a hora** em que você vai se confessar e anote.",
+                "Conte a decisão a uma pessoa de confiança, se quiser."
+              ]
+            },
+            {
+              "t": "prayer",
+              "title": "Reze",
+              "x": "Senhor, eu quero voltar.\nDá-me a coragem de dar o primeiro passo.\nAmém."
+            },
+            {
+              "t": "lines",
+              "label": "O que eu percebi hoje",
+              "n": 6
+            }
+          ]
+        },
+        {
+          "title": "Dia 2 · Procurar",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Quando a decisão é firme, o caminho vai se abrindo. Muita gente adia a confissão por não saber **onde e quando**. Hoje a sua tarefa é muito prática: descobrir. O resto é com a graça."
+            },
+            {
+              "t": "verse",
+              "ref": "Is 55,7"
+            },
+            {
+              "t": "h",
+              "x": "Hoje, faça"
+            },
+            {
+              "t": "q",
+              "items": [
+                "Veja o **horário de confissões** da paróquia ou do santuário mais próximo.",
+                "Se tem vergonha do padre que conhece, escolha **outra igreja**.",
+                "Reze uma Ave Maria pedindo um bom confessor."
+              ]
+            },
+            {
+              "t": "prayer",
+              "title": "Reze",
+              "x": "Maria, Mãe de misericórdia,\nprepara o meu caminho até o teu Filho.\nAmém."
+            },
+            {
+              "t": "lines",
+              "label": "O que eu percebi hoje",
+              "n": 6
+            }
+          ]
+        },
+        {
+          "title": "Dia 3 · Examinar (1)",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Examinar a consciência não é se humilhar. É olhar a própria vida com a **luz de Deus**, e não só com a sua. Hoje você olha para o amor a Deus, o respeito ao seu nome, o domingo e a família."
+            },
+            {
+              "t": "verse",
+              "ref": "Sl 102,1-5"
+            },
+            {
+              "t": "h",
+              "x": "Hoje, faça"
+            },
+            {
+              "t": "q",
+              "items": [
+                "Faça a oração antes do exame (Parte III).",
+                "Percorra o **1º ao 4º mandamento** e marque o que se aplica.",
+                "Anote o que for grave e quantas vezes, mais ou menos."
+              ]
+            },
+            {
+              "t": "prayer",
+              "title": "Reze",
+              "x": "Espírito Santo, ilumina a minha consciência.\nMostra-me a verdade com ternura.\nAmém."
+            },
+            {
+              "t": "lines",
+              "label": "O que eu percebi hoje",
+              "n": 6
+            }
+          ]
+        },
+        {
+          "title": "Dia 4 · Examinar (2)",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Hoje o exame toca partes mais sensíveis: a vida, a pureza, o dinheiro e a palavra. É normal que apareçam memórias dolorosas. **Respire.** Deus não escreveu esses pecados para humilhar você: ele quer curá-los."
+            },
+            {
+              "t": "verse",
+              "ref": "Ez 36,26"
+            },
+            {
+              "t": "h",
+              "x": "Hoje, faça"
+            },
+            {
+              "t": "q",
+              "items": [
+                "Percorra o **5º ao 8º mandamento**.",
+                "Se aparecer algo muito doloroso, anote e **leve ao padre**.",
+                "Termine com uma Ave Maria."
+              ]
+            },
+            {
+              "t": "prayer",
+              "title": "Reze",
+              "x": "Senhor, dá-me um coração novo.\nTira de mim o coração de pedra.\nAmém."
+            },
+            {
+              "t": "lines",
+              "label": "O que eu percebi hoje",
+              "n": 6
+            }
+          ]
+        },
+        {
+          "title": "Dia 5 · Examinar (3)",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Muitos pecados nascem do olhar e do desejo: a inveja, a cobiça, a preguiça. E há o **bem que deixamos de fazer**, que quase nunca lembramos. Hoje você termina o exame, olhando para o seu estado de vida."
+            },
+            {
+              "t": "verse",
+              "ref": "Mq 7,18-19"
+            },
+            {
+              "t": "h",
+              "x": "Hoje, faça"
+            },
+            {
+              "t": "q",
+              "items": [
+                "Percorra o **9º e 10º mandamentos**, os da Igreja e os pecados capitais.",
+                "Escolha o exame do seu **estado de vida** (casal, jovem, trabalho).",
+                "Leia o *Exame Rápido* para conferir se esqueceu algo."
+              ]
+            },
+            {
+              "t": "prayer",
+              "title": "Reze",
+              "x": "Pai, tu perdoas e esqueces.\nAjuda-me a confiar na tua misericórdia.\nAmém."
+            },
+            {
+              "t": "lines",
+              "label": "O que eu percebi hoje",
+              "n": 6
+            }
+          ]
+        },
+        {
+          "title": "Dia 6 · Preparar",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Hoje é dia de **organizar** e de **reconciliar**. Jesus pede que, antes de apresentar uma oferta, a gente se reconcilie com o irmão. Se há alguém com quem você precisa fazer as pazes, dê o primeiro passo."
             },
             {
               "t": "verse",
@@ -1196,94 +1814,397 @@
             },
             {
               "t": "h",
-              "x": "Dia 1 · Decidir"
+              "x": "Hoje, faça"
             },
             {
-              "t": "p",
-              "x": "Leia *Antes de começar* e a Parte I. Reze o Salmo 129. **Escolha a data** da sua confissão e anote."
+              "t": "q",
+              "items": [
+                "Escreva o **resumo** para o confessionário (página no fim da Parte III).",
+                "Leia o *Roteiro passo a passo* (Parte IV) em voz alta.",
+                "Faça um gesto de **reconciliação**: uma mensagem, uma ligação, um pedido de perdão."
+              ]
             },
             {
+              "t": "prayer",
+              "title": "Reze",
+              "x": "Maria, ajuda-me a falar com humildade\ne a confiar no perdão de Jesus.\nAmém."
+            },
+            {
+              "t": "lines",
+              "label": "O que eu percebi hoje",
+              "n": 6
+            }
+          ]
+        },
+        {
+          "title": "Dia 7 · Confessar",
+          "break": true,
+          "blocks": [
+            {
               "t": "p",
-              "x": "*Reze uma Ave Maria pedindo a graça de ir.*"
+              "x": "Chegou o dia. Você não vai a um julgamento: vai a um **abraço**. O Pai já está a caminho, e o padre é só o sinal visível disso. Diga com simplicidade, ouça o conselho, receba a absolvição e **saia em paz**."
+            },
+            {
+              "t": "verse",
+              "ref": "Lc 15,22-24"
             },
             {
               "t": "h",
-              "x": "Dia 2 · Procurar"
+              "x": "Hoje, faça"
             },
             {
-              "t": "p",
-              "x": "Descubra o **horário de confissões** na paróquia ou no santuário mais próximo. Se você tem vergonha do padre que conhece, escolha outra igreja."
+              "t": "q",
+              "items": [
+                "Reze o ato de contrição antes de entrar.",
+                "Confesse-se, e **cumpra a penitência hoje**.",
+                "Agradeça e marque a **próxima confissão** no calendário."
+              ]
             },
             {
-              "t": "p",
-              "x": "*Reze o Salmo 50 (51).*"
+              "t": "prayer",
+              "title": "Reze",
+              "x": "Obrigado, Senhor, pelo teu perdão.\nAjuda-me a viver como alguém que foi perdoado.\nAmém."
             },
             {
-              "t": "h",
-              "x": "Dia 3 · Examinar (1)"
-            },
-            {
-              "t": "p",
-              "x": "Faça o exame de consciência do **1º ao 4º mandamento**. Marque e anote."
-            },
-            {
-              "t": "p",
-              "x": "*Reze a oração antes do exame.*"
-            },
-            {
-              "t": "h",
-              "x": "Dia 4 · Examinar (2)"
-            },
-            {
-              "t": "p",
-              "x": "Continue, do **5º ao 8º mandamento**. Se a lembrança trouxer tristeza, respire e continue."
-            },
-            {
-              "t": "p",
-              "x": "*Reze a oração antes do exame.*"
-            },
-            {
-              "t": "h",
-              "x": "Dia 5 · Examinar (3)"
-            },
-            {
-              "t": "p",
-              "x": "Termine: **9º e 10º**, mandamentos da Igreja, pecados capitais e deveres do seu estado de vida."
-            },
-            {
-              "t": "p",
-              "x": "*Reze o ato de contrição.*"
-            },
-            {
-              "t": "h",
-              "x": "Dia 6 · Preparar"
-            },
-            {
-              "t": "p",
-              "x": "Escreva o **resumo** para o confessionário. Leia o roteiro da Parte IV. Se houver alguém com quem você precisa se reconciliar, dê o primeiro passo."
-            },
-            {
-              "t": "p",
-              "x": "*Reze a oração a Nossa Senhora para uma boa confissão.*"
-            },
-            {
-              "t": "h",
-              "x": "Dia 7 · Confessar"
-            },
-            {
-              "t": "p",
-              "x": "Vá. Respire. Diga o que anotou. Cumpra a penitência e **agradeça**. Marque a data da próxima confissão."
-            },
-            {
-              "t": "p",
-              "x": "*Reze a oração de ação de graças.*"
+              "t": "lines",
+              "label": "O que eu percebi hoje",
+              "n": 6
             }
           ]
         }
       ]
     },
     {
-      "num": "VII",
+      "num": "VIII",
+      "title": "Companheiros de Caminhada",
+      "epigraph": {
+        "ref": "Hb 12,1"
+      },
+      "image": {
+        "q": [
+          "Saint Peter in Tears painting",
+          "Tears of Saint Peter El Greco",
+          "Penitent Saint Peter"
+        ],
+        "any": [
+          "peter",
+          "pedro"
+        ]
+      },
+      "sections": [
+        {
+          "title": "Você não está sozinho",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "A história da Igreja está cheia de gente que errou feio e foi perdoada. Os santos não foram pessoas sem pecado: foram **pecadores que voltaram**. Nas próximas páginas, você vai encontrar alguns deles. Peça a ajuda de cada um."
+            },
+            {
+              "t": "box",
+              "kind": "saiba",
+              "title": "Uma verdade simples",
+              "x": "O santo não é quem nunca cai. É quem se levanta, e se confessa, uma vez mais."
+            }
+          ]
+        },
+        {
+          "title": "Pedro: o pescador que chorou",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Pedro jurou que nunca abandonaria Jesus, e na mesma noite o negou três vezes. Quando o galo cantou, Jesus olhou para ele, e Pedro **chorou**. Depois da ressurreição, Jesus não lhe fez uma cobrança. Perguntou três vezes: *“Tu me amas?”* Três negações, três declarações de amor. É assim que Jesus cura."
+            },
+            {
+              "t": "verse",
+              "ref": "Lc 22,61-62"
+            }
+          ]
+        },
+        {
+          "title": "Pedro: a pergunta que cura",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Veja o que acontece quando Pedro responde: a cada declaração de amor, Jesus lhe **devolve a missão**. O pecado de Pedro não o desqualificou. O perdão o refez."
+            },
+            {
+              "t": "verse",
+              "ref": "Jo 21,15-17"
+            }
+          ]
+        },
+        {
+          "title": "Maria Madalena: muito amou",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Uma mulher entrou na casa de um fariseu, chorou aos pés de Jesus e os perfumou. Os presentes a julgaram. Jesus, não. Ele viu o **amor** que nascia do arrependimento."
+            },
+            {
+              "t": "verse",
+              "ref": "Lc 7,47-48"
+            }
+          ]
+        },
+        {
+          "title": "O bom ladrão: nunca é tarde",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Crucificado ao lado de Jesus, ele só pôde dizer uma frase. E essa frase bastou. A promessa veio na hora. **Nunca é tarde** para voltar enquanto há vida."
+            },
+            {
+              "t": "verse",
+              "ref": "Lc 23,42-43"
+            }
+          ]
+        },
+        {
+          "title": "Zaqueu: a casa que mudou",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Zaqueu era rico e mal visto: cobrador de impostos. Jesus o chamou pelo nome e foi à casa dele. Zaqueu mudou de vida e **reparou** os danos: devolveu o que tinha tirado. É o exemplo perfeito do propósito e da reparação."
+            },
+            {
+              "t": "verse",
+              "ref": "Lc 19,8-10"
+            }
+          ]
+        },
+        {
+          "title": "Paulo: de perseguidor a apóstolo",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Paulo perseguiu os cristãos. Um encontro com Jesus mudou tudo. Anos depois, ele escreveu que se considerava o primeiro dos pecadores, e que, por isso mesmo, a misericórdia de Cristo brilhava ainda mais."
+            },
+            {
+              "t": "verse",
+              "ref": "1Tm 1,15"
+            }
+          ]
+        },
+        {
+          "plate": {
+            "image": {
+              "q": [
+                "Jean-Marie Vianney",
+                "Cure of Ars Vianney photograph",
+                "John Vianney"
+              ],
+              "any": [
+                "vianney",
+                "ars"
+              ]
+            },
+            "note": "São João Maria Vianney, o Cura d’Ars, é lembrado como o padre que passava longas horas ouvindo confissões. É o padroeiro dos párocos."
+          }
+        },
+        {
+          "title": "Santos confessores e apóstolos da misericórdia",
+          "blocks": [
+            {
+              "t": "h",
+              "x": "São João Maria Vianney (1786-1859)"
+            },
+            {
+              "t": "p",
+              "x": "Padre francês, conhecido como **Cura d’Ars**. Segundo os relatos, passava muitas horas por dia no confessionário, e gente de toda a França o procurava. A Igreja o proclamou padroeiro dos párocos."
+            },
+            {
+              "t": "h",
+              "x": "São Leopoldo Mandić (1866-1942)"
+            },
+            {
+              "t": "p",
+              "x": "Frade capuchinho, de origem croata, que viveu em Pádua, na Itália. Pequeno de corpo e grande de bondade, dedicou a vida a **confessar**, e é lembrado pela sua mansidão com os penitentes."
+            },
+            {
+              "t": "h",
+              "x": "São Pio de Pietrelcina (1887-1968)"
+            },
+            {
+              "t": "p",
+              "x": "Frade capuchinho italiano, o **Padre Pio**. Ficou conhecido por suas longas horas de confissão, e por ajudar muita gente a voltar a Deus."
+            },
+            {
+              "t": "h",
+              "x": "Santa Faustina Kowalska (1905-1938)"
+            },
+            {
+              "t": "p",
+              "x": "Religiosa polonesa, divulgou a devoção à **Divina Misericórdia**. A Igreja celebra a Festa da Divina Misericórdia no domingo seguinte à Páscoa."
+            },
+            {
+              "t": "h",
+              "x": "Santo Agostinho (354-430)"
+            },
+            {
+              "t": "p",
+              "x": "Passou anos longe de Deus. Escreveu *Confissões*, um livro que é uma longa oração de quem foi **encontrado** por Deus. Um dos maiores pensadores da história cristã."
+            }
+          ]
+        },
+        {
+          "title": "Oração aos santos confessores",
+          "blocks": [
+            {
+              "t": "prayer",
+              "title": "Peça a intercessão",
+              "x": "São João Maria Vianney, São Leopoldo Mandić,\nSão Pio de Pietrelcina, Santa Faustina,\nrogai por nós, pecadores.\nObtende-nos a graça de uma boa confissão,\ne a coragem de recomeçar sempre.\nAmém."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "IX",
+      "title": "Para Famílias e Situações Especiais",
+      "epigraph": {
+        "ref": "Mc 10,14"
+      },
+      "image": {
+        "q": [
+          "Let the little children come to me painting",
+          "Christ Blessing the Children",
+          "Suffer the little children Bloch"
+        ],
+        "any": [
+          "children",
+          "little",
+          "crianças",
+          "infants"
+        ]
+      },
+      "sections": [
+        {
+          "title": "A primeira confissão dos filhos",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "A Igreja pede que as crianças sejam preparadas para a **primeira confissão antes da primeira Comunhão** (Código de Direito Canônico, cân. 914). Em geral, isso acontece na catequese, por volta dos sete ou oito anos."
+            },
+            {
+              "t": "h",
+              "x": "O que ajuda os pais"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Falar de Deus como Pai** que ama e perdoa, e não como alguém que castiga.",
+                "**Explicar de forma simples** o que é pecado: dizer “não” ao amor.",
+                "Contar a **sua própria experiência** de confessar-se, com serenidade.",
+                "Ir à confissão **junto** com a criança: o exemplo vale mais que o discurso."
+              ]
+            },
+            {
+              "t": "h",
+              "x": "O que evitar"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Interrogar** a criança depois: o que ela confessou é segredo dela e do padre.",
+                "Usar a confissão como **ameaça** (“vou contar ao padre”).",
+                "Fazer uma lista enorme de pecados: **dois ou três** bastam."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Exame de consciência para crianças",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Leia com a criança, em voz suave. Ela marca só o que se lembra."
+            },
+            {
+              "t": "q",
+              "items": [
+                "Rezei de manhã e à noite? Fui à missa com atenção?",
+                "Respeitei o nome de Deus e de Jesus?",
+                "Obedeci ao papai e à mamãe? Respondi mal ou fiz birra?",
+                "Fui **gentil** com meus irmãos, colegas e professores?",
+                "Briguei, bati, xinguei ou fiz alguém chorar?",
+                "**Menti** ou escondi uma coisa errada que eu fiz?",
+                "Peguei algo que não era meu, ou colei na prova?",
+                "Falei mal de alguém? Fiz fofoca?",
+                "Fiquei com **inveja** ou raiva de alguém?",
+                "Compartilhei o que eu tenho? Ajudei quem precisava?",
+                "Usei o celular ou os jogos mais do que devia?",
+                "Deixei de fazer o bem que eu podia?"
+              ]
+            },
+            {
+              "t": "prayer",
+              "title": "Ato de contrição das crianças",
+              "x": "Meu Jesus, eu errei.\nEu me arrependo de ter feito coisas que não são boas.\nEu amo o Senhor e quero ser melhor.\nAjuda-me a não repetir.\nAmém."
+            }
+          ]
+        },
+        {
+          "title": "Adolescentes",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Na adolescência, a confissão fica mais difícil: vergonha, orgulho, dúvidas. Se você é adolescente, saiba que **o padre não vai contar nada a ninguém**, nem aos seus pais, e que tudo pode ser dito, mesmo o que parece muito sério."
+            },
+            {
+              "t": "p",
+              "x": "Se você é pai ou mãe, **convide, mas não force**. Respeite o tempo e a liberdade do seu filho. O melhor convite é o exemplo."
+            }
+          ]
+        },
+        {
+          "title": "Doentes e idosos",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Quem não pode sair de casa ou está internado também pode se confessar. Basta **avisar a paróquia**: o padre costuma visitar enfermos, em casa ou no hospital."
+            },
+            {
+              "t": "box",
+              "kind": "saiba",
+              "title": "Unção dos Enfermos",
+              "x": "Esse é outro sacramento, próprio para quem está doente ou idoso. Ele traz força, paz e, se necessário, também o perdão dos pecados. Peça ao padre."
+            }
+          ]
+        },
+        {
+          "title": "Em viagem ou longe de casa",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Você pode se confessar com **qualquer padre**, em qualquer paróquia. Santuários e igrejas centrais costumam ter horários fixos de confissão. Se for difícil achar, ligue para a secretaria da paróquia mais próxima e combine."
+            }
+          ]
+        },
+        {
+          "title": "Perguntas que você pode fazer ao padre",
+          "blocks": [
+            {
+              "t": "ul",
+              "items": [
+                "Como posso **vencer** este pecado que se repete?",
+                "Como **reparar** o mal que fiz a alguém?",
+                "Como **rezar melhor**, em uma vida corrida?",
+                "Como **perdoar** quem me feriu?",
+                "Posso ter um **acompanhamento espiritual** regular?"
+              ]
+            },
+            {
+              "t": "lines",
+              "label": "Minhas perguntas",
+              "n": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "X",
       "title": "Perguntas Frequentes",
       "epigraph": {
         "ref": "Jo 20,22-23"
@@ -1351,6 +2272,65 @@
                 [
                   "Preciso estar com a roupa “certa”?",
                   "Não. Vá com roupa decente e confortável. O que importa é o coração."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Glossário",
+          "break": true,
+          "blocks": [
+            {
+              "t": "faq",
+              "items": [
+                [
+                  "Absolvição",
+                  "As palavras do sacerdote que perdoam os pecados em nome de Cristo."
+                ],
+                [
+                  "Atrição",
+                  "Arrependimento imperfeito, por medo ou vergonha. Basta para a confissão."
+                ],
+                [
+                  "Confessor",
+                  "O sacerdote que ouve a confissão."
+                ],
+                [
+                  "Contrição",
+                  "Dor da alma por ter ofendido a Deus, com a decisão de não pecar mais."
+                ],
+                [
+                  "Exame de consciência",
+                  "Olhar a própria vida à luz dos mandamentos e do Evangelho."
+                ],
+                [
+                  "Ocasião de pecado",
+                  "Situação, lugar ou companhia que nos leva a pecar."
+                ],
+                [
+                  "Penitência",
+                  "Oração ou ato que o padre indica, como sinal de conversão e reparação."
+                ],
+                [
+                  "Propósito de emenda",
+                  "A decisão firme de mudar de vida."
+                ],
+                [
+                  "Satisfação",
+                  "Reparar o mal causado e cumprir a penitência."
+                ],
+                [
+                  "Selo sacramental",
+                  "O segredo absoluto da confissão."
+                ],
+                [
+                  "Escrúpulo",
+                  "Angústia excessiva, que vê pecado em tudo. Pede orientação de um confessor."
+                ],
+                [
+                  "Sacramento",
+                  "Sinal eficaz da graça, instituído por Cristo."
                 ]
               ]
             }
@@ -1500,6 +2480,91 @@
       ]
     },
     {
+      "title": "Meu exame da noite (7 dias)",
+      "break": true,
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Marque ao fim de cada dia. Em uma semana, você terá um retrato fiel da sua alma."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Dia",
+            "Agradeci",
+            "Pedi luz",
+            "Revi o dia",
+            "Pedi perdão",
+            "Decidi"
+          ],
+          "rows": [
+            [
+              "Segunda",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Terça",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Quarta",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Quinta",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Sexta",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Sábado",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Domingo",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "tall": true
+        },
+        {
+          "t": "lines",
+          "label": "O que mais se repetiu nesta semana",
+          "n": 4
+        }
+      ]
+    },
+    {
       "title": "Anotações para a próxima vez",
       "break": true,
       "blocks": [
@@ -1512,6 +2577,31 @@
           "t": "lines",
           "label": "O que o padre me aconselhou",
           "n": 8
+        }
+      ]
+    },
+    {
+      "title": "Diário de gratidão",
+      "break": true,
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Quem agradece vê melhor. Anote, depois da confissão, o que mudou em você."
+        },
+        {
+          "t": "lines",
+          "label": "Hoje eu agradeço por...",
+          "n": 5
+        },
+        {
+          "t": "lines",
+          "label": "Senti paz em...",
+          "n": 4
+        },
+        {
+          "t": "lines",
+          "label": "Peço a Deus ajuda para...",
+          "n": 4
         }
       ]
     }

@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       livro:
-        description: "Nome do arquivo em books/ (sem .json), ou 'todos'"
+        description: "Nome do arquivo em books/ (sem .json)"
         required: true
-        default: "todos"
+        default: "guia-confissao"
       imagens:
         description: "Buscar pinturas no Wikimedia Commons (domínio público)"
         required: false
@@ -26,7 +26,7 @@ jobs:
       - name: Validar nome do livro
         run: |
           echo "$LIVRO" | grep -Eq '^[a-z0-9-]+$' || { echo "Nome inválido"; exit 1; }
-          [ "$LIVRO" = "todos" ] || test -f "books/$LIVRO.json" || { echo "books/$LIVRO.json não existe"; exit 1; }
+          test -f "books/$LIVRO.json" || { echo "books/$LIVRO.json não existe"; exit 1; }
 
       - uses: actions/setup-python@v5
         with:
@@ -36,7 +36,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b
-          pip install weasyprint==70.0 requests
+          pip install weasyprint requests
 
       - name: Bíblia Figueiredo (CC BY 4.0)
         run: |
@@ -47,10 +47,7 @@ jobs:
         run: |
           FLAGS=""
           [ "$IMAGENS" = "false" ] && FLAGS="--no-images"
-          if [ "$LIVRO" = "todos" ]; then LISTA=(books/*.json); else LISTA=("books/$LIVRO.json"); fi
-          for f in "${LISTA[@]}"; do
-            python scripts/build_book.py "$f" --bible bible/biblia.json --out out $FLAGS
-          done
+          python scripts/build_book.py "books/$LIVRO.json" --bible bible/biblia.json --out out $FLAGS
 
       - uses: actions/upload-artifact@v4
         with:
@@ -58,4 +55,5 @@ jobs:
           path: |
             out/*.pdf
             out/*-creditos.txt
+            out/*-imagens.txt
           retention-days: 14

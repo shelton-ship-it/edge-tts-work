@@ -1,0 +1,134 @@
+@font-face { font-family: "Lora"; src: url("file://__FONTS__/Lora-Variable.ttf"); font-weight: 400 700; font-style: normal; }
+@font-face { font-family: "Lora"; src: url("file://__FONTS__/Lora-Italic-Variable.ttf"); font-weight: 400 700; font-style: italic; }
+
+:root { --navy:#0b1d5c; --gold:#b8891a; --gold2:#e3b341; --cream:#f8f1df; --ink:#1d2433; }
+@page { size: 148mm 210mm; margin: 18mm 15mm 20mm 15mm;
+  @top-center { content: string(run); font: italic 8pt "Lora"; color: #8a6a1f; }
+  @bottom-center { content: counter(page); font: 9pt "Lora"; color: #8a6a1f; } }
+@page cover { margin: 0; @top-center{content:none} @bottom-center{content:none} }
+@page tpage { @top-center{content:none} @bottom-center{content:none} }
+@page open { @top-center{content:none} }
+@page plain { }
+@page back { margin: 0; @top-center{content:none} @bottom-center{content:none} }
+
+html { font-family: "Lora", serif; font-size: 10.4pt; line-height: 1.5; color: var(--ink); }
+body { margin: 0; }
+p { margin: 0 0 2.6mm; text-align: left; orphans: 3; widows: 3; }
+strong { color: var(--navy); }
+.pb { break-before: page; }
+
+/* capa e contracapa */
+.cover, .back { page: cover; height: 210mm; width: 148mm; position: relative; background: radial-gradient(ellipse at 50% 38%, #1b3a9a 0%, #0b1d5c 55%, #06103a 100%); color: #fff; }
+.back { page: back; break-before: page; }
+.cover .frame, .back .frame { box-sizing: border-box; position: absolute; left: 7mm; right: 7mm; top: 7mm; bottom: 7mm; border: 0.6mm solid var(--gold2); padding: 11mm 9mm; text-align: center; }
+.brandtop { font-size: 8.5pt; letter-spacing: 0.35em; color: var(--gold2); font-weight: 600; height: 8mm; }
+.brandtop img { height: 8mm; width: 8mm; vertical-align: middle; margin-right: 3mm; border-radius: 50%; }
+.ring { width: 62mm; height: 62mm; margin: 6mm auto 2mm; position: relative; }
+.ring svg { position: absolute; left: 0; top: 0; width: 62mm; height: 62mm; }
+.ring .clogo { position: absolute; left: 11mm; top: 11mm; width: 40mm; height: 40mm; border-radius: 50%; }
+.arch { width: 70mm; height: 74mm; margin: 5mm auto 3mm; border-radius: 35mm 35mm 2mm 2mm; overflow: hidden; border: 0.8mm solid var(--gold2); }
+.arch img { width: 100%; height: 100%; object-fit: cover; }
+.ct { font-size: 25pt; line-height: 1.12; color: var(--gold2); margin: 4mm 0 2mm; font-weight: 700; }
+.cs { font-size: 11pt; font-style: italic; color: #fff; margin-top: 1mm; }
+.ctag { position: absolute; bottom: 12mm; left: 9mm; right: 9mm; font-size: 8.8pt; letter-spacing: 0.08em; color: #cfd6f3; }
+.orn { width: 36mm; height: 4mm; display: block; margin: 3mm auto; }
+.blogo { width: 46mm; height: 46mm; border-radius: 50%; margin: 32mm auto 8mm; display: block; }
+.bb { font-size: 13pt; letter-spacing: 0.3em; color: var(--gold2); font-weight: 700; }
+.bt2 { font-size: 10pt; font-style: italic; margin-top: 3mm; }
+.br { position: absolute; bottom: 12mm; left: 0; right: 0; font-size: 8.5pt; color: #cfd6f3; }
+
+/* folha de rosto */
+.tp { page: tpage; text-align: center; padding-top: 38mm; break-before: page; }
+.tp .tlogo { width: 30mm; height: 30mm; border-radius: 50%; }
+.tp h1 { font-size: 22pt; color: var(--navy); margin: 9mm 0 2mm; line-height: 1.15; }
+.tsub { font-style: italic; color: var(--gold); font-size: 11pt; margin-bottom: 12mm; }
+.tbrand { font-size: 12pt; letter-spacing: .25em; text-transform: uppercase; color: var(--navy); font-weight: 600; margin-top: 30mm; }
+.ted { font-size: 9pt; color: #777; margin-top: 2mm; }
+
+/* créditos */
+.cr { page: tpage; break-before: page; font-size: 8.4pt; line-height: 1.38; padding-top: 6mm; }
+.cr h4 { color: var(--navy); font-size: 9.2pt; margin: 3.2mm 0 1mm; text-transform: uppercase; letter-spacing: .06em; }
+.cr p { margin: 0 0 1.6mm; }
+.cr ul { margin: 0; padding-left: 4mm; } .cr li { margin-bottom: 1mm; word-break: break-word; }
+.cr .fine { color: #777; margin-top: 3mm; }
+
+/* sumário */
+.toc { break-before: page; page: tpage; }
+.tocT { font-size: 20pt; color: var(--navy); margin: 0 0 6mm; }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc li { margin-bottom: 3.2mm; font-size: 10.6pt; }
+.tl::after { content: leader(dotted) " "; color: #b9a060; }
+a.pn { text-decoration: none; color: var(--gold); font-weight: 600; }
+a.pn::after { content: target-counter(attr(href url), page); }
+
+/* abertura de parte */
+.open { page: open; break-before: page; text-align: center; padding-top: 8mm; }
+.pnum { color: var(--gold); letter-spacing: .35em; font-size: 9pt; font-weight: 600; }
+h1.chap { font-size: 24pt; color: var(--navy); line-height: 1.12; margin: 3mm 0 2mm; border: 0; string-set: run content(); }
+.open figure { margin: 5mm 0 2mm; }
+.open figure img { width: 100%; max-height: 82mm; object-fit: cover; border: 0.5mm solid var(--gold2); }
+.open figcaption { font-size: 8pt; font-style: italic; color: #777; margin-top: 1.2mm; }
+.epi { margin-top: 6mm; padding: 0 6mm; }
+.body { break-before: page; }
+
+/* títulos */
+h1 { font-size: 18pt; color: var(--navy); margin: 0 0 4mm; line-height: 1.15; }
+h2 { font-size: 13.5pt; color: var(--navy); margin: 7mm 0 3mm; line-height: 1.2; break-after: avoid; padding-bottom: 1.2mm; border-bottom: 0.35mm solid var(--gold2); }
+h3 { font-size: 10pt; color: var(--gold); margin: 4mm 0 1.4mm; text-transform: uppercase; letter-spacing: .06em; break-after: avoid; }
+.plain { page: plain; }
+.plain h1 { string-set: run content(); border-bottom: 0.35mm solid var(--gold2); padding-bottom: 1.5mm; }
+
+/* listas */
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1.4mm; break-inside: avoid; }
+ul.q { list-style: none; padding-left: 0; }
+ul.q li { display: flex; gap: 2.6mm; align-items: flex-start; margin-bottom: 2.2mm; }
+.cb { flex: 0 0 3.3mm; width: 3.3mm; height: 3.3mm; border: 0.35mm solid var(--navy); margin-top: 1.1mm; }
+
+/* caixas */
+.box { break-inside: avoid; margin: 3.5mm 0; padding: 2.8mm 3.6mm; border-left: 1.1mm solid var(--gold2); background: var(--cream); }
+.box.dica { border-left-color: var(--navy); background: #eef1fb; }
+.box.atencao { border-left-color: #a33a2a; background: #fbefe9; }
+.box .bt { font-weight: 700; color: var(--navy); font-size: 9.2pt; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 1mm; }
+.box p { margin: 0; font-size: 9.8pt; }
+
+/* versículos */
+.verse { margin: 3.5mm 0; padding: 0 0 0 4mm; border-left: 0.8mm solid var(--gold2); break-inside: avoid; }
+.verse p { font-style: italic; margin: 0 0 1mm; font-size: 10.2pt; }
+.verse sup { font-size: 6.5pt; color: var(--gold); font-style: normal; margin-right: .4mm; }
+.verse .ref { font-size: 8.4pt; color: var(--gold); font-weight: 600; letter-spacing: .04em; }
+.verse.epig { border-left: 0; padding: 0; text-align: center; }
+.verse.epig p { text-align: center; }
+
+/* orações */
+.prayer { break-inside: avoid; margin: 4mm 0; padding: 3.4mm 4.4mm; background: var(--cream); border-top: 0.7mm solid var(--gold2); border-bottom: 0.7mm solid var(--gold2); text-align: center; }
+.prayer .pt { font-size: 8.6pt; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 1.6mm; }
+.prayer p { margin: 0; font-style: italic; text-align: center; }
+
+/* diálogo, passos, faq */
+.dialog { width: 100%; border-collapse: collapse; margin: 2mm 0 3mm; }
+.dialog td { padding: 1.6mm 1.4mm; vertical-align: top; border-bottom: 0.2mm solid #e5dcc2; font-size: 9.8pt; }
+.dialog tr { break-inside: avoid; }
+.who { width: 15mm; color: var(--gold); font-weight: 700; font-size: 8.6pt; text-transform: uppercase; letter-spacing: .05em; }
+.steps { margin: 3mm 0; }
+.step { display: flex; gap: 3.2mm; align-items: center; margin-bottom: 2.6mm; padding: 2mm 3mm; background: var(--cream); break-inside: avoid; }
+.sn { flex: 0 0 8mm; width: 8mm; height: 8mm; line-height: 8mm; text-align: center; border-radius: 50%; background: var(--navy); color: var(--gold2); font-weight: 700; }
+.faq { margin-bottom: 3mm; break-inside: avoid; }
+.fq { font-weight: 700; color: var(--navy); }
+.fa { font-size: 9.9pt; }
+
+/* tabelas e linhas */
+.tbl { width: 100%; border-collapse: collapse; margin: 2mm 0; font-size: 9.2pt; }
+.tbl th { background: var(--navy); color: #fff; text-align: left; padding: 1.6mm 2mm; font-size: 8.6pt; }
+.tbl td { padding: 1.7mm 2mm; border-bottom: 0.2mm solid #ddd0a8; vertical-align: top; }
+.tbl tr { break-inside: avoid; }
+.tbl td:first-child { font-weight: 700; color: var(--navy); }
+.tbl.tall td { height: 7mm; padding: 1mm 2mm; }
+.wl { margin-bottom: 4mm; } .wlt { font-weight: 700; color: var(--navy); font-size: 9.6pt; margin-bottom: 1mm; }
+.ln { border-bottom: 0.25mm solid #9aa; height: 7.4mm; }
+
+/* sobre */
+.about { text-align: center; page: plain; padding-top: 14mm; }
+.alogo { width: 24mm; height: 24mm; border-radius: 50%; }
+.about h1 { margin-top: 5mm; string-set: run ""; }
+.about p { text-align: center; font-size: 10.6pt; }

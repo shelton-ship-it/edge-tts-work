@@ -15,6 +15,7 @@ import math
 import os
 import re
 import sys
+import time
 
 import requests
 
@@ -67,6 +68,18 @@ class Bible:
 
 
 # ---------------------------------------------------------------- Imagens (Commons)
+def baixar(url, **kw):
+    """GET com novas tentativas quando o Commons limita os pedidos (429/5xx)."""
+    for n in range(5):
+        r = requests.get(url, headers=UA, **kw)
+        if r.status_code != 429 and r.status_code < 500:
+            break
+        ra = r.headers.get("Retry-After", "")
+        time.sleep(min(int(ra) if ra.isdigit() else 5 * (n + 1), 60))
+    r.raise_for_status()
+    return r
+
+
 class Images:
     def __init__(self, cache, enabled=True):
         self.cache, self.enabled, self.used = cache, enabled, []
@@ -95,11 +108,10 @@ class Images:
             return None
         q = spec["q"]
         try:
-            r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=40, params={
+            r = baixar("https://commons.wikimedia.org/w/api.php", timeout=40, params={
                 "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 25,
                 "gsrsearch": f"filetype:bitmap {q}", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
                 "iiurlwidth": 1920})
-            r.raise_for_status()
             pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
         except Exception as e:  # noqa: BLE001
             print(f"::warning::Commons indisponível para '{q}': {e}", file=sys.stderr)
@@ -120,8 +132,8 @@ class Images:
             path = os.path.join(self.cache, f"{p['pageid']}.jpg")
             try:
                 if not os.path.exists(path):
-                    img = requests.get(url, headers=UA, timeout=90)
-                    img.raise_for_status()
+                    img = baixar(url, timeout=90)
+                    time.sleep(1)
                     open(path, "wb").write(img.content)
             except Exception as e:  # noqa: BLE001
                 print(f"::warning::falha ao baixar {url}: {e}", file=sys.stderr)
@@ -271,7 +283,7 @@ class Builder:
                 candles += f'<path d="M{x+3} 1 C{x+8} 7 {x+6} 11 {x+3} 11 C{x} 11 {x-2} 7 {x+3} 1Z" fill="#d8961f"/>'
         svg = f'<svg class="velas" viewBox="0 0 130 30" xmlns="http://www.w3.org/2000/svg">{candles}</svg>'
         return (f'<div class="day">{svg}<div class="dn">{s["day"]}º dia</div><h2 class="dt">{esc(s["title"])}</h2>'
-                f'{self.verse(s["ref"])}<p class="med">{esc(nw(s["x"]))}</p>'
+                f'{self.verse(s["ref"])}<p class="med"><span class="ini">{esc(s["x"][0])}</span>{esc(nw(s["x"][1:]))}</p>'
                 f'<div class="exv"><span class="lb">O meu pedido</span><p>{esc(nw(s["prayer"]))}</p></div>'
                 f'<div class="fita"><span class="lb">Gesto de hoje</span><p>{esc(nw(s["gesture"]))}</p></div>'
                 '<div class="hoje">Hoje coloco diante de Deus:<div class="ln"></div><div class="ln"></div><div class="ln"></div></div>'

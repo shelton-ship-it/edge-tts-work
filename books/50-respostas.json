@@ -1,0 +1,3491 @@
+{
+ "slug": "50-respostas",
+ "theme": "codex",
+ "howto_title": "Como usar este livro",
+ "title": "50 Respostas Bíblicas para Defender a Fé Católica",
+ "cover_title": [
+  "50 Respostas",
+  "Bíblicas"
+ ],
+ "subtitle": "para Defender a Fé Católica",
+ "tagline": "Com clareza, com a Bíblia e com caridade",
+ "brand": "Ave Maria Mater Dei",
+ "year": 2026,
+ "edition": "Edição digital 1.0",
+ "cover_image": {
+  "q": "Raphael Disputation of the Holy Sacrament",
+  "must": "Raphael",
+  "caption": "A disputa do Santíssimo Sacramento, Rafael"
+ },
+ "disclaimer": "Este livro é um auxílio de estudo, baseado na Sagrada Escritura, no Catecismo da Igreja Católica e na tradição da Igreja. Não substitui o Magistério nem a orientação de um sacerdote. As objeções são apresentadas como costumam ser ouvidas e não representam todos os cristãos de outras comunidades.",
+ "about": {
+  "title": "Sobre a Ave Maria Mater Dei",
+  "x": "A **Ave Maria Mater Dei** é uma página dedicada a levar a fé católica de forma simples, bonita e acessível: orações, o Evangelho do dia, quizzes, vídeos e guias de oração.\n\nSe este livro ajudou você, **siga a nossa página** e indique a quem quer conhecer melhor a fé."
+ },
+ "front": [
+  {
+   "title": "Antes de começar",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Este livro nasceu de uma cena comum: alguém faz uma pergunta sobre a fé católica, num almoço, no trabalho ou numa mensagem, e a resposta certa só aparece horas depois. Ou não aparece."
+    },
+    {
+     "t": "p",
+     "x": "Defender a fé não é vencer discussões. São Pedro pede que estejamos sempre prontos a responder a quem nos pede a razão da nossa esperança, e pede que isso seja feito com mansidão e respeito. A resposta é um serviço prestado a uma pessoa."
+    },
+    {
+     "t": "verse",
+     "ref": "1Pd 3,15"
+    },
+    {
+     "t": "h",
+     "x": "Sete regras para uma boa conversa"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Reze antes.** Quem converte é Deus.",
+      "**Escute até o fim.** Muitas vezes a pergunta verdadeira vem depois.",
+      "**Comece pelo que une:** o amor a Cristo e à sua Palavra.",
+      "**Responda uma coisa de cada vez.** Não aceite dez perguntas ao mesmo tempo.",
+      "**Admita quando não souber** e prometa procurar.",
+      "**Nunca ridicularize** a fé do outro.",
+      "**Saiba parar.** Uma amizade preservada é uma porta aberta."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Como usar este livro",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "São cinquenta respostas, divididas em sete partes. Você pode ler em ordem ou ir direto à pergunta que lhe fizeram, pelo sumário ou pelo índice rápido no final. Cada resposta segue o mesmo caminho:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Trecho",
+      "Para que serve"
+     ],
+     "rows": [
+      [
+       "O que dizem",
+       "A objeção como costuma ser feita."
+      ],
+      [
+       "Resposta curta",
+       "Para quando há só um minuto."
+      ],
+      [
+       "Na Bíblia",
+       "O texto para abrir e ler junto."
+      ],
+      [
+       "Entenda",
+       "O raciocínio, com calma."
+      ],
+      [
+       "Se insistirem",
+       "A réplica mais frequente."
+      ],
+      [
+       "Para guardar",
+       "Uma frase para a memória."
+      ],
+      [
+       "Catecismo",
+       "Os números para se aprofundar."
+      ]
+     ]
+    },
+    {
+     "t": "box",
+     "kind": "saiba",
+     "title": "Sobre a numeração bíblica",
+     "x": "A Bíblia Figueiredo segue a Vulgata. Em alguns capítulos, sobretudo nos Salmos, a numeração pode diferir em um número ou um versículo da sua Bíblia."
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "num": "I",
+   "title": "A Bíblia e a Tradição",
+   "epigraph": {
+    "ref": "1Tm 3,15"
+   },
+   "sections": [
+    {
+     "title": "Onde está isso na Bíblia?",
+     "num": 1,
+     "objection": "Se não está na Bíblia, eu não aceito.",
+     "keep": "A Bíblia nasceu na Igreja e manda guardar a Tradição.",
+     "cic": "80 a 82 e 97",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Se não está na Bíblia, eu não aceito."
+      },
+      {
+       "t": "curta",
+       "x": "A própria Bíblia não diz que tudo precisa estar nela. Ela manda guardar também o que os apóstolos ensinaram de viva voz."
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 11,2"
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 20,30"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Antes de existir o Novo Testamento completo, já existia a Igreja: ela pregava, batizava e celebrava a Eucaristia. Os primeiros cristãos receberam a fé primeiro pelos ouvidos. Os escritos vieram depois, nascidos dentro dessa vida e para servi-la."
+      },
+      {
+       "t": "p",
+       "x": "A ideia de que só a Escritura vale, chamada de *Sola Scriptura*, não aparece em nenhum versículo. Quem a defende precisa, então, aceitar um princípio que a Bíblia não ensina. Para o católico, Escritura e Tradição vêm da mesma fonte, que é Deus, e o Magistério está a serviço das duas, não acima delas."
+      },
+      {
+       "t": "insist",
+       "q": "Mas 2Tm 3,16 diz que a Escritura é suficiente.",
+       "a": "O texto diz que ela é útil para ensinar e corrigir. Útil e indispensável, sim. Única, ele não diz. E, quando Paulo escreveu, “Escritura” era sobretudo o Antigo Testamento."
+      },
+      {
+       "t": "selo",
+       "x": "A Bíblia nasceu na Igreja e manda guardar a Tradição.",
+       "cic": "80 a 82 e 97"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Quem é a coluna da verdade?",
+     "num": 2,
+     "objection": "A minha única autoridade é a Bíblia, não uma igreja.",
+     "keep": "Cristo deixou uma Igreja que ensina, não só um texto.",
+     "cic": "85 a 87 e 171",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A minha única autoridade é a Bíblia, não uma igreja."
+      },
+      {
+       "t": "curta",
+       "x": "A Bíblia chama a Igreja do Deus vivo de coluna e firmamento da verdade."
+      },
+      {
+       "t": "verse",
+       "ref": "1Tm 3,15"
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 18,17"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Jesus não entregou um livro aos apóstolos. Entregou uma missão, com autoridade para ensinar em seu nome. Quando houver conflito entre irmãos, ele não manda cada um abrir o seu exemplar: manda recorrer à Igreja."
+      },
+      {
+       "t": "p",
+       "x": "Uma autoridade que ensina não diminui a Bíblia. Pelo contrário, protege o seu sentido. Um texto sozinho não responde quando dois leitores sinceros entendem coisas opostas; alguém precisa poder dizer o que os apóstolos quiseram ensinar."
+      },
+      {
+       "t": "insist",
+       "q": "Igreja é o povo, não uma instituição.",
+       "a": "É o povo de Deus, e esse povo tem pastores, decisões e disciplina. Em Atos 15, os apóstolos e anciãos se reúnem, decidem uma disputa e a decisão vale para todos."
+      },
+      {
+       "t": "selo",
+       "x": "Cristo deixou uma Igreja que ensina, não só um texto.",
+       "cic": "85 a 87 e 171"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Quem definiu quais livros são da Bíblia?",
+     "num": 3,
+     "objection": "A Bíblia caiu pronta, a Igreja não tem nada com isso.",
+     "keep": "O índice da Bíblia é um fruto da Tradição.",
+     "cic": "120",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A Bíblia caiu pronta, a Igreja não tem nada com isso."
+      },
+      {
+       "t": "curta",
+       "x": "Nenhum livro da Bíblia traz a lista dos livros da Bíblia. Foi a Igreja que a reconheceu, guiada pelo Espírito Santo."
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 16,13"
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 10,16"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Nos primeiros séculos circulavam muitos escritos, alguns com nomes de apóstolos, que não eram autênticos. Os cristãos precisavam saber o que ler na liturgia. Os concílios de Hipona (393) e Cartago (397) apresentaram a lista que os católicos usam até hoje, depois confirmada em Florença e definida em Trento (1546)."
+      },
+      {
+       "t": "p",
+       "x": "A Igreja não inventou a inspiração dos livros: ela a reconheceu. Mas, ao aceitar o índice do Novo Testamento, todo cristão já confia no discernimento da Igreja antiga."
+      },
+      {
+       "t": "insist",
+       "q": "Os livros se impõem sozinhos a quem tem o Espírito.",
+       "a": "Então não teria havido dúvidas entre cristãos santos sobre Hebreus, Tiago ou o Apocalipse. Houve, e foi a Igreja que as resolveu."
+      },
+      {
+       "t": "selo",
+       "x": "O índice da Bíblia é um fruto da Tradição.",
+       "cic": "120"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Rembrandt Moses with the Ten Commandments",
+      "must": "Rembrandt",
+      "caption": "Moisés com as tábuas da Lei, Rembrandt"
+     }
+    },
+    {
+     "title": "Por que a Bíblia católica tem sete livros a mais?",
+     "num": 4,
+     "objection": "Vocês acrescentaram livros para justificar doutrinas.",
+     "keep": "Sete livros não foram postos: foram retirados por outros.",
+     "cic": "120 e 138",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Vocês acrescentaram livros para justificar doutrinas."
+      },
+      {
+       "t": "curta",
+       "x": "Os católicos não acrescentaram: conservaram os livros que os primeiros cristãos usavam na versão grega do Antigo Testamento."
+      },
+      {
+       "t": "verse",
+       "ref": "Sb 3,1"
+      },
+      {
+       "t": "verse",
+       "ref": "2Mc 12,46"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "São Tobias, Judite, Sabedoria, Eclesiástico, Baruc, 1 e 2 Macabeus, além de partes de Ester e Daniel. Eles estavam na Septuaginta, a tradução grega muito usada no tempo dos apóstolos, e o Novo Testamento costuma citar o Antigo por ela."
+      },
+      {
+       "t": "p",
+       "x": "No século XVI, Lutero colocou esses livros à parte, como leitura proveitosa, mas sem a mesma autoridade, seguindo o cânon hebraico. Trento, em 1546, apenas reafirmou o que já constava nas listas antigas, mais de mil anos antes da Reforma."
+      },
+      {
+       "t": "insist",
+       "q": "Os judeus não aceitam esses livros.",
+       "a": "Os judeus também não aceitam o Novo Testamento. O cânon cristão é reconhecido pela Igreja fundada por Cristo, e não por quem não o recebeu."
+      },
+      {
+       "t": "selo",
+       "x": "Sete livros não foram postos: foram retirados por outros.",
+       "cic": "120 e 138"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "A Igreja Católica não proibia ler a Bíblia?",
+     "num": 5,
+     "objection": "Antigamente o povo era proibido de ler a Palavra.",
+     "keep": "A Igreja guardou a Bíblia e quer que você a leia.",
+     "cic": "131 a 133",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Antigamente o povo era proibido de ler a Palavra."
+      },
+      {
+       "t": "curta",
+       "x": "A Igreja sempre leu a Bíblia na liturgia e a copiou durante séculos. O que ela restringiu, em certas épocas e lugares, foram traduções consideradas infiéis."
+      },
+      {
+       "t": "verse",
+       "ref": "Ne 8,8"
+      },
+      {
+       "t": "verse",
+       "ref": "At 8,30-31"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Antes da imprensa, um exemplar custava meses de trabalho e muita gente não sabia ler. Foram sobretudo monges que copiaram o texto, letra por letra. O povo o conhecia pela pregação, pelos cantos, pelos vitrais e pelas imagens. O primeiro grande livro impresso por Gutenberg foi a Bíblia latina, a Vulgata."
+      },
+      {
+       "t": "p",
+       "x": "Houve normas severas sobre traduções em tempos de conflito, e é honesto reconhecer isso. Hoje a Igreja recomenda a leitura frequente a todos os fiéis. São Jerônimo já ensinava que ignorar as Escrituras é ignorar o próprio Cristo."
+      },
+      {
+       "t": "insist",
+       "q": "Católico não conhece a Bíblia.",
+       "a": "Alguns conhecem pouco, e devem mudar isso. Mas em cada Missa se proclamam leituras do Antigo e do Novo Testamento, e quem acompanha os três anos do ciclo dominical ouve boa parte dela."
+      },
+      {
+       "t": "selo",
+       "x": "A Igreja guardou a Bíblia e quer que você a leia.",
+       "cic": "131 a 133"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Posso interpretar a Bíblia sozinho?",
+     "num": 6,
+     "objection": "O Espírito Santo me ensina direto, não preciso de ninguém.",
+     "keep": "Leio com o coração aberto e com a Igreja.",
+     "cic": "85 e 111 a 114",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "O Espírito Santo me ensina direto, não preciso de ninguém."
+      },
+      {
+       "t": "curta",
+       "x": "A leitura pessoal é um dom, mas a própria Escritura avisa que ela não nasce da vontade de cada um e tem pontos difíceis."
+      },
+      {
+       "t": "verse",
+       "ref": "2Pd 1,21"
+      },
+      {
+       "t": "verse",
+       "ref": "2Pd 3,16"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "São Pedro reconhece que há nas cartas de Paulo pontos difíceis, que pessoas sem instrução distorcem para a própria perda. O eunuco de Atos 8, lendo Isaías, confessa que não entende sem alguém que o guie."
+      },
+      {
+       "t": "p",
+       "x": "O católico pode e deve meditar a Palavra. Faz isso prestando atenção ao conjunto da Bíblia, à Tradição viva da Igreja e à harmonia entre as verdades da fé. Assim a oração pessoal não se transforma em opinião pessoal com versículo ao lado."
+      },
+      {
+       "t": "insist",
+       "q": "1Jo 2,27 diz que não precisamos de mestres.",
+       "a": "João escreve essa carta ensinando. Ele adverte contra falsos mestres que traziam novidades; pede que permaneçam no que receberam desde o princípio."
+      },
+      {
+       "t": "selo",
+       "x": "Leio com o coração aberto e com a Igreja.",
+       "cic": "85 e 111 a 114"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Rembrandt Apostle Paul",
+      "must": "Rembrandt",
+      "caption": "O apóstolo Paulo, Rembrandt"
+     }
+    },
+    {
+     "title": "Tradição não é coisa de fariseu?",
+     "num": 7,
+     "objection": "Jesus condenou as tradições dos homens.",
+     "keep": "Há tradição que anula a Palavra e Tradição que a transmite.",
+     "cic": "75 a 83",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Jesus condenou as tradições dos homens."
+      },
+      {
+       "t": "curta",
+       "x": "Jesus condenou tradições humanas que anulavam o mandamento de Deus, não a Tradição recebida dos apóstolos."
+      },
+      {
+       "t": "verse",
+       "ref": "Mc 7,8"
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 11,23"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "No episódio do Corbã, um filho declarava seus bens consagrados para não socorrer os pais. A regra humana servia de desculpa para quebrar a lei. É isso que Jesus reprova."
+      },
+      {
+       "t": "p",
+       "x": "Já São Paulo elogia os coríntios por guardarem as tradições que ele transmitiu. É preciso distinguir a Tradição apostólica, que é parte do depósito da fé, dos costumes locais, que podem nascer, mudar ou desaparecer, como certas devoções e disciplinas."
+      },
+      {
+       "t": "insist",
+       "q": "Como saber qual é qual?",
+       "a": "A Tradição apostólica é a fé professada por toda a Igreja, em continuidade desde as origens e ensinada pelo Magistério. O costume é o modo de viver essa fé num tempo e lugar."
+      },
+      {
+       "t": "selo",
+       "x": "Há tradição que anula a Palavra e Tradição que a transmite.",
+       "cic": "75 a 83"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Apocalipse não proíbe acrescentar?",
+     "num": 8,
+     "objection": "Apocalipse 22 condena quem acrescenta à Bíblia.",
+     "keep": "A revelação está completa; a compreensão dela cresce.",
+     "cic": "66 e 67",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Apocalipse 22 condena quem acrescenta à Bíblia."
+      },
+      {
+       "t": "curta",
+       "x": "O aviso protege o próprio livro do Apocalipse contra copistas que o alterassem. Ele não fala de um índice da Bíblia."
+      },
+      {
+       "t": "verse",
+       "ref": "Ap 22,19"
+      },
+      {
+       "t": "verse",
+       "ref": "Dt 4,2"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "João fala “deste livro”, o da profecia que escreveu. O Apocalipse nem sempre ocupou o último lugar nas coleções antigas. Moisés deu aviso parecido no Deuteronômio e, se aquilo proibisse novos escritos, não poderíamos aceitar os profetas nem os Evangelhos."
+      },
+      {
+       "t": "p",
+       "x": "A Igreja ensina que não haverá nova revelação pública antes da volta gloriosa de Cristo. O que ela faz é compreender cada vez melhor o que já foi revelado, sem acrescentar um novo evangelho."
+      },
+      {
+       "t": "insist",
+       "q": "Os dogmas são acréscimos.",
+       "a": "Um dogma não cria uma verdade: declara com clareza que ela pertence à fé recebida, muitas vezes para responder a uma dúvida ou erro. A palavra Trindade também não está na Bíblia."
+      },
+      {
+       "t": "selo",
+       "x": "A revelação está completa; a compreensão dela cresce.",
+       "cic": "66 e 67"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    }
+   ],
+   "image": {
+    "q": "Caravaggio Saint Jerome Writing",
+    "must": "Caravaggio",
+    "caption": "São Jerônimo escrevendo, Caravaggio"
+   }
+  },
+  {
+   "num": "II",
+   "title": "A Igreja, Pedro e o Papa",
+   "epigraph": {
+    "ref": "Mt 16,18"
+   },
+   "sections": [
+    {
+     "title": "Jesus fundou mesmo uma Igreja?",
+     "num": 9,
+     "objection": "Religião não salva. Jesus não fundou religião nenhuma.",
+     "keep": "Não há Cabeça sem Corpo.",
+     "cic": "763 a 766",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Religião não salva. Jesus não fundou religião nenhuma."
+      },
+      {
+       "t": "curta",
+       "x": "Jesus disse claramente que edificaria a sua Igreja, escolheu Doze e lhes deu uma missão que dura até o fim do mundo."
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 16,18"
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 28,19"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Ele não reuniu apenas admiradores: formou um grupo, deu-lhe um chefe, um rito de entrada, uma ceia a repetir e o poder de perdoar. Isso é uma comunidade visível, com vida própria."
+      },
+      {
+       "t": "p",
+       "x": "A palavra “católica” quer dizer universal. Santo Inácio de Antioquia, discípulo da geração apostólica, já a usava por volta do ano 107. A promessa de Jesus de estar conosco todos os dias exclui a ideia de que a Igreja tenha desaparecido por séculos até alguém a reconstruir."
+      },
+      {
+       "t": "insist",
+       "q": "O que importa é ter Jesus no coração.",
+       "a": "Importa muito. E quem ama Jesus acolhe o que ele quis, inclusive o seu Corpo, que é a Igreja. Paulo ouviu no caminho de Damasco que perseguir a Igreja era perseguir o próprio Cristo."
+      },
+      {
+       "t": "selo",
+       "x": "Não há Cabeça sem Corpo.",
+       "cic": "763 a 766"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "A pedra não é o próprio Cristo?",
+     "num": 10,
+     "objection": "Pedro é só uma pedrinha; a rocha é Jesus.",
+     "keep": "Cristo é o alicerce; Pedro, a rocha que ele escolheu.",
+     "cic": "552, 553 e 881",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Pedro é só uma pedrinha; a rocha é Jesus."
+      },
+      {
+       "t": "curta",
+       "x": "Cristo é o fundamento principal, e foi ele quem quis fazer de Simão a rocha visível, mudando o seu nome."
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 1,42"
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 16,19"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Jesus falava aramaico, e Cefas significa rocha, a mesma palavra para o nome e para o fundamento. A diferença em grego entre *Petros* e *petra* vem de que um nome de homem pede forma masculina."
+      },
+      {
+       "t": "p",
+       "x": "A Pedro são dadas as chaves do Reino, imagem do mordomo que administra a casa em nome do rei, como em Isaías 22. Depois, Jesus reza para que a fé de Pedro não desfaleça e lhe confia o seu rebanho inteiro."
+      },
+      {
+       "t": "insist",
+       "q": "Os outros também receberam poder de ligar e desligar.",
+       "a": "Sim, o conjunto dos apóstolos recebeu. Mas as chaves e a ordem de apascentar e confirmar os irmãos foram ditas pessoalmente a Pedro."
+      },
+      {
+       "t": "selo",
+       "x": "Cristo é o alicerce; Pedro, a rocha que ele escolheu.",
+       "cic": "552, 553 e 881"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "El Greco Saint Peter and Saint Paul",
+      "must": "Greco",
+      "caption": "São Pedro e São Paulo, El Greco"
+     }
+    },
+    {
+     "title": "O Papa é infalível? Ele não peca?",
+     "num": 11,
+     "objection": "Como um homem pecador pode ser infalível?",
+     "keep": "Deus protege o ensinamento, mesmo por mãos frágeis.",
+     "cic": "889 a 892",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Como um homem pecador pode ser infalível?"
+      },
+      {
+       "t": "curta",
+       "x": "Infalibilidade não é ausência de pecado. É a assistência de Deus para que o Papa não ensine o erro quando define solenemente uma verdade de fé ou de moral."
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 22,32"
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 21,17"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "O Papa se confessa, pode errar em opiniões, previsões, decisões de governo e conversas. A garantia vale em condições precisas: quando fala como pastor de todos os fiéis e proclama, em ato definitivo, uma doutrina. Os bispos unidos a ele também gozam dela, sobretudo num concílio."
+      },
+      {
+       "t": "p",
+       "x": "É um dom para o povo, não um privilégio pessoal. Pedro negou o Mestre e, mesmo assim, recebeu a missão de confirmar os irmãos. A força não vem do homem."
+      },
+      {
+       "t": "insist",
+       "q": "Paulo repreendeu Pedro, logo ele errava.",
+       "a": "Em Gálatas 2, Paulo corrige o comportamento de Pedro, que evitou comer com pagãos. Não corrige um ensinamento definido. Conduta falha e infalibilidade são coisas diferentes."
+      },
+      {
+       "t": "selo",
+       "x": "Deus protege o ensinamento, mesmo por mãos frágeis.",
+       "cic": "889 a 892"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "De onde vem a autoridade dos bispos?",
+     "num": 12,
+     "objection": "Os apóstolos morreram e acabou.",
+     "keep": "A fé chegou até mim por uma corrente de testemunhas.",
+     "cic": "77 e 860 a 862",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Os apóstolos morreram e acabou."
+      },
+      {
+       "t": "curta",
+       "x": "Os próprios apóstolos deixaram sucessores, impondo as mãos e mandando que estes fizessem o mesmo."
+      },
+      {
+       "t": "verse",
+       "ref": "At 1,20"
+      },
+      {
+       "t": "verse",
+       "ref": "2Tm 2,2"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Quando Judas faltou, a comunidade não deixou o lugar vazio: escolheu Matias. Paulo manda Timóteo e Tito constituir presbíteros e não impor as mãos apressadamente a ninguém."
+      },
+      {
+       "t": "p",
+       "x": "São Clemente de Roma, por volta do ano 96, já explica que os apóstolos cuidaram para que outros homens aprovados lhes sucedessem. A sucessão é como uma corrente: cada bispo é ordenado por outro, até chegar aos Doze."
+      },
+      {
+       "t": "insist",
+       "q": "O que conta é a sucessão da doutrina, não a das mãos.",
+       "a": "A Igreja afirma as duas juntas. A sucessão das mãos existe justamente para guardar a doutrina, e a doutrina mostra se o pastor é fiel."
+      },
+      {
+       "t": "selo",
+       "x": "A fé chegou até mim por uma corrente de testemunhas.",
+       "cic": "77 e 860 a 862"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Por que chamar o padre de “pai”?",
+     "num": 13,
+     "objection": "Jesus proibiu chamar alguém de pai na terra.",
+     "keep": "Só Deus é Pai na origem; outros o são por participação.",
+     "cic": "239 e 1549 a 1551",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Jesus proibiu chamar alguém de pai na terra."
+      },
+      {
+       "t": "curta",
+       "x": "Jesus usa linguagem forte contra a vaidade dos títulos. Ele não proíbe a palavra, que a própria Bíblia usa muitas vezes para pais naturais e espirituais."
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 23,9"
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 4,15"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Se a frase fosse uma proibição literal, não poderíamos chamar o nosso pai de pai, nem usar “mestre” ou “doutor”, que significa quem ensina. Jesus mesmo fala de pai Abraão numa parábola."
+      },
+      {
+       "t": "p",
+       "x": "São Paulo se apresenta como quem gerou os coríntios pelo Evangelho e chama Timóteo de filho. O padre é chamado pai porque, pelo Batismo e pela Palavra, serve ao nascimento e ao crescimento da vida da graça. Toda paternidade, porém, vem de Deus."
+      },
+      {
+       "t": "insist",
+       "q": "Mas é um título de honra.",
+       "a": "Deveria ser um título de serviço. A advertência de Jesus continua valendo para qualquer líder, de qualquer igreja, que queira os primeiros lugares."
+      },
+      {
+       "t": "selo",
+       "x": "Só Deus é Pai na origem; outros o são por participação.",
+       "cic": "239 e 1549 a 1551"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Por que os padres não se casam?",
+     "num": 14,
+     "objection": "A Bíblia diz que o bispo deve ser marido de uma só mulher.",
+     "keep": "É um dom abraçado, não um desprezo do matrimônio.",
+     "cic": "1579 e 1580",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A Bíblia diz que o bispo deve ser marido de uma só mulher."
+      },
+      {
+       "t": "curta",
+       "x": "O celibato é uma disciplina da Igreja latina, inspirada no exemplo de Jesus, e não um dogma. Há padres casados nas Igrejas católicas orientais."
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 7,32-33"
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 19,12"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "O texto sobre “uma só mulher” limita quem podia ser ordenado: não alguém com várias uniões. Não obriga a casar, ou o próprio Paulo, solteiro, e Jesus estariam excluídos."
+      },
+      {
+       "t": "p",
+       "x": "O celibato é escolhido livremente, como entrega inteira a Deus e ao povo, e sinal do Reino futuro, onde não se casa. Por ser disciplina, a Igreja pode modificá-la, mas a considera um grande dom."
+      },
+      {
+       "t": "insist",
+       "q": "Proibir o casamento é doutrina de demônios (1Tm 4).",
+       "a": "Paulo fala de quem considera o casamento mau. A Igreja o considera sagrado, um sacramento. Ninguém é proibido de casar: o candidato ao sacerdócio latino escolhe outro chamado."
+      },
+      {
+       "t": "selo",
+       "x": "É um dom abraçado, não um desprezo do matrimônio.",
+       "cic": "1579 e 1580"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Se todos somos sacerdotes, para que padre?",
+     "num": 15,
+     "objection": "Todo crente é sacerdote, não precisa de outro.",
+     "keep": "Um só Sacerdote, muitos modos de participar.",
+     "cic": "1546 e 1547",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Todo crente é sacerdote, não precisa de outro."
+      },
+      {
+       "t": "curta",
+       "x": "Todos os batizados participam do sacerdócio de Cristo, e alguns são chamados a servir os demais por um sacerdócio ministerial."
+      },
+      {
+       "t": "verse",
+       "ref": "1Pd 2,9"
+      },
+      {
+       "t": "verse",
+       "ref": "At 14,22"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "No Antigo Testamento, Israel inteiro era chamado reino de sacerdotes e, mesmo assim, havia sacerdotes para o culto. As duas coisas não se excluem."
+      },
+      {
+       "t": "p",
+       "x": "O sacerdócio comum se exerce na oração, no testemunho e na oferta da própria vida. O ministerial existe para pregar, celebrar os sacramentos e apascentar em nome de Cristo. Não é uma classe superior em santidade: é um serviço diferente."
+      },
+      {
+       "t": "insist",
+       "q": "Só existe um sacerdote: Jesus (Hebreus).",
+       "a": "Exato, e é o que a Igreja ensina. Os padres não somam um sacerdócio novo: tornam presente o único sacerdócio de Cristo."
+      },
+      {
+       "t": "selo",
+       "x": "Um só Sacerdote, muitos modos de participar.",
+       "cic": "1546 e 1547"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Murillo The Good Shepherd",
+      "must": "Murillo",
+      "caption": "O Bom Pastor, Murillo"
+     }
+    },
+    {
+     "title": "E os escândalos na Igreja?",
+     "num": 16,
+     "objection": "Uma Igreja com tanto pecado não pode ser de Deus.",
+     "keep": "Santa pelo Senhor, necessitada de purificação nos membros.",
+     "cic": "827",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Uma Igreja com tanto pecado não pode ser de Deus."
+      },
+      {
+       "t": "curta",
+       "x": "A Igreja é santa por Cristo e pelos dons que recebeu, e reúne pecadores que precisam de conversão. Nenhum crime se justifica."
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 13,29-30"
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 18,6"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Jesus avisou que o joio cresceria junto com o trigo. Entre os Doze houve um traidor, um que negou e muitos que fugiram. A promessa nunca foi de membros perfeitos."
+      },
+      {
+       "t": "p",
+       "x": "Diante de abusos e injustiças, a resposta cristã não é negar nem minimizar: é escutar e proteger as vítimas, denunciar às autoridades competentes e exigir justiça. Jesus foi duríssimo com quem fere os pequenos. Defender a fé nunca é defender o erro."
+      },
+      {
+       "t": "insist",
+       "q": "Por isso saí da Igreja.",
+       "a": "Essa dor merece respeito. Ouça antes de argumentar. Você pode dizer que a falha de ministros não apaga Cristo presente nos sacramentos, mas só depois de ter acolhido o sofrimento."
+      },
+      {
+       "t": "selo",
+       "x": "Santa pelo Senhor, necessitada de purificação nos membros.",
+       "cic": "827"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    }
+   ],
+   "image": {
+    "q": "Perugino Delivery of the Keys",
+    "must": "Perugino",
+    "caption": "A entrega das chaves, Perugino"
+   }
+  },
+  {
+   "num": "III",
+   "title": "A Salvação",
+   "epigraph": {
+    "ref": "Ef 2,8-9"
+   },
+   "sections": [
+    {
+     "title": "Você já está salvo?",
+     "num": 17,
+     "objection": "Eu tenho certeza de que sou salvo. E você?",
+     "keep": "Confio muito em Deus e pouco em mim.",
+     "cic": "1821 e 2016",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Eu tenho certeza de que sou salvo. E você?"
+      },
+      {
+       "t": "curta",
+       "x": "Fui salvo pelo Batismo, estou sendo salvo pela graça e espero ser salvo no fim, confiando em Deus sem presunção."
+      },
+      {
+       "t": "verse",
+       "ref": "Rm 8,24"
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 10,12"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "O Novo Testamento fala da salvação no passado, no presente e no futuro. Paulo, que tanto anunciou a graça, diz que castiga o próprio corpo para não ser reprovado depois de pregar aos outros."
+      },
+      {
+       "t": "p",
+       "x": "O católico não vive com medo. Tem uma esperança firme, apoiada na fidelidade de Deus, e sabe que pode pedir a graça da perseverança. Só não se declara vencedor antes do fim da corrida."
+      },
+      {
+       "t": "insist",
+       "q": "1Jo 5,13 diz que sabemos que temos a vida eterna.",
+       "a": "A mesma carta mostra o sinal disso: guardar os mandamentos e amar os irmãos. É uma confiança que caminha com a fidelidade."
+      },
+      {
+       "t": "selo",
+       "x": "Confio muito em Deus e pouco em mim.",
+       "cic": "1821 e 2016"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Vocês querem se salvar pelas obras?",
+     "num": 18,
+     "objection": "Católico acha que compra o céu com boas ações.",
+     "keep": "A graça vem primeiro; a minha resposta vem dela.",
+     "cic": "1996 e 2010",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Católico acha que compra o céu com boas ações."
+      },
+      {
+       "t": "curta",
+       "x": "Não. Ninguém merece a graça inicial. Somos salvos por graça, mediante uma fé que age pelo amor."
+      },
+      {
+       "t": "verse",
+       "ref": "Ef 2,8-9"
+      },
+      {
+       "t": "verse",
+       "ref": "Tg 2,24"
+      },
+      {
+       "t": "verse",
+       "ref": "Gl 5,6"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "A mesma passagem que nega a salvação pelas obras continua, no versículo seguinte, dizendo que fomos criados em Cristo para as boas obras. Elas não são o preço, são o fruto, e o próprio fruto é dom."
+      },
+      {
+       "t": "p",
+       "x": "A Igreja rejeitou há muitos séculos a ideia de que o homem se salva por suas forças. Em 1999, católicos e luteranos assinaram uma declaração conjunta sobre a justificação, reconhecendo um consenso em verdades fundamentais."
+      },
+      {
+       "t": "insist",
+       "q": "Romanos 3 diz: fé sem obras da lei.",
+       "a": "Paulo trata das obras da antiga Lei, como a circuncisão, exigidas como condição. Na mesma carta, ensina que Deus retribuirá a cada um segundo suas obras."
+      },
+      {
+       "t": "selo",
+       "x": "A graça vem primeiro; a minha resposta vem dela.",
+       "cic": "1996 e 2010"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Velazquez Christ Crucified",
+      "must": "Vel",
+      "caption": "Cristo crucificado, Velázquez"
+     }
+    },
+    {
+     "title": "Basta aceitar Jesus?",
+     "num": 19,
+     "objection": "É só fazer a oração de entrega e pronto.",
+     "keep": "Acreditar é entregar-se e permanecer.",
+     "cic": "161 e 162",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "É só fazer a oração de entrega e pronto."
+      },
+      {
+       "t": "curta",
+       "x": "A fé é indispensável, e Jesus também pede conversão, Batismo, perseverança e amor concreto."
+      },
+      {
+       "t": "verse",
+       "ref": "Mc 16,16"
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 7,21"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Entregar a vida a Cristo é belo e necessário, e o católico o renova muitas vezes, por exemplo ao renovar as promessas batismais na Páscoa. Mas não existe na Bíblia uma fórmula que encerre a questão de uma vez."
+      },
+      {
+       "t": "p",
+       "x": "Quando perguntaram o que deviam fazer, Pedro respondeu: convertei-vos e seja batizado cada um. E Jesus advertiu que nem todo o que diz “Senhor, Senhor” entrará no Reino."
+      },
+      {
+       "t": "insist",
+       "q": "Você já teve um encontro pessoal com Jesus?",
+       "a": "Responda com seu testemunho. Conte como o encontra na oração, na Palavra e na Eucaristia. Se percebe que precisa viver isso com mais intensidade, agradeça a pergunta."
+      },
+      {
+       "t": "selo",
+       "x": "Acreditar é entregar-se e permanecer.",
+       "cic": "161 e 162"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Fora da Igreja não há salvação?",
+     "num": 20,
+     "objection": "Vocês acham que todo não católico vai para o inferno.",
+     "keep": "Cristo é o único Salvador e a Igreja é o seu sacramento.",
+     "cic": "846 a 848",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Vocês acham que todo não católico vai para o inferno."
+      },
+      {
+       "t": "curta",
+       "x": "Não. Toda salvação vem de Cristo por meio da Igreja, mas quem, sem culpa própria, não a conhece pode ser salvo."
+      },
+      {
+       "t": "verse",
+       "ref": "At 4,12"
+      },
+      {
+       "t": "verse",
+       "ref": "Rm 2,14-15"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "A frase antiga se dirige a quem, sabendo que a Igreja foi fundada por Cristo como necessária, recusa entrar ou permanecer nela. Ela não julga quem busca a Deus com coração sincero e segue a consciência iluminada pela graça."
+      },
+      {
+       "t": "p",
+       "x": "Os cristãos batizados de outras comunidades são nossos irmãos, numa comunhão real, ainda que imperfeita. Isso não dispensa a missão: anunciar o Evangelho por inteiro continua sendo um dever de amor."
+      },
+      {
+       "t": "insist",
+       "q": "Então tanto faz a religião.",
+       "a": "Não tanto faz. Deus pode alcançar alguém por caminhos que só ele conhece, mas nos confiou os meios plenos da graça. Quem os conhece não deve desprezá-los."
+      },
+      {
+       "t": "selo",
+       "x": "Cristo é o único Salvador e a Igreja é o seu sacramento.",
+       "cic": "846 a 848"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Onde está o purgatório na Bíblia?",
+     "num": 21,
+     "objection": "A palavra purgatório nem existe na Bíblia.",
+     "keep": "É a última lavagem das vestes antes da festa.",
+     "cic": "1030 a 1032",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A palavra purgatório nem existe na Bíblia."
+      },
+      {
+       "t": "curta",
+       "x": "A palavra não, a realidade sim: uma purificação final dos que morrem na amizade de Deus, antes de entrar na glória."
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 3,15"
+      },
+      {
+       "t": "verse",
+       "ref": "Ap 21,27"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Nada de impuro entra no céu, e muitos morrem amando a Deus, mas ainda com apegos e faltas. São Paulo fala de alguém que se salva como que passando pelo fogo. Jesus menciona pecados que não serão perdoados nem neste século nem no futuro, deixando entender que há perdão depois desta vida."
+      },
+      {
+       "t": "p",
+       "x": "O purgatório não é segunda chance nem um inferno temporário. Quem está ali já está salvo e é purificado pelo amor de Deus."
+      },
+      {
+       "t": "insist",
+       "q": "O sangue de Cristo já purifica tudo.",
+       "a": "Purifica, sim. O purgatório é justamente a aplicação dessa obra de Cristo, levando até o fim a santificação que ele começou."
+      },
+      {
+       "t": "selo",
+       "x": "É a última lavagem das vestes antes da festa.",
+       "cic": "1030 a 1032"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Tissot The Sermon on the Mount",
+      "must": "Tissot",
+      "caption": "O Sermão da Montanha, James Tissot"
+     }
+    },
+    {
+     "title": "Por que rezar pelos mortos?",
+     "num": 22,
+     "objection": "Depois que morreu, não adianta mais nada.",
+     "keep": "Quem ama continua intercedendo.",
+     "cic": "958 e 1032",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Depois que morreu, não adianta mais nada."
+      },
+      {
+       "t": "curta",
+       "x": "A Escritura louva a oração e o sacrifício oferecidos pelos falecidos, e os cristãos o fazem desde os primeiros séculos."
+      },
+      {
+       "t": "verse",
+       "ref": "2Mc 12,44-46"
+      },
+      {
+       "t": "verse",
+       "ref": "2Tm 1,18"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Judas Macabeu mandou oferecer um sacrifício pelos soldados mortos, pensando na ressurreição. São Paulo pede misericórdia para Onesíforo, num texto que muitos estudiosos entendem como referido a alguém já falecido."
+      },
+      {
+       "t": "p",
+       "x": "Nas catacumbas há inscrições pedindo paz para os defuntos. Santa Mônica pediu ao filho Agostinho que se lembrasse dela no altar. Rezar pelos mortos é um ato de amor que a morte não interrompe."
+      },
+      {
+       "t": "insist",
+       "q": "Entre nós e eles há um abismo (Lc 16).",
+       "a": "O abismo da parábola separa o salvo do condenado. Não impede a comunhão dos que pertencem a Cristo, vivos ou mortos."
+      },
+      {
+       "t": "selo",
+       "x": "Quem ama continua intercedendo.",
+       "cic": "958 e 1032"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Indulgência é venda de perdão?",
+     "num": 23,
+     "objection": "A Igreja vende o céu.",
+     "keep": "O perdão é gratuito; a cura pede a minha colaboração.",
+     "cic": "1471 a 1473",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A Igreja vende o céu."
+      },
+      {
+       "t": "curta",
+       "x": "Indulgência não perdoa pecado nem se vende. É a remissão da pena temporal de pecados já perdoados, obtida por oração, penitência e caridade."
+      },
+      {
+       "t": "verse",
+       "ref": "2Sm 12,13-14"
+      },
+      {
+       "t": "verse",
+       "ref": "Cl 1,24"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Davi foi perdoado e, ainda assim, sofreu consequências. O perdão restaura a amizade, mas as feridas e os apegos pedem cura. Na indulgência, a Igreja, pela comunhão dos santos, ajuda o fiel nessa cura com os méritos de Cristo."
+      },
+      {
+       "t": "p",
+       "x": "Houve abusos graves com dinheiro no fim da Idade Média, e é justo reconhecê-los. São Pio V, depois de Trento, proibiu as indulgências ligadas a qualquer pagamento."
+      },
+      {
+       "t": "insist",
+       "q": "Foi por isso que houve a Reforma.",
+       "a": "Os abusos pesaram muito. Mas corrigir um abuso não é o mesmo que rejeitar a doutrina, e a Igreja fez a correção."
+      },
+      {
+       "t": "selo",
+       "x": "O perdão é gratuito; a cura pede a minha colaboração.",
+       "cic": "1471 a 1473"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    }
+   ],
+   "image": {
+    "q": "Rembrandt Return of the Prodigal Son",
+    "must": "Rembrandt",
+    "caption": "O retorno do filho pródigo, Rembrandt"
+   }
+  },
+  {
+   "num": "IV",
+   "title": "Os Sacramentos",
+   "epigraph": {
+    "ref": "Jo 6,54-55"
+   },
+   "sections": [
+    {
+     "title": "Por que batizar crianças?",
+     "num": 24,
+     "objection": "Criança não sabe o que está fazendo.",
+     "keep": "Ninguém é pequeno demais para receber um presente de Deus.",
+     "cic": "1250 a 1252",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Criança não sabe o que está fazendo."
+      },
+      {
+       "t": "curta",
+       "x": "A graça é um presente que não depende de compreensão. Os pais apresentam os filhos, como o povo de Deus sempre fez."
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 18,16"
+      },
+      {
+       "t": "verse",
+       "ref": "At 16,33"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "No Antigo Testamento, o menino entrava na aliança aos oito dias. Paulo liga a circuncisão ao Batismo. O Novo Testamento narra famílias inteiras batizadas e não exclui os pequenos."
+      },
+      {
+       "t": "p",
+       "x": "Escritos cristãos do século III já tratam o Batismo de crianças como costume recebido. A fé pessoal é depois cultivada na família e na catequese e confirmada no sacramento da Crisma."
+      },
+      {
+       "t": "insist",
+       "q": "É preciso crer antes de ser batizado.",
+       "a": "Para o adulto, sim, e a Igreja exige. Para a criança, a fé da Igreja e dos pais a acolhe, como o paralítico foi curado vendo Jesus a fé dos que o carregavam."
+      },
+      {
+       "t": "selo",
+       "x": "Ninguém é pequeno demais para receber um presente de Deus.",
+       "cic": "1250 a 1252"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Batismo só vale por imersão?",
+     "num": 25,
+     "objection": "Derramar água na cabeça não é batismo.",
+     "keep": "O que importa é a água e a Palavra, não a quantidade.",
+     "cic": "1239 e 1240",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Derramar água na cabeça não é batismo."
+      },
+      {
+       "t": "curta",
+       "x": "A imersão é um sinal belíssimo e é permitida. Derramar água, com a fórmula da Trindade, também é batismo verdadeiro."
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 28,19"
+      },
+      {
+       "t": "verse",
+       "ref": "Ez 36,25"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "A palavra grega para batizar indica mergulhar, mas também é usada para lavagens rituais. Em Jerusalém, três mil foram batizados num só dia, numa cidade sem rios. O carcereiro de Filipos foi batizado de noite, em casa."
+      },
+      {
+       "t": "p",
+       "x": "A *Didaqué*, um dos escritos cristãos mais antigos, pede de preferência água corrente e, se não houver, manda derramar água três vezes sobre a cabeça, em nome do Pai e do Filho e do Espírito Santo."
+      },
+      {
+       "t": "insist",
+       "q": "Jesus foi mergulhado no Jordão.",
+       "a": "O batismo de João não é o sacramento cristão. O que o torna Batismo é a água, a intenção da Igreja e a invocação da Trindade."
+      },
+      {
+       "t": "selo",
+       "x": "O que importa é a água e a Palavra, não a quantidade.",
+       "cic": "1239 e 1240"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "O Batismo salva ou é só um símbolo?",
+     "num": 26,
+     "objection": "Batismo é um testemunho público, nada mais.",
+     "keep": "No Batismo, Deus faz o que o sinal mostra.",
+     "cic": "1213 e 1257",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Batismo é um testemunho público, nada mais."
+      },
+      {
+       "t": "curta",
+       "x": "A Bíblia afirma que o Batismo salva, perdoa os pecados e nos faz renascer."
+      },
+      {
+       "t": "verse",
+       "ref": "1Pd 3,21"
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 3,5"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Pedro compara o Batismo com a arca de Noé, que salvou pela água. No dia de Pentecostes, liga-o à remissão dos pecados. Paulo diz que por ele fomos sepultados e ressuscitamos com Cristo."
+      },
+      {
+       "t": "p",
+       "x": "Não é magia: a força vem da Páscoa de Jesus e pede uma vida que corresponda. Deus liga a salvação ao sacramento, mas não fica preso a ele, como mostra o ladrão arrependido e o desejo do Batismo em quem morre antes de recebê-lo."
+      },
+      {
+       "t": "insist",
+       "q": "O ladrão na cruz não foi batizado.",
+       "a": "Ele morreu antes de Jesus mandar batizar todas as nações, e o próprio Senhor o acolheu. Uma exceção de Deus não anula o caminho que ele nos deu."
+      },
+      {
+       "t": "selo",
+       "x": "No Batismo, Deus faz o que o sinal mostra.",
+       "cic": "1213 e 1257"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Verrocchio Baptism of Christ",
+      "must": "Verrocchio",
+      "caption": "O Batismo de Cristo, Verrocchio e Leonardo"
+     }
+    },
+    {
+     "title": "Por que confessar pecados a um padre?",
+     "num": 27,
+     "objection": "Eu confesso direto a Deus.",
+     "keep": "Deus perdoa e quis que eu ouvisse esse perdão.",
+     "cic": "1441 a 1446 e 1461",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Eu confesso direto a Deus."
+      },
+      {
+       "t": "curta",
+       "x": "Jesus deu aos apóstolos o poder de perdoar e de reter os pecados, o que supõe que sejam confessados."
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 20,22-23"
+      },
+      {
+       "t": "verse",
+       "ref": "Tg 5,16"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Só Deus perdoa, e ele pode fazê-lo por meio de quem quiser. O Ressuscitado sopra sobre os apóstolos e os envia como o Pai o enviou. Para saber o que perdoar e o que reter, é preciso ouvir."
+      },
+      {
+       "t": "p",
+       "x": "Paulo diz que recebeu o ministério da reconciliação. A confissão também cura: falar a alguém que guarda segredo absoluto tira o peso que o silêncio aumenta. O pedido diário de perdão continua necessário."
+      },
+      {
+       "t": "insist",
+       "q": "O padre é pecador como eu.",
+       "a": "É, e também se confessa. Ele é instrumento: a absolvição vale por Cristo, não pela santidade de quem a pronuncia."
+      },
+      {
+       "t": "selo",
+       "x": "Deus perdoa e quis que eu ouvisse esse perdão.",
+       "cic": "1441 a 1446 e 1461"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "A Eucaristia é mesmo o Corpo de Cristo?",
+     "num": 28,
+     "objection": "É só pão, um símbolo para lembrar.",
+     "keep": "Sob as aparências do pão, está o Senhor inteiro.",
+     "cic": "1373 a 1377",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "É só pão, um símbolo para lembrar."
+      },
+      {
+       "t": "curta",
+       "x": "Jesus disse “isto é o meu corpo” e, quando muitos se escandalizaram, não voltou atrás."
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 6,54-55"
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 11,27"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Em João 6 a linguagem fica cada vez mais concreta. Muitos discípulos vão embora, e Jesus pergunta aos Doze se também querem partir. Se fosse só uma figura, bastaria explicar."
+      },
+      {
+       "t": "p",
+       "x": "Paulo adverte que quem come indignamente é réu do corpo e do sangue do Senhor; ninguém é réu do corpo de alguém por desrespeitar um símbolo. São Justino, por volta de 155, explicava que aquele alimento é a carne e o sangue de Jesus."
+      },
+      {
+       "t": "insist",
+       "q": "Jesus também disse: eu sou a porta.",
+       "a": "Ninguém se escandalizou nem foi embora por isso, e Jesus não insistiu em que se entrasse por uma porta de madeira. Em João 6, ele insiste."
+      },
+      {
+       "t": "selo",
+       "x": "Sob as aparências do pão, está o Senhor inteiro.",
+       "cic": "1373 a 1377"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "A Missa mata Cristo de novo?",
+     "num": 29,
+     "objection": "Cristo morreu uma só vez, mas vocês repetem o sacrifício.",
+     "keep": "Um só sacrifício, presente em muitos altares.",
+     "cic": "1366 e 1367",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Cristo morreu uma só vez, mas vocês repetem o sacrifício."
+      },
+      {
+       "t": "curta",
+       "x": "A Missa não repete nem soma nada à Cruz: torna presente o único sacrifício de Cristo."
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 11,26"
+      },
+      {
+       "t": "verse",
+       "ref": "Ml 1,11"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Hebreus ensina que Cristo se ofereceu uma vez por todas, e a Igreja concorda inteiramente. No céu, ele apresenta continuamente essa oferta. Na Eucaristia, o mesmo Cristo e a mesma entrega nos alcançam, de modo sacramental, sem sangue."
+      },
+      {
+       "t": "p",
+       "x": "Para o povo da Bíblia, fazer memória não é apenas recordar: é participar hoje do acontecimento. Malaquias anunciou uma oblação pura oferecida entre as nações, em todo lugar."
+      },
+      {
+       "t": "insist",
+       "q": "Então por que celebrar tantas vezes?",
+       "a": "Não porque a Cruz seja insuficiente, mas porque nós precisamos ser unidos a ela todos os dias, até que ele venha."
+      },
+      {
+       "t": "selo",
+       "x": "Um só sacrifício, presente em muitos altares.",
+       "cic": "1366 e 1367"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Caravaggio Supper at Emmaus",
+      "must": "Caravaggio",
+      "caption": "A ceia em Emaús, Caravaggio"
+     }
+    },
+    {
+     "title": "Para que serve a Crisma?",
+     "num": 30,
+     "objection": "Isso é invenção, basta o Batismo.",
+     "keep": "Batizado para viver, crismado para testemunhar.",
+     "cic": "1286 a 1289",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Isso é invenção, basta o Batismo."
+      },
+      {
+       "t": "curta",
+       "x": "Os apóstolos impunham as mãos sobre os já batizados para que recebessem a força do Espírito Santo."
+      },
+      {
+       "t": "verse",
+       "ref": "At 8,17"
+      },
+      {
+       "t": "verse",
+       "ref": "At 19,5-6"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Em Samaria, Filipe batizou, mas foram Pedro e João que impuseram as mãos. Em Éfeso, Paulo fez o mesmo depois do Batismo. A carta aos Hebreus cita a imposição das mãos entre os fundamentos."
+      },
+      {
+       "t": "p",
+       "x": "A Crisma completa a graça batismal, une mais firmemente à Igreja e dá força para testemunhar. A unção com o óleo perfumado lembra que o cristão é ungido, como Cristo."
+      },
+      {
+       "t": "insist",
+       "q": "O Espírito já vem na conversão.",
+       "a": "O Espírito age desde o começo e no Batismo. Isso não impede uma nova efusão: os próprios apóstolos, que já criam, receberam o Pentecostes."
+      },
+      {
+       "t": "selo",
+       "x": "Batizado para viver, crismado para testemunhar.",
+       "cic": "1286 a 1289"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Unção dos Enfermos é só para moribundos?",
+     "num": 31,
+     "objection": "Isso é a extrema-unção, um ritual da morte.",
+     "keep": "Na doença, a Igreja não me deixa sozinho.",
+     "cic": "1499 e 1510 a 1511",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Isso é a extrema-unção, um ritual da morte."
+      },
+      {
+       "t": "curta",
+       "x": "É um sacramento para quem está gravemente doente ou enfraquecido pela idade, para conforto, perdão e, se for bom para a salvação, cura."
+      },
+      {
+       "t": "verse",
+       "ref": "Tg 5,14-15"
+      },
+      {
+       "t": "verse",
+       "ref": "Mc 6,13"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Tiago descreve o rito com clareza: chamar os presbíteros da Igreja, rezar e ungir com óleo em nome do Senhor. Os apóstolos já ungiam enfermos quando Jesus os enviou."
+      },
+      {
+       "t": "p",
+       "x": "Não se deve esperar a última hora. Pode ser recebida antes de uma cirurgia séria e repetida se a doença se agravar. Chamar o padre a tempo é um grande ato de caridade."
+      },
+      {
+       "t": "insist",
+       "q": "Deus cura só pela fé.",
+       "a": "A oração da fé está no centro do sacramento. E Deus, que pode curar de imediato, também sustenta quem continua doente, unindo sua dor à de Cristo."
+      },
+      {
+       "t": "selo",
+       "x": "Na doença, a Igreja não me deixa sozinho.",
+       "cic": "1499 e 1510 a 1511"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Por que a Igreja não aceita o divórcio?",
+     "num": 32,
+     "objection": "Deus quer a minha felicidade, posso casar de novo.",
+     "keep": "O amor prometido diante de Deus conta com a graça dele.",
+     "cic": "1614, 1615, 1629 e 1649",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Deus quer a minha felicidade, posso casar de novo."
+      },
+      {
+       "t": "curta",
+       "x": "Jesus ensinou que o matrimônio válido é indissolúvel. A Igreja não tem poder para desfazer o que Deus uniu."
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 19,6"
+      },
+      {
+       "t": "verse",
+       "ref": "Mc 10,11-12"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "O Senhor remete ao princípio da criação e se distancia da permissão dada por Moisés. Os próprios discípulos acharam exigente."
+      },
+      {
+       "t": "p",
+       "x": "A declaração de nulidade não é um divórcio católico: é o reconhecimento, após um processo, de que faltou desde o início algo essencial para haver matrimônio. A separação pode ser legítima, especialmente para proteger de violência. Divorciados em nova união continuam membros da Igreja e devem ser acolhidos e acompanhados."
+      },
+      {
+       "t": "insist",
+       "q": "Mateus 19 faz uma exceção.",
+       "a": "A Igreja entende essa cláusula como referida a uniões ilegítimas, que nunca foram casamento. Marcos e Lucas não trazem exceção alguma."
+      },
+      {
+       "t": "selo",
+       "x": "O amor prometido diante de Deus conta com a graça dele.",
+       "cic": "1614, 1615, 1629 e 1649"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    }
+   ],
+   "image": {
+    "q": "Leonardo da Vinci Last Supper",
+    "must": "Leonardo",
+    "caption": "A Última Ceia, Leonardo da Vinci"
+   }
+  },
+  {
+   "num": "V",
+   "title": "A Virgem Maria",
+   "epigraph": {
+    "ref": "Lc 1,48-49"
+   },
+   "sections": [
+    {
+     "title": "Católico adora Maria?",
+     "num": 33,
+     "objection": "Vocês adoram Maria no lugar de Deus.",
+     "keep": "Adoro a Deus e honro a Mãe que ele escolheu.",
+     "cic": "971",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Vocês adoram Maria no lugar de Deus."
+      },
+      {
+       "t": "curta",
+       "x": "Não. A adoração é só para Deus. A Maria damos veneração e amor, porque Deus a escolheu e a encheu de graça."
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 1,48-49"
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 1,42"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "A Igreja distingue o culto de adoração, devido à Santíssima Trindade, da veneração prestada aos santos, e entre eles de modo singular à Mãe do Senhor. Honrar não é adorar: o mandamento manda honrar pai e mãe."
+      },
+      {
+       "t": "p",
+       "x": "Maria mesma profetizou que todas as gerações a chamariam bem-aventurada. E tudo nela aponta para o Filho: sua grande frase é pedir que façamos o que ele disser."
+      },
+      {
+       "t": "insist",
+       "q": "Vocês se ajoelham diante dela.",
+       "a": "Ajoelhar-se é um gesto que também expressa respeito e súplica. O que define a adoração é reconhecer alguém como Deus e criador. Nenhum católico instruído crê isso de Maria."
+      },
+      {
+       "t": "selo",
+       "x": "Adoro a Deus e honro a Mãe que ele escolheu.",
+       "cic": "971"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Como Maria pode ser Mãe de Deus?",
+     "num": 34,
+     "objection": "Deus não tem mãe.",
+     "keep": "Chamar Maria de Mãe de Deus é confessar quem é Jesus.",
+     "cic": "495",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Deus não tem mãe."
+      },
+      {
+       "t": "curta",
+       "x": "Maria não é origem da divindade. É Mãe de Deus porque o filho que ela deu à luz é uma só Pessoa, o Filho eterno feito homem."
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 1,43"
+      },
+      {
+       "t": "verse",
+       "ref": "Gl 4,4"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Uma mãe é mãe de alguém, não de uma natureza. Jesus é uma única pessoa, verdadeiro Deus e verdadeiro homem. Negar o título acabaria por dividir Cristo em dois."
+      },
+      {
+       "t": "p",
+       "x": "Isabel, cheia do Espírito Santo, a chama de mãe do meu Senhor. O Concílio de Éfeso, em 431, proclamou o título *Theotokos*, aquela que deu à luz Deus, para defender a fé em Jesus. Vários reformadores do século XVI também o mantiveram."
+      },
+      {
+       "t": "insist",
+       "q": "Ela é só mãe da parte humana.",
+       "a": "Então existiriam dois sujeitos, um filho de Maria e outro Filho de Deus. A fé cristã professa um só Senhor Jesus Cristo."
+      },
+      {
+       "t": "selo",
+       "x": "Chamar Maria de Mãe de Deus é confessar quem é Jesus.",
+       "cic": "495"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Raphael Sistine Madonna",
+      "must": "Raphael",
+      "caption": "A Madona Sistina, Rafael"
+     }
+    },
+    {
+     "title": "Jesus não teve irmãos?",
+     "num": 35,
+     "objection": "A Bíblia fala dos irmãos de Jesus.",
+     "keep": "Virgem antes, no e depois do parto.",
+     "cic": "499 a 501",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A Bíblia fala dos irmãos de Jesus."
+      },
+      {
+       "t": "curta",
+       "x": "Na linguagem bíblica, “irmão” inclui parentes próximos. A Igreja sempre ensinou que Maria permaneceu virgem."
+      },
+      {
+       "t": "verse",
+       "ref": "Gn 14,14"
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 19,27"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Abraão e Ló eram tio e sobrinho, e o texto os trata como irmãos. Entre os chamados irmãos de Jesus estão Tiago e José, que os Evangelhos apresentam como filhos de outra Maria, presente junto à cruz."
+      },
+      {
+       "t": "p",
+       "x": "Do alto da cruz, Jesus confia sua mãe ao discípulo amado, que não era filho dela. Seria muito estranho se ela tivesse outros filhos para acolhê-la. O hebraico e o aramaico não tinham uso comum de um termo próprio para primo."
+      },
+      {
+       "t": "insist",
+       "q": "Mateus diz que José não a conheceu até ela dar à luz.",
+       "a": "Na Bíblia, “até” não implica mudança depois. Micol não teve filhos até o dia da morte, e ninguém pensa que os teve depois."
+      },
+      {
+       "t": "selo",
+       "x": "Virgem antes, no e depois do parto.",
+       "cic": "499 a 501"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Maria não precisava de um Salvador?",
+     "num": 36,
+     "objection": "Todos pecaram. Maria também disse: Deus, meu Salvador.",
+     "keep": "A graça que me levanta foi a que a preservou.",
+     "cic": "490 a 493",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Todos pecaram. Maria também disse: Deus, meu Salvador."
+      },
+      {
+       "t": "curta",
+       "x": "Maria foi salva por Cristo, de modo mais perfeito: preservada do pecado original desde a concepção, em vista dos méritos dele."
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 1,28"
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 1,47"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Pode-se salvar alguém tirando-o do buraco ou impedindo que caia. Maria foi salva do segundo modo. O anjo a saúda como cheia de graça, e Deus a anunciou em inimizade total com a serpente."
+      },
+      {
+       "t": "p",
+       "x": "“Todos pecaram” descreve a humanidade caída, e admite exceções evidentes: Jesus e as crianças que ainda não cometeram pecado pessoal. O dogma foi definido por Pio IX em 1854, depois de séculos de fé do povo e reflexão dos teólogos."
+      },
+      {
+       "t": "insist",
+       "q": "Isso só foi inventado em 1854.",
+       "a": "A definição é dessa data, a fé é muito anterior: o Oriente a chama Toda Santa e celebra sua Conceição há muitos séculos."
+      },
+      {
+       "t": "selo",
+       "x": "A graça que me levanta foi a que a preservou.",
+       "cic": "490 a 493"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Onde está a Assunção?",
+     "num": 37,
+     "objection": "A Bíblia não diz que Maria subiu ao céu.",
+     "keep": "Nela vejo o destino que Deus preparou para nós.",
+     "cic": "966",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A Bíblia não diz que Maria subiu ao céu."
+      },
+      {
+       "t": "curta",
+       "x": "A Igreja ensina que Maria, ao fim da vida terrena, foi elevada em corpo e alma à glória. É fruto da vitória do Filho, não poder próprio."
+      },
+      {
+       "t": "verse",
+       "ref": "Ap 12,1"
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 15,22-23"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "A Bíblia já mostra Deus levando para junto de si Henoc e Elias. A mulher vestida de sol representa o povo de Deus e, na leitura da Tradição, também a Mãe do Messias."
+      },
+      {
+       "t": "p",
+       "x": "Ascensão é Jesus que sobe por si; Assunção é Maria levada por Deus. Cidades antigas disputaram as relíquias dos apóstolos, mas nenhuma se apresentou como guardiã do corpo de Maria. Pio XII definiu o dogma em 1950."
+      },
+      {
+       "t": "insist",
+       "q": "Se não está escrito, não creio.",
+       "a": "Volte à primeira resposta deste livro. A regra de só crer no que está escrito também não está escrita."
+      },
+      {
+       "t": "selo",
+       "x": "Nela vejo o destino que Deus preparou para nós.",
+       "cic": "966"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Titian Assumption of the Virgin Frari",
+      "must": "Titian",
+      "caption": "A Assunção da Virgem, Ticiano"
+     }
+    },
+    {
+     "title": "Só há um mediador. Por que Maria?",
+     "num": 38,
+     "objection": "1Tm 2,5: um só mediador, Jesus Cristo.",
+     "keep": "Toda boa intercessão passa por Cristo.",
+     "cic": "969 e 970",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "1Tm 2,5: um só mediador, Jesus Cristo."
+      },
+      {
+       "t": "curta",
+       "x": "Cristo é o único mediador que salva. A intercessão de Maria depende dele e não compete com ele, como a oração que um amigo faz por você."
+      },
+      {
+       "t": "verse",
+       "ref": "1Tm 2,1"
+      },
+      {
+       "t": "verse",
+       "ref": "1Tm 2,5"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "No mesmo capítulo em que afirma o único mediador, Paulo pede que se façam súplicas e intercessões por todos. Logo, interceder não tira nada de Cristo: é participar da sua obra."
+      },
+      {
+       "t": "p",
+       "x": "Maria não é uma porta alternativa para quem teme Jesus. É mãe que leva ao Filho. Toda a sua influência nasce dos méritos dele."
+      },
+      {
+       "t": "insist",
+       "q": "Por que não ir direto a Jesus?",
+       "a": "Vou direto, todos os dias. E também peço que rezem comigo os irmãos da terra e os do céu. Uma coisa não exclui a outra, como você também pede oração ao seu pastor."
+      },
+      {
+       "t": "selo",
+       "x": "Toda boa intercessão passa por Cristo.",
+       "cic": "969 e 970"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "O terço não é vã repetição?",
+     "num": 39,
+     "objection": "Jesus proibiu repetir orações.",
+     "keep": "Repetir com o coração é permanecer.",
+     "cic": "2676 a 2678 e 2708",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Jesus proibiu repetir orações."
+      },
+      {
+       "t": "curta",
+       "x": "Jesus criticou o falar muito como quem quer forçar Deus. Ele próprio repetiu a mesma oração no Getsêmani."
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 6,7"
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 26,44"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "O Salmo 135 repete em cada verso que a misericórdia de Deus é eterna, e os anjos do Apocalipse não cessam de dizer Santo. A repetição com amor não é vazia."
+      },
+      {
+       "t": "p",
+       "x": "A Ave Maria é feita das palavras do anjo e de Isabel, seguidas de um pedido. Enquanto os lábios rezam, o coração contempla os mistérios: a encarnação, a vida pública, a paixão e a ressurreição de Jesus. É uma oração do Evangelho."
+      },
+      {
+       "t": "insist",
+       "q": "É mecânico.",
+       "a": "Pode se tornar, como qualquer oração ou cântico. O remédio é rezar devagar, com intenção e meditação, não abandonar."
+      },
+      {
+       "t": "selo",
+       "x": "Repetir com o coração é permanecer.",
+       "cic": "2676 a 2678 e 2708"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Jesus não repreendeu Maria em Caná?",
+     "num": 40,
+     "objection": "Ele disse: mulher, que tenho eu contigo? Ele a rejeitou.",
+     "keep": "Fazei o que ele vos disser.",
+     "cic": "2618",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Ele disse: mulher, que tenho eu contigo? Ele a rejeitou."
+      },
+      {
+       "t": "curta",
+       "x": "O episódio mostra o contrário: Maria pede, Jesus atende e realiza o primeiro sinal."
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 2,4-5"
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 2,11"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "A expressão é um modo semítico de falar, que mostra uma diferença de plano, não desprezo. “Mulher” era tratamento respeitoso, o mesmo que Jesus usa na cruz, e lembra a mulher anunciada no Gênesis."
+      },
+      {
+       "t": "p",
+       "x": "Maria não discute. Diz aos servos que façam o que ele disser. A hora ainda não tinha chegado e, mesmo assim, o vinho novo é dado. Eis um retrato da intercessão: perceber a necessidade, levá-la a Jesus e obedecer."
+      },
+      {
+       "t": "insist",
+       "q": "Em Mc 3 ele diz que mãe é quem faz a vontade de Deus.",
+       "a": "E quem fez a vontade de Deus melhor do que aquela que disse “faça-se em mim”? Jesus eleva o motivo da honra, não a retira."
+      },
+      {
+       "t": "selo",
+       "x": "Fazei o que ele vos disser.",
+       "cic": "2618"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Veronese Wedding at Cana",
+      "must": "Veronese",
+      "caption": "As bodas de Caná, Veronese"
+     }
+    }
+   ],
+   "image": {
+    "q": "Fra Angelico Annunciation",
+    "must": "Angelico",
+    "caption": "A Anunciação, Fra Angelico"
+   }
+  },
+  {
+   "num": "VI",
+   "title": "Os Santos e as Imagens",
+   "epigraph": {
+    "ref": "Hb 12,1"
+   },
+   "sections": [
+    {
+     "title": "Imagem não é idolatria?",
+     "num": 41,
+     "objection": "O mandamento proíbe fazer imagens.",
+     "keep": "A imagem é janela, não destino.",
+     "cic": "2129 a 2132",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "O mandamento proíbe fazer imagens."
+      },
+      {
+       "t": "curta",
+       "x": "O que se proíbe é fabricar ídolos e adorá-los. O próprio Deus mandou fazer imagens para o culto."
+      },
+      {
+       "t": "verse",
+       "ref": "Ex 25,18-19"
+      },
+      {
+       "t": "verse",
+       "ref": "Nm 21,8"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Deus ordenou querubins de ouro sobre a Arca e uma serpente de bronze, que Jesus aplicou a si mesmo. O Templo de Salomão era ornado de figuras. Quando o povo passou a queimar incenso à serpente, o rei Ezequias a destruiu: o erro estava na adoração."
+      },
+      {
+       "t": "p",
+       "x": "Com a Encarnação, o Filho se fez visível. A honra prestada à imagem se dirige a quem ela representa. O segundo Concílio de Niceia, em 787, confirmou isso. Ninguém pensa que a fotografia da mãe é a mãe."
+      },
+      {
+       "t": "insist",
+       "q": "Vocês rezam para um pedaço de gesso.",
+       "a": "Rezamos diante dele, olhando para quem ele lembra. O gesso não ouve e sabemos disso muito bem."
+      },
+      {
+       "t": "selo",
+       "x": "A imagem é janela, não destino.",
+       "cic": "2129 a 2132"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Pedir aos santos não é falar com mortos?",
+     "num": 42,
+     "objection": "A Bíblia proíbe consultar os mortos.",
+     "keep": "A família de Deus reza junta, na terra e no céu.",
+     "cic": "956 e 2683",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A Bíblia proíbe consultar os mortos."
+      },
+      {
+       "t": "curta",
+       "x": "A Bíblia proíbe a adivinhação e a invocação de espíritos para obter segredos. Pedir oração a quem vive em Cristo é outra coisa."
+      },
+      {
+       "t": "verse",
+       "ref": "Ap 5,8"
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 20,38"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Para Deus, os seus amigos estão vivos. Na transfiguração, Moisés e Elias conversam com Jesus. No Apocalipse, os anciãos apresentam as orações dos santos, e os mártires clamam diante do altar."
+      },
+      {
+       "t": "p",
+       "x": "A comunhão dos santos, professada no Credo, significa que o Corpo de Cristo não se rompe com a morte. Pedimos que rezem por nós como pedimos a um irmão, sabendo que todo dom vem de Deus."
+      },
+      {
+       "t": "insist",
+       "q": "Eles não são oniscientes para ouvir todos.",
+       "a": "Não são, nem precisam. É Deus quem lhes dá conhecer o que lhes pedimos, e no céu eles participam da sua luz."
+      },
+      {
+       "t": "selo",
+       "x": "A família de Deus reza junta, na terra e no céu.",
+       "cic": "956 e 2683"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Os mortos não estão dormindo?",
+     "num": 43,
+     "objection": "Eclesiastes diz que os mortos nada sabem.",
+     "keep": "Quem morre em Cristo está com ele.",
+     "cic": "1021 a 1023",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Eclesiastes diz que os mortos nada sabem."
+      },
+      {
+       "t": "curta",
+       "x": "O Eclesiastes observa a vida “debaixo do sol”. A revelação plena mostra que a alma vive depois da morte."
+      },
+      {
+       "t": "verse",
+       "ref": "Fl 1,23"
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 23,43"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "A Bíblia chama a morte de sono pensando no corpo, que despertará na ressurreição. Paulo, porém, deseja partir e estar com Cristo, o que seria estranho se a morte fosse inconsciência."
+      },
+      {
+       "t": "p",
+       "x": "Jesus promete ao ladrão o paraíso naquele mesmo dia e, na parábola do rico e Lázaro, apresenta os mortos conscientes. A Igreja ensina o juízo particular logo após a morte e o juízo final na volta de Cristo."
+      },
+      {
+       "t": "insist",
+       "q": "A alma é o sopro, acaba com o corpo.",
+       "a": "Jesus disse que não temamos os que matam o corpo e não podem matar a alma. Há algo em nós que a morte não destrói."
+      },
+      {
+       "t": "selo",
+       "x": "Quem morre em Cristo está com ele.",
+       "cic": "1021 a 1023"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Raphael Transfiguration",
+      "must": "Raphael",
+      "caption": "A Transfiguração, Rafael"
+     }
+    },
+    {
+     "title": "Relíquias não são superstição?",
+     "num": 44,
+     "objection": "Guardar ossos é coisa pagã.",
+     "keep": "Honro o corpo que foi templo do Espírito.",
+     "cic": "1674 e 2111",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Guardar ossos é coisa pagã."
+      },
+      {
+       "t": "curta",
+       "x": "Deus age por meio de coisas materiais, e a Bíblia narra graças ligadas ao corpo e aos objetos dos seus servos."
+      },
+      {
+       "t": "verse",
+       "ref": "2Rs 13,21"
+      },
+      {
+       "t": "verse",
+       "ref": "At 19,11-12"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Um morto revive ao tocar os ossos de Eliseu. Lenços e aventais de Paulo eram levados aos doentes. A força não está no objeto, está em Deus que honra os seus amigos."
+      },
+      {
+       "t": "p",
+       "x": "Os cristãos de Esmirna, por volta de 155, recolheram com carinho os restos do mártir Policarpo e explicaram que adoravam somente a Cristo. Superstição é esperar um efeito automático, sem fé nem conversão, e isso a Igreja reprova."
+      },
+      {
+       "t": "insist",
+       "q": "Há muitas relíquias falsas.",
+       "a": "Houve falsificações, e a Igreja exige autenticação e proíbe a venda. O abuso não apaga o uso correto."
+      },
+      {
+       "t": "selo",
+       "x": "Honro o corpo que foi templo do Espírito.",
+       "cic": "1674 e 2111"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Por que o crucifixo, se Jesus ressuscitou?",
+     "num": 45,
+     "objection": "A nossa cruz está vazia, a de vocês tem um morto.",
+     "keep": "Na cruz vejo até onde Deus me amou.",
+     "cic": "617 e 618",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "A nossa cruz está vazia, a de vocês tem um morto."
+      },
+      {
+       "t": "curta",
+       "x": "Cremos firmemente na ressurreição, e o Ressuscitado guarda as chagas. O crucifixo mostra o preço do amor."
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 1,23"
+      },
+      {
+       "t": "verse",
+       "ref": "1Cor 2,2"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Paulo resume sua pregação em Cristo crucificado e lembra aos gálatas que ele foi representado crucificado diante dos seus olhos. Lembrar a cruz não é negar a Páscoa."
+      },
+      {
+       "t": "p",
+       "x": "A Igreja celebra a Ressurreição todos os domingos e no maior tempo de festa do ano. O crucifixo sobre o altar recorda que ali se torna presente o sacrifício que nos salvou, e consola quem sofre."
+      },
+      {
+       "t": "insist",
+       "q": "É um símbolo triste.",
+       "a": "É o contrário de desespero: mostra que Deus não fugiu da dor humana e a transformou em caminho de vida."
+      },
+      {
+       "t": "selo",
+       "x": "Na cruz vejo até onde Deus me amou.",
+       "cic": "617 e 618"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    }
+   ],
+   "image": {
+    "q": "Fra Angelico Forerunners of Christ with Saints and Martyrs",
+    "must": "Angelico",
+    "caption": "Santos e mártires, Fra Angelico"
+   }
+  },
+  {
+   "num": "VII",
+   "title": "Costumes Católicos",
+   "epigraph": {
+    "ref": "Cl 2,16"
+   },
+   "sections": [
+    {
+     "title": "Por que domingo e não sábado?",
+     "num": 46,
+     "objection": "O mandamento é guardar o sábado.",
+     "keep": "O domingo é a Páscoa de cada semana.",
+     "cic": "2174 e 2175",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "O mandamento é guardar o sábado."
+      },
+      {
+       "t": "curta",
+       "x": "Os cristãos celebram o primeiro dia da semana porque nele Cristo ressuscitou."
+      },
+      {
+       "t": "verse",
+       "ref": "At 20,7"
+      },
+      {
+       "t": "verse",
+       "ref": "Cl 2,16"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Os discípulos se reuniam no primeiro dia para partir o pão, e o Apocalipse fala do dia do Senhor. Paulo diz que ninguém deve ser julgado por causa de sábados, que eram sombra do que viria."
+      },
+      {
+       "t": "p",
+       "x": "O domingo cumpre o sentido do sábado: descanso e culto, agora na nova criação. A *Didaqué* e Santo Inácio testemunham o costume desde muito cedo, séculos antes do imperador Constantino."
+      },
+      {
+       "t": "insist",
+       "q": "Foi Constantino que mudou.",
+       "a": "Constantino, em 321, deu descanso civil a um dia que os cristãos já celebravam havia quase trezentos anos."
+      },
+      {
+       "t": "selo",
+       "x": "O domingo é a Páscoa de cada semana.",
+       "cic": "2174 e 2175"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Caravaggio Incredulity of Saint Thomas",
+      "must": "Caravaggio",
+      "caption": "A incredulidade de São Tomé, Caravaggio"
+     }
+    },
+    {
+     "title": "Por que jejuar e não comer carne?",
+     "num": 47,
+     "objection": "Comida não contamina ninguém.",
+     "keep": "Jejuo para ter mais fome de Deus.",
+     "cic": "1434, 1438 e 2043",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Comida não contamina ninguém."
+      },
+      {
+       "t": "curta",
+       "x": "A carne não é impura. Abrimos mão de um bem, por um tempo, como penitência e para partilhar."
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 9,15"
+      },
+      {
+       "t": "verse",
+       "ref": "At 13,3"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Jesus jejuou quarenta dias e disse que seus discípulos jejuariam quando o esposo lhes fosse tirado. Ele não perguntou se jejuariam, ensinou como: sem exibição."
+      },
+      {
+       "t": "p",
+       "x": "A sexta-feira lembra a Paixão. A abstinência disciplina os desejos, e o que se economiza pode ir para os pobres. As normas concretas variam conforme a conferência dos bispos e dispensam, entre outros, os doentes."
+      },
+      {
+       "t": "insist",
+       "q": "Paulo condena quem manda abster-se de alimentos.",
+       "a": "Condena quem diz que o alimento é mau. A Igreja afirma que tudo o que Deus criou é bom e pede uma renúncia voluntária, por amor."
+      },
+      {
+       "t": "selo",
+       "x": "Jejuo para ter mais fome de Deus.",
+       "cic": "1434, 1438 e 2043"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "Para que o sinal da cruz?",
+     "num": 48,
+     "objection": "Isso é um gesto sem base.",
+     "keep": "Começo tudo em nome do Pai, do Filho e do Espírito Santo.",
+     "cic": "2157",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "Isso é um gesto sem base."
+      },
+      {
+       "t": "curta",
+       "x": "É uma profissão de fé breve: invoca a Trindade e lembra a cruz que nos salvou."
+      },
+      {
+       "t": "verse",
+       "ref": "Gl 6,14"
+      },
+      {
+       "t": "verse",
+       "ref": "Mt 28,19"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Ezequiel vê os fiéis marcados com um sinal na fronte, e o Apocalipse fala dos servos de Deus marcados. Tertuliano, por volta do ano 200, conta que os cristãos traçavam a cruz na testa em todas as ações do dia."
+      },
+      {
+       "t": "p",
+       "x": "Ao fazê-lo, o católico recorda o próprio Batismo, entrega o pensamento, o coração e as forças a Deus e se declara discípulo do Crucificado sem precisar de discurso."
+      },
+      {
+       "t": "insist",
+       "q": "Vocês fazem por superstição, para dar sorte.",
+       "a": "Quem faz assim precisa ser ensinado. O sinal da cruz é oração, não amuleto."
+      },
+      {
+       "t": "selo",
+       "x": "Começo tudo em nome do Pai, do Filho e do Espírito Santo.",
+       "cic": "2157"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    },
+    {
+     "title": "O Natal não é uma festa pagã?",
+     "num": 49,
+     "objection": "25 de dezembro era a festa do sol.",
+     "keep": "Celebro a Luz que veio ao mundo.",
+     "cic": "525 e 526",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "25 de dezembro era a festa do sol."
+      },
+      {
+       "t": "curta",
+       "x": "O Natal celebra um fato cristão: o Filho de Deus se fez homem. A data não transforma a festa em culto ao sol."
+      },
+      {
+       "t": "verse",
+       "ref": "Lc 2,10-11"
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 1,14"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Os historiadores discutem por que se escolheu o dia. Uma explicação liga-o ao cálculo que punha a concepção de Jesus em 25 de março; outra, a uma resposta cristã às festas solares. Nenhuma delas faz dos cristãos adoradores do sol."
+      },
+      {
+       "t": "p",
+       "x": "A Bíblia não informa o dia do nascimento, e a Igreja não diz que o sabe. Ela celebra o acontecimento, com a alegria que os próprios anjos anunciaram."
+      },
+      {
+       "t": "insist",
+       "q": "Jesus não mandou comemorar aniversário.",
+       "a": "Os pastores e os magos se alegraram e adoraram. E Jesus participou da festa da Dedicação, que não foi instituída na Lei de Moisés."
+      },
+      {
+       "t": "selo",
+       "x": "Celebro a Luz que veio ao mundo.",
+       "cic": "525 e 526"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ],
+     "plate": {
+      "q": "Honthorst Adoration of the Shepherds",
+      "must": "Honthorst",
+      "caption": "A adoração dos pastores, Gerard van Honthorst"
+     }
+    },
+    {
+     "title": "Água benta, cinzas e velas têm poder?",
+     "num": 50,
+     "objection": "São amuletos.",
+     "keep": "Os sinais me lembram; quem santifica é Deus.",
+     "cic": "1667 a 1670",
+     "blocks": [
+      {
+       "t": "obj",
+       "x": "São amuletos."
+      },
+      {
+       "t": "curta",
+       "x": "Não têm poder mágico. São sacramentais: sinais abençoados pela Igreja que dispõem o coração a receber a graça."
+      },
+      {
+       "t": "verse",
+       "ref": "Jn 3,5"
+      },
+      {
+       "t": "verse",
+       "ref": "Jo 9,6-7"
+      },
+      {
+       "t": "h",
+       "x": "Entenda"
+      },
+      {
+       "t": "p",
+       "x": "Deus se serve de sinais: a água do Jordão que curou Naamã, o barro e a piscina de Siloé, o óleo dos enfermos. O povo de Nínive vestiu saco e o rei sentou-se sobre a cinza em sinal de conversão."
+      },
+      {
+       "t": "p",
+       "x": "A água benta lembra o Batismo; as cinzas, a fragilidade e a penitência; a vela, Cristo luz do mundo. Sem fé e conversão, o gesto fica vazio. Com elas, ajuda o corpo a rezar junto com a alma."
+      },
+      {
+       "t": "insist",
+       "q": "Deus é espírito, não precisa de coisas.",
+       "a": "Deus não precisa. Nós precisamos, porque somos corpo e alma, e o próprio Filho se fez carne."
+      },
+      {
+       "t": "selo",
+       "x": "Os sinais me lembram; quem santifica é Deus.",
+       "cic": "1667 a 1670"
+      },
+      {
+       "t": "lines",
+       "label": "Como eu responderia, com as minhas palavras",
+       "n": 5
+      }
+     ]
+    }
+   ],
+   "image": {
+    "q": "Millet The Angelus",
+    "must": "Millet",
+    "caption": "O Ângelus, Jean-François Millet"
+   }
+  }
+ ],
+ "bonus": [
+  {
+   "title": "Índice rápido das objeções",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "N.º",
+      "O que dizem",
+      "Para guardar"
+     ],
+     "rows": [
+      [
+       "1",
+       "Se não está na Bíblia, eu não aceito.",
+       "A Bíblia nasceu na Igreja e manda guardar a Tradição."
+      ],
+      [
+       "2",
+       "A minha única autoridade é a Bíblia, não uma igreja.",
+       "Cristo deixou uma Igreja que ensina, não só um texto."
+      ],
+      [
+       "3",
+       "A Bíblia caiu pronta, a Igreja não tem nada com isso.",
+       "O índice da Bíblia é um fruto da Tradição."
+      ],
+      [
+       "4",
+       "Vocês acrescentaram livros para justificar doutrinas.",
+       "Sete livros não foram postos: foram retirados por outros."
+      ],
+      [
+       "5",
+       "Antigamente o povo era proibido de ler a Palavra.",
+       "A Igreja guardou a Bíblia e quer que você a leia."
+      ],
+      [
+       "6",
+       "O Espírito Santo me ensina direto, não preciso de ninguém.",
+       "Leio com o coração aberto e com a Igreja."
+      ],
+      [
+       "7",
+       "Jesus condenou as tradições dos homens.",
+       "Há tradição que anula a Palavra e Tradição que a transmite."
+      ],
+      [
+       "8",
+       "Apocalipse 22 condena quem acrescenta à Bíblia.",
+       "A revelação está completa; a compreensão dela cresce."
+      ],
+      [
+       "9",
+       "Religião não salva. Jesus não fundou religião nenhuma.",
+       "Não há Cabeça sem Corpo."
+      ],
+      [
+       "10",
+       "Pedro é só uma pedrinha; a rocha é Jesus.",
+       "Cristo é o alicerce; Pedro, a rocha que ele escolheu."
+      ],
+      [
+       "11",
+       "Como um homem pecador pode ser infalível?",
+       "Deus protege o ensinamento, mesmo por mãos frágeis."
+      ],
+      [
+       "12",
+       "Os apóstolos morreram e acabou.",
+       "A fé chegou até mim por uma corrente de testemunhas."
+      ],
+      [
+       "13",
+       "Jesus proibiu chamar alguém de pai na terra.",
+       "Só Deus é Pai na origem; outros o são por participação."
+      ],
+      [
+       "14",
+       "A Bíblia diz que o bispo deve ser marido de uma só mulher.",
+       "É um dom abraçado, não um desprezo do matrimônio."
+      ],
+      [
+       "15",
+       "Todo crente é sacerdote, não precisa de outro.",
+       "Um só Sacerdote, muitos modos de participar."
+      ],
+      [
+       "16",
+       "Uma Igreja com tanto pecado não pode ser de Deus.",
+       "Santa pelo Senhor, necessitada de purificação nos membros."
+      ],
+      [
+       "17",
+       "Eu tenho certeza de que sou salvo. E você?",
+       "Confio muito em Deus e pouco em mim."
+      ],
+      [
+       "18",
+       "Católico acha que compra o céu com boas ações.",
+       "A graça vem primeiro; a minha resposta vem dela."
+      ],
+      [
+       "19",
+       "É só fazer a oração de entrega e pronto.",
+       "Acreditar é entregar-se e permanecer."
+      ],
+      [
+       "20",
+       "Vocês acham que todo não católico vai para o inferno.",
+       "Cristo é o único Salvador e a Igreja é o seu sacramento."
+      ],
+      [
+       "21",
+       "A palavra purgatório nem existe na Bíblia.",
+       "É a última lavagem das vestes antes da festa."
+      ],
+      [
+       "22",
+       "Depois que morreu, não adianta mais nada.",
+       "Quem ama continua intercedendo."
+      ],
+      [
+       "23",
+       "A Igreja vende o céu.",
+       "O perdão é gratuito; a cura pede a minha colaboração."
+      ],
+      [
+       "24",
+       "Criança não sabe o que está fazendo.",
+       "Ninguém é pequeno demais para receber um presente de Deus."
+      ],
+      [
+       "25",
+       "Derramar água na cabeça não é batismo.",
+       "O que importa é a água e a Palavra, não a quantidade."
+      ],
+      [
+       "26",
+       "Batismo é um testemunho público, nada mais.",
+       "No Batismo, Deus faz o que o sinal mostra."
+      ],
+      [
+       "27",
+       "Eu confesso direto a Deus.",
+       "Deus perdoa e quis que eu ouvisse esse perdão."
+      ],
+      [
+       "28",
+       "É só pão, um símbolo para lembrar.",
+       "Sob as aparências do pão, está o Senhor inteiro."
+      ],
+      [
+       "29",
+       "Cristo morreu uma só vez, mas vocês repetem o sacrifício.",
+       "Um só sacrifício, presente em muitos altares."
+      ],
+      [
+       "30",
+       "Isso é invenção, basta o Batismo.",
+       "Batizado para viver, crismado para testemunhar."
+      ],
+      [
+       "31",
+       "Isso é a extrema-unção, um ritual da morte.",
+       "Na doença, a Igreja não me deixa sozinho."
+      ],
+      [
+       "32",
+       "Deus quer a minha felicidade, posso casar de novo.",
+       "O amor prometido diante de Deus conta com a graça dele."
+      ],
+      [
+       "33",
+       "Vocês adoram Maria no lugar de Deus.",
+       "Adoro a Deus e honro a Mãe que ele escolheu."
+      ],
+      [
+       "34",
+       "Deus não tem mãe.",
+       "Chamar Maria de Mãe de Deus é confessar quem é Jesus."
+      ],
+      [
+       "35",
+       "A Bíblia fala dos irmãos de Jesus.",
+       "Virgem antes, no e depois do parto."
+      ],
+      [
+       "36",
+       "Todos pecaram. Maria também disse: Deus, meu Salvador.",
+       "A graça que me levanta foi a que a preservou."
+      ],
+      [
+       "37",
+       "A Bíblia não diz que Maria subiu ao céu.",
+       "Nela vejo o destino que Deus preparou para nós."
+      ],
+      [
+       "38",
+       "1Tm 2,5: um só mediador, Jesus Cristo.",
+       "Toda boa intercessão passa por Cristo."
+      ],
+      [
+       "39",
+       "Jesus proibiu repetir orações.",
+       "Repetir com o coração é permanecer."
+      ],
+      [
+       "40",
+       "Ele disse: mulher, que tenho eu contigo? Ele a rejeitou.",
+       "Fazei o que ele vos disser."
+      ],
+      [
+       "41",
+       "O mandamento proíbe fazer imagens.",
+       "A imagem é janela, não destino."
+      ],
+      [
+       "42",
+       "A Bíblia proíbe consultar os mortos.",
+       "A família de Deus reza junta, na terra e no céu."
+      ],
+      [
+       "43",
+       "Eclesiastes diz que os mortos nada sabem.",
+       "Quem morre em Cristo está com ele."
+      ],
+      [
+       "44",
+       "Guardar ossos é coisa pagã.",
+       "Honro o corpo que foi templo do Espírito."
+      ],
+      [
+       "45",
+       "A nossa cruz está vazia, a de vocês tem um morto.",
+       "Na cruz vejo até onde Deus me amou."
+      ],
+      [
+       "46",
+       "O mandamento é guardar o sábado.",
+       "O domingo é a Páscoa de cada semana."
+      ],
+      [
+       "47",
+       "Comida não contamina ninguém.",
+       "Jejuo para ter mais fome de Deus."
+      ],
+      [
+       "48",
+       "Isso é um gesto sem base.",
+       "Começo tudo em nome do Pai, do Filho e do Espírito Santo."
+      ],
+      [
+       "49",
+       "25 de dezembro era a festa do sol.",
+       "Celebro a Luz que veio ao mundo."
+      ],
+      [
+       "50",
+       "São amuletos.",
+       "Os sinais me lembram; quem santifica é Deus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plano de estudo em 30 dias",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Duas respostas por dia, com revisão aos domingos. Leia os versículos na sua Bíblia e diga a resposta curta em voz alta. Marque o quadradinho ao concluir."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Dia",
+      "Estudar",
+      "Feito"
+     ],
+     "tall": true,
+     "rows": [
+      [
+       "1",
+       "Respostas 1 e 2",
+       "☐"
+      ],
+      [
+       "2",
+       "Respostas 3 e 4",
+       "☐"
+      ],
+      [
+       "3",
+       "Respostas 5 e 6",
+       "☐"
+      ],
+      [
+       "4",
+       "Respostas 7 e 8",
+       "☐"
+      ],
+      [
+       "5",
+       "Respostas 9 e 10",
+       "☐"
+      ],
+      [
+       "6",
+       "Respostas 11 e 12",
+       "☐"
+      ],
+      [
+       "7",
+       "Revisão da semana",
+       "☐"
+      ],
+      [
+       "8",
+       "Respostas 13 e 14",
+       "☐"
+      ],
+      [
+       "9",
+       "Respostas 15 e 16",
+       "☐"
+      ],
+      [
+       "10",
+       "Respostas 17 e 18",
+       "☐"
+      ],
+      [
+       "11",
+       "Respostas 19 e 20",
+       "☐"
+      ],
+      [
+       "12",
+       "Respostas 21 e 22",
+       "☐"
+      ],
+      [
+       "13",
+       "Respostas 23 e 24",
+       "☐"
+      ],
+      [
+       "14",
+       "Revisão da semana",
+       "☐"
+      ],
+      [
+       "15",
+       "Respostas 25 e 26",
+       "☐"
+      ],
+      [
+       "16",
+       "Respostas 27 e 28",
+       "☐"
+      ],
+      [
+       "17",
+       "Respostas 29 e 30",
+       "☐"
+      ],
+      [
+       "18",
+       "Respostas 31 e 32",
+       "☐"
+      ],
+      [
+       "19",
+       "Respostas 33 e 34",
+       "☐"
+      ],
+      [
+       "20",
+       "Respostas 35 e 36",
+       "☐"
+      ],
+      [
+       "21",
+       "Revisão da semana",
+       "☐"
+      ],
+      [
+       "22",
+       "Respostas 37 e 38",
+       "☐"
+      ],
+      [
+       "23",
+       "Respostas 39 e 40",
+       "☐"
+      ],
+      [
+       "24",
+       "Respostas 41 e 42",
+       "☐"
+      ],
+      [
+       "25",
+       "Respostas 43 e 44",
+       "☐"
+      ],
+      [
+       "26",
+       "Respostas 45 e 46",
+       "☐"
+      ],
+      [
+       "27",
+       "Respostas 47 e 48",
+       "☐"
+      ],
+      [
+       "28",
+       "Revisão da semana",
+       "☐"
+      ],
+      [
+       "29",
+       "Respostas 49 e 50",
+       "☐"
+      ],
+      [
+       "30",
+       "Revisão geral",
+       "☐"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Caderno de conversas",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Depois de uma conversa, anote. O que você não soube responder é o seu próximo estudo."
+    },
+    {
+     "t": "lines",
+     "label": "Conversa 1: o que me perguntaram",
+     "n": 4
+    },
+    {
+     "t": "lines",
+     "label": "O que respondi e o que vou estudar",
+     "n": 5
+    },
+    {
+     "t": "lines",
+     "label": "Conversa 2: o que me perguntaram",
+     "n": 4
+    },
+    {
+     "t": "lines",
+     "label": "O que respondi e o que vou estudar",
+     "n": 5
+    },
+    {
+     "t": "lines",
+     "label": "Conversa 3: o que me perguntaram",
+     "n": 4
+    },
+    {
+     "t": "lines",
+     "label": "O que respondi e o que vou estudar",
+     "n": 5
+    },
+    {
+     "t": "lines",
+     "label": "Conversa 4: o que me perguntaram",
+     "n": 4
+    },
+    {
+     "t": "lines",
+     "label": "O que respondi e o que vou estudar",
+     "n": 5
+    },
+    {
+     "t": "lines",
+     "label": "Conversa 5: o que me perguntaram",
+     "n": 4
+    },
+    {
+     "t": "lines",
+     "label": "O que respondi e o que vou estudar",
+     "n": 5
+    },
+    {
+     "t": "lines",
+     "label": "Conversa 6: o que me perguntaram",
+     "n": 4
+    },
+    {
+     "t": "lines",
+     "label": "O que respondi e o que vou estudar",
+     "n": 5
+    },
+    {
+     "t": "lines",
+     "label": "Conversa 7: o que me perguntaram",
+     "n": 4
+    },
+    {
+     "t": "lines",
+     "label": "O que respondi e o que vou estudar",
+     "n": 5
+    },
+    {
+     "t": "lines",
+     "label": "Conversa 8: o que me perguntaram",
+     "n": 4
+    },
+    {
+     "t": "lines",
+     "label": "O que respondi e o que vou estudar",
+     "n": 5
+    }
+   ]
+  },
+  {
+   "title": "Minhas passagens-chave",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Escreva de memória a referência de cada tema e depois confira."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Tema",
+      "Referência que vou memorizar"
+     ],
+     "tall": true,
+     "rows": [
+      [
+       "Tradição",
+       ""
+      ],
+      [
+       "A Igreja",
+       ""
+      ],
+      [
+       "Pedro",
+       ""
+      ],
+      [
+       "Sucessão apostólica",
+       ""
+      ],
+      [
+       "Fé e obras",
+       ""
+      ],
+      [
+       "Purgatório",
+       ""
+      ],
+      [
+       "Batismo",
+       ""
+      ],
+      [
+       "Confissão",
+       ""
+      ],
+      [
+       "Eucaristia",
+       ""
+      ],
+      [
+       "Unção dos Enfermos",
+       ""
+      ],
+      [
+       "Matrimônio",
+       ""
+      ],
+      [
+       "Maria",
+       ""
+      ],
+      [
+       "Intercessão",
+       ""
+      ],
+      [
+       "Imagens",
+       ""
+      ],
+      [
+       "Domingo",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

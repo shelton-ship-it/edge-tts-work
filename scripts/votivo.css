@@ -1,0 +1,30 @@
+/* tema "votivo": velas, ex-voto e fita (livro de novenas) */
+:root { --vinho:#7a1f2b; }
+.cover, .back { background: radial-gradient(ellipse at 50% 38%, #8e2b3a 0%, #571420 55%, #2a0810 100%); }
+.tocT, h1, h1.chap, .tp h1 { color: #5a1520; }
+.day { break-before: page; text-align: center; }
+.velas { width: 46mm; height: 10.6mm; display: block; margin: 0 auto 1mm; }
+.dn { font-size: 7.6pt; letter-spacing: .3em; text-transform: uppercase; color: var(--vinho); font-weight: 700; }
+h2.dt { border: 0; margin: 1mm 0 2mm; padding: 0; font-size: 15pt; color: #5a1520; }
+.day .verse { border: 0; padding: 0 6mm; margin: 2mm 0 3mm; }
+.day .verse p { text-align: center; color: #5a1520; }
+.med { text-align: left; }
+.med::first-letter { font-size: 26pt; float: left; line-height: .95; padding: .6mm 1.6mm 0 0; color: var(--vinho); font-weight: 700; }
+.exv { break-inside: avoid; margin: 3.5mm 0; padding: 3mm 5mm; border: .7mm double #b8891a; border-radius: 6mm; background: #fbf6ea; text-align: center; }
+.exv p { margin: 0; font-style: italic; text-align: center; }
+.lb { display: block; font-size: 7.2pt; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: var(--vinho); margin-bottom: 1mm; }
+.fita { break-inside: avoid; margin: 0 -15mm 3mm; padding: 2.4mm 22mm; background: var(--vinho); color: #fff; }
+.fita .lb { color: #f0c86a; } .fita p { margin: 0; text-align: center; }
+.hoje { text-align: left; font-size: 8.8pt; color: #5a1520; font-weight: 600; }
+.fecho { margin-top: 3mm; font-size: 7.8pt; letter-spacing: .1em; color: #8a6a1f; }
+.hist .hs { text-align: center; font-style: italic; color: var(--vinho); font-size: 11pt; margin-bottom: 3mm; }
+@page plate { margin: 0; @top-center{content:none} @bottom-center{content:none} }
+.plate { page: plate; break-before: page; width: 148mm; height: 210mm; background: #1c0a0e; position: relative; }
+.pw { position: absolute; left: 8mm; top: 10mm; width: 132mm; height: 176mm; }
+.pw img { width: 100%; height: 100%; object-fit: contain; }
+.pc { position: absolute; left: 10mm; right: 10mm; bottom: 9mm; text-align: center; color: #e3b341; font-style: italic; font-size: 9pt; }
+.toc li.top { margin-bottom: 4mm; }
+.cr ul.imgs { columns: 2; font-size: 7.4pt; }
+/* orações de todos os dias: cabem numa só página */
+.plain .prayer { margin: 2mm 0; padding: 2mm 4mm; font-size: 9.2pt; line-height: 1.36; }
+.plain .prayer .pt { margin-bottom: .6mm; font-size: 8pt; }

@@ -1,0 +1,1523 @@
+{
+  "slug": "guia-confissao",
+  "title": "Guia Completo para uma Boa Confissão",
+  "cover_title": [
+    "Guia Completo",
+    "para uma Boa",
+    "Confissão"
+  ],
+  "subtitle": "Passo a Passo + Exame de Consciência Detalhado",
+  "tagline": "Para você se confessar com paz, clareza e confiança",
+  "brand": "Ave Maria Mater Dei",
+  "year": 2026,
+  "edition": "Edição digital 1.0",
+  "cover_image": {
+    "q": "Return of the Prodigal Son Rembrandt",
+    "caption": "O Retorno do Filho Pródigo"
+  },
+  "disclaimer": "Este guia é um auxílio devocional, baseado no Catecismo da Igreja Católica e na tradição da Igreja. Ele não substitui a orientação de um sacerdote. Em caso de dúvida sobre a sua situação, converse com o seu pároco ou com um confessor de confiança.",
+  "front": [
+    {
+      "title": "Antes de começar",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Talvez faça meses que você não se confessa. Talvez façam anos. Talvez você nunca tenha sabido bem como fazer, e a vergonha tenha pesado mais do que a vontade."
+        },
+        {
+          "t": "p",
+          "x": "Se este guia chegou até você, saiba de uma coisa: **a confissão não é um tribunal feito para humilhar. É um encontro.** Um encontro com um Pai que, segundo o Evangelho, não espera o filho chegar até a porta. Ele sai correndo ao seu encontro."
+        },
+        {
+          "t": "verse",
+          "ref": "Lc 15,20"
+        },
+        {
+          "t": "p",
+          "x": "Este livro foi feito para pegar você pela mão. Ele explica o que é a confissão, mostra os cinco passos, oferece um exame de consciência detalhado, dá um roteiro para o dia em que você for ao confessionário e traz as orações de que você vai precisar."
+        },
+        {
+          "t": "p",
+          "x": "Leia no seu ritmo. Você não precisa fazer tudo de uma vez. E se, no meio do caminho, o coração disser *“vá agora”*, vá. O Senhor já está esperando."
+        }
+      ]
+    },
+    {
+      "title": "Como usar este guia",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Escolha o caminho que combina com o seu momento:"
+        },
+        {
+          "t": "box",
+          "kind": "saiba",
+          "title": "Faz muito tempo, ou é a primeira vez",
+          "x": "Leia o livro na ordem. Faça o exame de consciência em dois ou três dias, com calma, e só depois procure o padre. Reserve as Partes I a V."
+        },
+        {
+          "t": "box",
+          "kind": "dica",
+          "title": "Tenho pouco tempo",
+          "x": "Leia a Parte II (os 5 passos), faça o *Exame Rápido* no fim da Parte III e use o *Roteiro no Confessionário* da Parte IV."
+        },
+        {
+          "t": "box",
+          "kind": "atencao",
+          "title": "Estou na fila agora",
+          "x": "Vá direto ao *Roteiro Rápido* nas últimas páginas. Respire. Reze o ato de contrição. Você consegue."
+        },
+        {
+          "t": "p",
+          "x": "Os quadradinhos (☐) do exame de consciência são para você marcar, lápis na mão, só o que se aplica a você. Se for imprimir o livro, as páginas do exame e os bônus foram pensados para isso."
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "num": "I",
+      "title": "Entendendo a Confissão",
+      "epigraph": {
+        "ref": "Is 1,18"
+      },
+      "image": {
+        "q": "Parable of the Lost Sheep painting",
+        "caption": "A ovelha reencontrada"
+      },
+      "sections": [
+        {
+          "title": "O que é a confissão",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "A confissão é um dos sete sacramentos da Igreja. Ela também é chamada de **Sacramento da Reconciliação** ou da **Penitência**. Por meio dela, Deus perdoa os pecados cometidos depois do Batismo e nos reconcilia com Ele e com a Igreja."
+            },
+            {
+              "t": "p",
+              "x": "Foi o próprio Jesus quem a instituiu. Na noite da Páscoa, ele apareceu aos apóstolos, soprou sobre eles e disse:"
+            },
+            {
+              "t": "verse",
+              "ref": "Jo 20,22-23"
+            },
+            {
+              "t": "p",
+              "x": "Desde então, a Igreja entende que esse poder de perdoar foi passado, por meio da ordenação, aos bispos e aos sacerdotes."
+            },
+            {
+              "t": "h",
+              "x": "O que a confissão faz por você"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Reconcilia você com Deus.** O pecado grave rompe a amizade com Ele; a confissão a restaura.",
+                "**Traz paz à consciência.** Muita gente descreve o alívio de “largar um peso”.",
+                "**Fortalece você para recomeçar.** O sacramento dá a graça de que você precisa para lutar contra o mesmo pecado.",
+                "**Reconcilia você com a Igreja.** Todo pecado fere também a comunidade."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "saiba",
+              "title": "Para saber mais",
+              "x": "Catecismo da Igreja Católica, nn. 1422 a 1498, sobre o Sacramento da Penitência e da Reconciliação. Os efeitos da confissão estão resumidos no n. 1468."
+            }
+          ]
+        },
+        {
+          "title": "Por que me confessar a um padre?",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "É uma das perguntas mais comuns: *“Por que não converso diretamente com Deus?”* Você pode e deve conversar com Deus todos os dias. Mas, para o perdão sacramental, Jesus quis algo concreto: um sinal visível, para que você ouça com seus ouvidos as palavras do perdão."
+            },
+            {
+              "t": "p",
+              "x": "O padre não perdoa por mérito próprio. Ele age “na pessoa de Cristo”. É Jesus quem perdoa, por meio dele. Por isso o sacerdote, mesmo imperfeito, não precisa ser perfeito para que o sacramento funcione."
+            },
+            {
+              "t": "verse",
+              "ref": "Tg 5,16"
+            },
+            {
+              "t": "p",
+              "x": "Há ainda um motivo muito humano: dizer em voz alta o que pesa no coração já é um passo de cura. Quem tenta resolver tudo sozinho costuma ficar preso à culpa. Quem confessa, **sai livre**."
+            }
+          ]
+        },
+        {
+          "title": "Pecado grave e pecado leve",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "A Igreja distingue dois tipos de pecado, e entender essa diferença ajuda muito na hora de se preparar."
+            },
+            {
+              "t": "h",
+              "x": "Pecado venial (leve)"
+            },
+            {
+              "t": "p",
+              "x": "Enfraquece o amor a Deus e aos outros, mas não o destrói. Exemplos: uma impaciência, uma mentira pequena, uma distração voluntária na oração. A confissão dos pecados veniais não é obrigatória, mas a Igreja a recomenda com insistência (Catecismo, n. 1458)."
+            },
+            {
+              "t": "h",
+              "x": "Pecado mortal (grave)"
+            },
+            {
+              "t": "p",
+              "x": "Rompe a amizade com Deus. Para que um pecado seja mortal, a Igreja ensina que são necessárias **três condições ao mesmo tempo** (Catecismo, n. 1857):"
+            },
+            {
+              "t": "ol",
+              "items": [
+                "**Matéria grave.** Algo seriamente contrário aos mandamentos, como matar, adultério, roubo grave, blasfêmia, faltar à missa dominical sem motivo.",
+                "**Plena consciência.** Você sabia que era grave.",
+                "**Pleno consentimento.** Você quis fazer, com liberdade."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "atencao",
+              "title": "Importante",
+              "x": "Quem tem consciência de um pecado grave **não deve receber a Comunhão** sem antes se confessar (Catecismo, n. 1385). E os pecados graves precisam ser confessados **todos**, dizendo o tipo e, na medida do possível, quantas vezes (n. 1456)."
+            },
+            {
+              "t": "box",
+              "kind": "dica",
+              "title": "E se eu tenho dúvida se foi grave?",
+              "x": "Diga ao padre da forma como você se lembra: *“Não sei se foi grave, mas aconteceu assim.”* Ele ajuda a avaliar. Não se prenda a escrúpulos: Deus não quer que você viva com medo."
+            }
+          ]
+        },
+        {
+          "title": "Quando e quantas vezes",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "O mínimo que a Igreja pede é **uma vez por ano**, e a Comunhão pelo menos na Páscoa. É o que dizem os Mandamentos da Igreja. Mas o mínimo é só o mínimo."
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Sempre que houver pecado grave**, o quanto antes.",
+                "**Uma vez por mês**, como costume de quem quer crescer na fé.",
+                "**Antes de grandes festas:** Natal, Páscoa, ou a festa do seu padroeiro.",
+                "**No Advento e na Quaresma**, tempos de conversão.",
+                "**Antes de decisões importantes:** casamento, ordenação, uma mudança de vida."
+              ]
+            },
+            {
+              "t": "p",
+              "x": "A graça do sacramento não depende de quantos pecados você leva. Alguns confessam coisas pequenas e saem leves. Outros levam décadas de peso e saem leves do mesmo jeito."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "II",
+      "title": "Os 5 Passos da Boa Confissão",
+      "epigraph": {
+        "ref": "Jl 2,12-13"
+      },
+      "image": {
+        "q": "Murillo Return of the Prodigal Son",
+        "caption": "O pai acolhe o filho"
+      },
+      "sections": [
+        {
+          "title": "Visão geral",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Há séculos, a Igreja resume o que é preciso para uma boa confissão em **cinco passos**. Eles são simples de lembrar e de seguir:"
+            },
+            {
+              "t": "steps",
+              "items": [
+                [
+                  "1",
+                  "Examinar a consciência",
+                  "Lembrar dos pecados."
+                ],
+                [
+                  "2",
+                  "Arrepender-se de coração",
+                  "Ter dor por ter ofendido a Deus."
+                ],
+                [
+                  "3",
+                  "Propor não pecar mais",
+                  "Decidir mudar de verdade."
+                ],
+                [
+                  "4",
+                  "Confessar ao padre",
+                  "Dizer os pecados em voz alta."
+                ],
+                [
+                  "5",
+                  "Cumprir a penitência",
+                  "Reparar e agradecer."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "x": "Nas próximas páginas, vamos passo a passo. Cada um traz **o que é**, **como fazer** e uma **dica prática**."
+            }
+          ]
+        },
+        {
+          "title": "1º passo: examinar a consciência",
+          "blocks": [
+            {
+              "t": "h",
+              "x": "O que é"
+            },
+            {
+              "t": "p",
+              "x": "É parar, em silêncio, para lembrar dos seus pecados desde a última confissão bem feita, olhando a sua vida à luz dos mandamentos e do Evangelho."
+            },
+            {
+              "t": "h",
+              "x": "Como fazer"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "Comece **pedindo a luz do Espírito Santo** (há uma oração na Parte V).",
+                "Escolha um lugar calmo e reserve de 15 a 30 minutos. Se for a primeira vez em muito tempo, reserve mais.",
+                "Use o **Exame de Consciência** da Parte III. Leia as perguntas devagar e marque só o que se aplica.",
+                "Seja **honesto, sem exagerar nem minimizar**. Nem escrupuloso demais, nem distraído demais.",
+                "Anote os pecados graves e quantas vezes, mais ou menos."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "dica",
+              "title": "Dica prática",
+              "x": "Faça o exame um ou dois dias antes da confissão. Assim a memória trabalha com calma, e no dia você só revisa a lista."
+            }
+          ]
+        },
+        {
+          "title": "2º passo: arrepender-se de coração",
+          "blocks": [
+            {
+              "t": "h",
+              "x": "O que é"
+            },
+            {
+              "t": "p",
+              "x": "A **contrição** é a dor da alma e a rejeição do pecado cometido, com a decisão de não pecar mais. O Catecismo a chama de “o primeiro e mais importante” dos atos do penitente (n. 1451)."
+            },
+            {
+              "t": "h",
+              "x": "Dois tipos"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Contrição perfeita:** nasce do amor a Deus. Você se arrepende porque ofendeu Alguém que o ama.",
+                "**Contrição imperfeita (atrição):** nasce da vergonha, do medo do castigo ou da percepção da gravidade do pecado. Ela basta para receber o perdão na confissão (n. 1453)."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "saiba",
+              "title": "Não precisa chorar",
+              "x": "Arrependimento não é um sentimento forte. É uma **decisão da vontade**: *“Eu não quero mais isto, e peço perdão.”* Se você sente o coração frio, mas deseja mudar, o arrependimento já existe."
+            },
+            {
+              "t": "h",
+              "x": "Como fazer"
+            },
+            {
+              "t": "p",
+              "x": "Reze devagar o **ato de contrição** (Parte V) e diga a Deus, com suas palavras, *“Senhor, eu errei. Perdoa-me.”*"
+            }
+          ]
+        },
+        {
+          "title": "3º passo: propor não pecar mais",
+          "blocks": [
+            {
+              "t": "h",
+              "x": "O que é"
+            },
+            {
+              "t": "p",
+              "x": "É a decisão firme de mudar de vida. Chama-se **propósito de emenda**. Sem ele, o arrependimento fica pela metade."
+            },
+            {
+              "t": "p",
+              "x": "Não é prometer que você nunca mais vai cair. É prometer, com a graça de Deus, **lutar**. Quem cai e volta à confissão está no caminho certo."
+            },
+            {
+              "t": "h",
+              "x": "Como fazer"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "Escolha **uma ou duas coisas concretas** para mudar, e não vinte.",
+                "Identifique as **ocasiões de pecado** que você pode evitar: certas companhias, sites, lugares, horários, aplicativos.",
+                "Pense em **um hábito que ajude:** rezar à noite, ir à missa, afastar o celular do quarto.",
+                "Se for preciso, **procure ajuda**: um padre, um grupo, um profissional de saúde."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "dica",
+              "title": "Dica prática",
+              "x": "Escreva o seu propósito em uma frase curta, por exemplo: *“Neste mês, não vou mais ver o celular na cama.”* Há um espaço para isso nos bônus."
+            }
+          ]
+        },
+        {
+          "title": "4º passo: confessar ao sacerdote",
+          "blocks": [
+            {
+              "t": "h",
+              "x": "O que é"
+            },
+            {
+              "t": "p",
+              "x": "É o momento central: você diz os seus pecados, em voz alta, ao padre. A Igreja ensina que os **pecados graves devem ser confessados todos, com o tipo e o número aproximado de vezes** (Catecismo, n. 1456). Os leves também podem ser ditos."
+            },
+            {
+              "t": "h",
+              "x": "Como fazer"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "Fale **com clareza e simplicidade**, sem rodeios.",
+                "Comece pelos pecados mais graves, para não correr o risco de esquecê-los ou de “guardá-los para o fim”.",
+                "**Não coloque a culpa em outros.** Fale do que *você* fez.",
+                "Não é preciso entrar em detalhes desnecessários. Basta que o padre entenda a natureza do pecado.",
+                "Se tiver dúvida do que dizer, **peça ajuda** ao padre."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "atencao",
+              "title": "Nunca esconda um pecado grave de propósito",
+              "x": "Se você ocultar de propósito um pecado grave, a confissão **não é válida**. Mas isso tem solução: se isso aconteceu, diga ao padre na próxima confissão, e ele o ajudará, com carinho. Muitos já passaram por isso."
+            }
+          ]
+        },
+        {
+          "title": "5º passo: cumprir a penitência",
+          "blocks": [
+            {
+              "t": "h",
+              "x": "O que é"
+            },
+            {
+              "t": "p",
+              "x": "Depois de ouvir você, o padre indica uma **penitência**: geralmente uma oração, uma leitura ou uma boa ação. Não é castigo. É um sinal concreto do seu desejo de mudar e uma ajuda para curar as feridas deixadas pelo pecado (Catecismo, nn. 1459-1460)."
+            },
+            {
+              "t": "h",
+              "x": "Como fazer"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Cumpra logo**, de preferência no mesmo dia.",
+                "Se não entendeu a penitência, **pergunte** ao padre antes de sair.",
+                "Se o seu pecado causou **dano a alguém**, repare: devolva o que não é seu, peça perdão, desfaça a mentira. Isso faz parte da conversão."
+              ]
+            },
+            {
+              "t": "p",
+              "x": "Em seguida, **agradeça**. Reze uma oração de ação de graças (Parte V). Você acabou de receber um dos maiores presentes da fé."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "III",
+      "title": "Exame de Consciência Detalhado",
+      "epigraph": {
+        "ref": "Sl 102,8-10"
+      },
+      "image": {
+        "q": "Guido Reni Archangel Michael",
+        "caption": "São Miguel Arcanjo"
+      },
+      "sections": [
+        {
+          "title": "Como usar este exame",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "As perguntas a seguir seguem os **Dez Mandamentos**, os **Mandamentos da Igreja**, os **Pecados Capitais** e os **deveres do seu estado de vida**. Não é preciso responder a todas. Elas servem para **ajudar a lembrar**."
+            },
+            {
+              "t": "ul",
+              "items": [
+                "Leia com calma, em oração, **lápis na mão**.",
+                "Marque (☐) apenas o que se aplica a você.",
+                "Se uma pergunta não é para você, passe adiante.",
+                "Perguntas sobre a **frequência** (quantas vezes) ajudam na hora de confessar."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "dica",
+              "title": "Se você tem tendência a escrúpulos",
+              "x": "Há pessoas que se angustiam e veem pecado em tudo. Se for o seu caso, não analise cada vírgula. Procure um confessor fixo e siga a orientação dele. A confissão serve para trazer paz, não para dar ansiedade."
+            },
+            {
+              "t": "prayer",
+              "title": "Oração antes do exame",
+              "x": "Espírito Santo, luz dos corações, vem iluminar a minha consciência.\nAjuda-me a ver a minha vida como Deus a vê,\ncom verdade e com misericórdia.\nDá-me coragem para reconhecer o que errei\ne confiança para acreditar que Tu me perdoas.\nAmém."
+            }
+          ]
+        },
+        {
+          "title": "1º Mandamento: amar a Deus sobre todas as coisas",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Fiquei muito tempo sem rezar? Rezo só quando preciso de algo?",
+                "Duvidei da fé de propósito? Neguei ou escondi a minha fé por vergonha ou por medo?",
+                "Pratiquei, li ou consultei **horóscopo, tarô, búzios, mapa astral, espiritismo, “simpatias”, benzeduras com magia**, ou fui a videntes e médiuns?",
+                "Coloquei **outra coisa no lugar de Deus**: dinheiro, trabalho, aparência, redes sociais, uma pessoa, um vício?",
+                "Pequei esperando o perdão fácil, sem querer mudar? Ou desanimei, achando que Deus não me perdoaria?",
+                "Recebi a Comunhão estando em pecado grave? Escondi pecado grave numa confissão anterior?",
+                "Tratei com desrespeito pessoas, objetos ou lugares sagrados?",
+                "Murmurei ou me revoltei contra Deus nos momentos difíceis?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "2º Mandamento: não tomar o santo nome de Deus em vão",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Falei o nome de Deus, de Jesus, de Nossa Senhora ou dos santos **sem respeito**, em brincadeiras, na raiva, como interjeição?",
+                "Blasfemei ou xinguei contra Deus, a Igreja ou as coisas sagradas?",
+                "Jurei em falso ou sem necessidade? Fiz promessas a Deus e não cumpri?",
+                "Usei o nome de Deus para **enganar, manipular ou justificar** algo errado?",
+                "Zombei da religião, de padres, de fiéis ou de práticas de fé?",
+                "Compartilhei piadas, memes ou conteúdos que ridicularizam o sagrado?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "3º Mandamento: guardar domingos e festas",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Faltei à missa **no domingo ou em festa de guarda**, por culpa minha (preguiça, comodismo, viagem sem necessidade)? Quantas vezes?",
+                "Cheguei atrasado de propósito, saí antes do fim, ou fiquei distraído com o celular durante a missa?",
+                "Trabalhei **sem necessidade** no domingo, ou obriguei outros a trabalhar?",
+                "Reservei algum tempo do domingo para a família, o descanso e a oração?",
+                "Recebi a Comunhão sem o preparo devido? Respeitei o jejum de uma hora antes?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "4º Mandamento: honrar pai e mãe",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "**Desobedeci, desrespeitei ou magoei** meus pais, mesmo depois de adulto?",
+                "Abandonei meus pais ou avós na velhice, na doença ou na solidão?",
+                "Guardo **rancor ou ódio** de alguém da família? Falei mal deles?",
+                "Respeito os professores, os chefes e as autoridades legítimas? Pago os meus impostos com honestidade?",
+                "**Como pai ou mãe:** dei bom exemplo, tempo, carinho e educação? Ensinei a fé aos meus filhos? Fui violento, humilhei, fui omisso ou preferi um filho a outro?",
+                "Deixei de batizar ou de dar catequese aos meus filhos por comodismo?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "5º Mandamento: não matar",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Senti **ódio, desejo de vingança** ou guardei rancor? Desejei mal a alguém?",
+                "Agredi, ameacei ou humilhei alguém, com atos ou palavras? Fui violento em casa?",
+                "Participei, aconselhei, paguei ou apoiei um **aborto**?",
+                "Dirigi **bêbado, em alta velocidade** ou de forma imprudente, pondo vidas em risco?",
+                "Abusei do álcool, de drogas ou do cigarro, prejudicando a mim e à minha família?",
+                "Fui motivo de escândalo, levando alguém ao pecado?",
+                "Maltratei animais sem necessidade?",
+                "Tive pensamentos de me machucar ou de tirar a minha vida?"
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "saiba",
+              "title": "Se isso fez parte da sua história",
+              "x": "Se você passou por um aborto, **nenhum pecado é maior do que a misericórdia de Deus**. O padre está ali para acolher e ajudar, não para condenar. Diga com as suas palavras, e ele cuidará de você com todo o respeito."
+            },
+            {
+              "t": "box",
+              "kind": "atencao",
+              "title": "Você não está sozinho",
+              "x": "Se você pensa em se machucar ou em tirar a própria vida, **procure ajuda agora**. No Brasil, o CVV atende 24 horas, de graça, pelo telefone **188**."
+            }
+          ]
+        },
+        {
+          "title": "6º Mandamento: não pecar contra a castidade",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Consenti em **pensamentos ou fantasias impuras**? Alimentei-as de propósito?",
+                "Vi **pornografia**, no celular, nas redes, em filmes? Quantas vezes, e com que frequência?",
+                "Cometi atos impuros, sozinho ou com outras pessoas?",
+                "Tive **relações sexuais fora do casamento**?",
+                "Pedi, enviei ou compartilhei **fotos íntimas**?",
+                "**Casado:** fui infiel, em atos, em pensamentos ou por meios digitais? Fui aberto à vida no casamento?",
+                "Fiz brincadeiras, conversas ou piadas **indecentes**?",
+                "Frequentei lugares ou companhias que me levam a pecar? Evito as ocasiões?"
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "saiba",
+              "title": "Uma palavra de esperança",
+              "x": "Muita gente carrega esses pecados em silêncio por anos. O padre já ouviu isso muitas vezes, e o que importa para ele é a **sua conversão**, não os detalhes. Há saída para vícios e feridas. Peça ajuda e acompanhamento."
+            }
+          ]
+        },
+        {
+          "title": "7º Mandamento: não furtar",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Roubei, furtei ou fiquei com algo que **não era meu**? Devolvi?",
+                "Deixei de pagar dívidas, aluguel ou salários justos?",
+                "Enganei em negócios, em preços, em pesos? Fiz **sonegação, “gato”** (ligação clandestina), pirataria?",
+                "**Colei** em provas ou usei trabalho alheio como se fosse meu?",
+                "Gastei com **jogos de azar e apostas**, ou comprei por impulso, prejudicando a minha família?",
+                "Fui avarento? Deixei de ajudar os pobres, o dízimo e as necessidades da Igreja?",
+                "Danifiquei bens alheios ou públicos?",
+                "Fiz meu trabalho com honestidade, ou **perdi tempo** que não me pertencia?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "8º Mandamento: não levantar falso testemunho",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "**Menti**, exagerei ou enganei em benefício próprio?",
+                "Fiz **fofoca**? Falei mal de alguém pelas costas (detração)? Acusei alguém falsamente (calúnia)?",
+                "Julguei os outros mal, sem ter certeza?",
+                "Espalhei **boatos, correntes e notícias falsas** (fake news) no WhatsApp e nas redes, sem verificar?",
+                "Revelei um **segredo** que devia guardar?",
+                "Humilhei ou ataquei pessoas nas redes sociais?",
+                "Fui hipócrita ou bajulei para obter vantagem?",
+                "**Reparei** os danos que causei à fama de alguém?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "9º e 10º Mandamentos: não desejar a pessoa e as coisas alheias",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "Desejei, **de propósito**, a pessoa de outro (marido, esposa, namorado)?",
+                "Flertei ou cultivei relações que **colocam em risco** o meu casamento ou o de outro?",
+                "Senti **inveja** do sucesso, da beleza, dos bens ou da vida dos outros, inclusive nas redes?",
+                "Fiquei triste com o bem de alguém? Alegrei-me com o mal dele?",
+                "Fui movido pela **ganância**, pelo consumismo, pela comparação?",
+                "Sou grato pelo que tenho? Ou vivo reclamando?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Os Mandamentos da Igreja",
+          "blocks": [
+            {
+              "t": "q",
+              "items": [
+                "**1º** Participei da missa inteira aos domingos e festas de guarda?",
+                "**2º** Confessei-me ao menos uma vez no último ano?",
+                "**3º** Comunguei ao menos na Páscoa?",
+                "**4º** Jejuei e me abstive de carne nos dias determinados pela Igreja (Quarta-feira de Cinzas e Sexta-feira Santa)?",
+                "**5º** Ajudei a Igreja nas suas necessidades, com o dízimo, conforme o costume?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Os Sete Pecados Capitais",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Eles são chamados “capitais” porque são a fonte de muitos outros pecados. Olhe também para a **virtude** que os cura."
+            },
+            {
+              "t": "table",
+              "head": [
+                "Pecado capital",
+                "Pergunta",
+                "Virtude"
+              ],
+              "rows": [
+                [
+                  "Soberba",
+                  "Fui orgulhoso? Quis ser o centro? Tive dificuldade em pedir perdão?",
+                  "Humildade"
+                ],
+                [
+                  "Avareza",
+                  "Apeguei-me ao dinheiro? Deixei de partilhar?",
+                  "Generosidade"
+                ],
+                [
+                  "Luxúria",
+                  "Alimentei desejos impuros?",
+                  "Castidade"
+                ],
+                [
+                  "Ira",
+                  "Perdi a paciência? Guardei rancor? Gritei?",
+                  "Mansidão"
+                ],
+                [
+                  "Gula",
+                  "Comi ou bebi em excesso? Tive vícios?",
+                  "Temperança"
+                ],
+                [
+                  "Inveja",
+                  "Fiquei triste com o bem dos outros?",
+                  "Gratidão e caridade"
+                ],
+                [
+                  "Preguiça",
+                  "Deixei de rezar, estudar, trabalhar ou cuidar de quem precisa?",
+                  "Zelo e diligência"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Os deveres do seu estado de vida",
+          "blocks": [
+            {
+              "t": "h",
+              "x": "Casados"
+            },
+            {
+              "t": "q",
+              "items": [
+                "Fui atencioso, fiel e paciente com o meu cônjuge? Rezamos juntos?",
+                "Dei prioridade à família, ou ao trabalho, ao celular, aos amigos?",
+                "Briguei, humilhei, ofendi ou fui violento?"
+              ]
+            },
+            {
+              "t": "h",
+              "x": "Jovens e estudantes"
+            },
+            {
+              "t": "q",
+              "items": [
+                "Fui responsável com os estudos e com o tempo?",
+                "Cedi à pressão dos amigos para coisas erradas (bebida, drogas, sexo)?",
+                "Obedeci e respeitei os meus pais e professores?"
+              ]
+            },
+            {
+              "t": "h",
+              "x": "Trabalhadores e quem tem autoridade"
+            },
+            {
+              "t": "q",
+              "items": [
+                "Trabalhei com honestidade e boa vontade?",
+                "Tratei com justiça, respeito e salário digno quem trabalha para mim?",
+                "Abusei da minha posição?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "O bem que deixei de fazer",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Há pecados de **ação**, em que fazemos o que não devíamos. E há pecados de **omissão**, em que deixamos de fazer o bem que podíamos."
+            },
+            {
+              "t": "q",
+              "items": [
+                "Vi alguém com fome, sozinho, doente, e **passei adiante**?",
+                "Deixei de visitar, ajudar ou perdoar alguém que precisava?",
+                "Adiei pedir perdão ou reconciliar-me com alguém?",
+                "**Perdoei** quem me feriu? Rezo por essa pessoa?",
+                "Tive a chance de defender a fé, a verdade ou um inocente, e **calei por medo**?",
+                "Usei bem o tempo, os talentos, os recursos que Deus me deu?"
+              ]
+            },
+            {
+              "t": "verse",
+              "ref": "Pr 24,16"
+            }
+          ]
+        },
+        {
+          "title": "Exame Rápido (para quem tem pouco tempo)",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Doze perguntas para uma olhada rápida na consciência. Se alguma delas tocar o seu coração, procure a pergunta correspondente no exame completo."
+            },
+            {
+              "t": "q",
+              "items": [
+                "Tenho rezado, ou vivo como se Deus não existisse? (1º)",
+                "Respeito o nome de Deus e das coisas sagradas? (2º)",
+                "Vou à missa aos domingos, com o coração presente? (3º)",
+                "Honro e cuido da minha família? (4º)",
+                "Há ódio, violência, rancor ou vícios me destruindo? (5º)",
+                "Sou casto nos olhares, nos pensamentos, nas telas e nos atos? (6º)",
+                "Sou honesto com dinheiro, com o trabalho e com as dívidas? (7º)",
+                "Falo a verdade? Evito a fofoca e as notícias falsas? (8º)",
+                "Alimento a inveja, a cobiça ou a ingratidão? (9º e 10º)",
+                "**Perdoei** quem me magoou? **Pedi perdão** a quem magoei?",
+                "Fiz o bem que podia ter feito?",
+                "Há algo que eu **escondo** e que preciso dizer ao padre?"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Meu resumo para o confessionário",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Use esta página para anotar, em poucas palavras, o que você quer dizer ao padre. Comece pelos pecados mais graves."
+            },
+            {
+              "t": "lines",
+              "label": "Pecados graves (e quantas vezes, mais ou menos)",
+              "n": 6
+            },
+            {
+              "t": "lines",
+              "label": "Outros pecados",
+              "n": 6
+            },
+            {
+              "t": "lines",
+              "label": "Quero perguntar ao padre",
+              "n": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "IV",
+      "title": "Na Hora da Confissão",
+      "epigraph": {
+        "ref": "Mt 11,28-30"
+      },
+      "image": {
+        "q": "Christ Good Shepherd painting",
+        "caption": "O Bom Pastor"
+      },
+      "sections": [
+        {
+          "title": "Antes de entrar",
+          "blocks": [
+            {
+              "t": "ul",
+              "items": [
+                "**Chegue com antecedência.** Veja o horário na secretaria da paróquia ou no mural.",
+                "**Respire.** É normal sentir o coração acelerado.",
+                "Revise a sua lista e **reze o ato de contrição** (Parte V).",
+                "Lembre de **há quanto tempo** foi a sua última confissão.",
+                "Se for a sua vez e você travar, diga simplesmente: *“Padre, faz muito tempo, e eu não sei por onde começar.”* Ele ajuda."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "saiba",
+              "title": "Onde e como",
+              "x": "Pode ser no confessionário, em uma sala reservada ou, em muitas paróquias, de frente para o padre. Você pode **ajoelhar-se ou sentar-se**. O que importa é o coração."
+            }
+          ]
+        },
+        {
+          "title": "Roteiro passo a passo",
+          "blocks": [
+            {
+              "t": "dialog",
+              "items": [
+                [
+                  "Você",
+                  "Faz o sinal da cruz: *“Em nome do Pai, do Filho e do Espírito Santo. Amém.”*"
+                ],
+                [
+                  "Padre",
+                  "Saúda você e, muitas vezes, faz uma breve oração ou convite à confiança."
+                ],
+                [
+                  "Você",
+                  "*“Abençoai-me, Padre, porque pequei. Minha última confissão foi há (tempo).”*"
+                ],
+                [
+                  "Você",
+                  "Diz seu estado de vida (solteiro, casado, estudante, trabalhador...) e, em seguida, **os pecados**, começando pelos mais graves."
+                ],
+                [
+                  "Padre",
+                  "Escuta, pode fazer perguntas, dar um conselho e indicar a **penitência**."
+                ],
+                [
+                  "Você",
+                  "Reza o **ato de contrição**."
+                ],
+                [
+                  "Padre",
+                  "Estende a mão e dá a absolvição, que termina com *“Eu te absolvo dos teus pecados, em nome do Pai, e do Filho, e do Espírito Santo.”*"
+                ],
+                [
+                  "Você",
+                  "Responde: *“Amém.”*"
+                ],
+                [
+                  "Padre",
+                  "Despede você em paz: *“Vai em paz.”*"
+                ]
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "dica",
+              "title": "Em muitos lugares do Brasil",
+              "x": "É costume o fiel começar com *“Ave Maria Puríssima”* e o padre responder *“Sem pecado concebida”*. É um costume bonito, e não é obrigatório."
+            }
+          ]
+        },
+        {
+          "title": "Exemplo de uma confissão",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Veja como pode soar uma confissão simples. Ela é **só um exemplo**. Use as suas palavras."
+            },
+            {
+              "t": "prayer",
+              "title": "Modelo",
+              "x": "Abençoai-me, Padre, porque pequei. Minha última confissão foi há dois anos.\nSou casada, tenho dois filhos e trabalho em escritório.\nNeste período, faltei à missa aos domingos umas dez vezes, por preguiça.\nPerdi a paciência e gritei com meus filhos várias vezes.\nFalei mal de uma colega no trabalho.\nVi pornografia algumas vezes, e me arrependo.\nTenho rezado pouco.\nPeço perdão a Deus e ao senhor."
+            },
+            {
+              "t": "p",
+              "x": "Perceba: é **curto, claro, sem desculpas e sem detalhes excessivos**. Diz o tipo do pecado e a frequência aproximada. Basta isso."
+            }
+          ],
+          "break": true
+        },
+        {
+          "title": "Quando a vergonha pesa",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Quase todo mundo sente vergonha na confissão. Isso **não é sinal de que você está fazendo errado**. É sinal de que você leva a sério."
+            },
+            {
+              "t": "ul",
+              "items": [
+                "O padre **já ouviu de tudo**. O que você vai dizer provavelmente não vai espantá-lo.",
+                "Ele está ali **como pai e como médico**, para curar, e não para julgar.",
+                "Se não consegue dizer um pecado, diga: *“Padre, tenho um pecado muito difícil de dizer.”* Ele vai ajudar você a falar.",
+                "A vergonha dura **minutos**. A paz que vem depois dura muito mais."
+              ]
+            },
+            {
+              "t": "verse",
+              "ref": "Sl 102,8-13"
+            }
+          ]
+        },
+        {
+          "title": "O segredo da confissão",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "O que você diz na confissão está protegido pelo **selo sacramental**. Ele é absoluto: o padre **não pode revelar** o que ouviu, a ninguém, em nenhuma circunstância (Catecismo, n. 1467). Nem uma palavra. Nem para a polícia, nem para a família, nem para o bispo."
+            },
+            {
+              "t": "p",
+              "x": "Esse segredo é tão sério que o sacerdote que o violar sofre uma pena gravíssima da Igreja. Por isso, você pode falar com tranquilidade."
+            }
+          ]
+        },
+        {
+          "title": "A absolvição e a penitência",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "No fim, o padre dá a **absolvição**. Nesse momento, segundo a fé católica, os seus pecados são realmente perdoados. É Cristo que age."
+            },
+            {
+              "t": "p",
+              "x": "Antes de se despedir, ele indicará a **penitência**. Se você não entendeu, peça que repita. Guarde bem, e cumpra o quanto antes."
+            },
+            {
+              "t": "box",
+              "kind": "saiba",
+              "title": "Confissão por celular ou internet?",
+              "x": "A absolvição sacramental exige a **presença do sacerdote**. Por isso, a confissão por telefone, chamada de vídeo ou mensagem **não é válida**. Procure um padre pessoalmente, mesmo que seja num horário diferente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "V",
+      "title": "Orações para a Confissão",
+      "epigraph": {
+        "ref": "Lc 5,31-32"
+      },
+      "image": {
+        "q": "Sassoferrato Virgin praying",
+        "caption": "A Virgem em oração"
+      },
+      "sections": [
+        {
+          "title": "Oração antes da confissão",
+          "blocks": [
+            {
+              "t": "prayer",
+              "title": "Para pedir coragem",
+              "x": "Senhor Jesus, estou chegando diante de Ti.\nTu conheces tudo o que vai no meu coração,\nmesmo o que eu tenho vergonha de dizer.\nDá-me coragem para falar com sinceridade.\nDá-me confiança para acreditar no teu perdão.\nE depois da confissão, dá-me a força para recomeçar.\nAmém."
+            }
+          ]
+        },
+        {
+          "title": "Salmo 50 (51): o salmo do arrependimento",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "É o salmo mais rezado da Igreja para pedir perdão. Segundo a tradição, foi composto pelo rei Davi depois de reconhecer o seu pecado."
+            },
+            {
+              "t": "verse",
+              "ref": "Sl 50,3-21"
+            }
+          ]
+        },
+        {
+          "title": "Salmo 129 (130): das profundezas",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Um salmo curto para quem se sente no fundo do poço. Ele termina com esperança."
+            },
+            {
+              "t": "verse",
+              "ref": "Sl 129,1-8"
+            }
+          ]
+        },
+        {
+          "title": "Ato de contrição",
+          "blocks": [
+            {
+              "t": "prayer",
+              "title": "Forma breve",
+              "x": "Meu Deus, eu me arrependo de todo o coração\nde ter pecado, porque Vós sois infinitamente bom\ne o pecado Vos desagrada.\nProponho, com a ajuda da vossa graça,\nnão mais pecar e fugir das ocasiões de pecado.\nSenhor, tende piedade de mim, pecador.\nAmém."
+            },
+            {
+              "t": "prayer",
+              "title": "Forma tradicional",
+              "x": "Senhor meu Jesus Cristo, Deus e homem verdadeiro,\nCriador e Redentor meu,\npor serdes Vós quem sois, sumamente bom\ne digno de ser amado sobre todas as coisas,\ne porque Vos amo e estimo,\npesa-me, Senhor, de todo o coração, de Vos ter ofendido.\nProponho firmemente, ajudado com o auxílio da vossa divina graça,\nemendar-me e nunca mais Vos tornar a ofender.\nEspero alcançar o perdão das minhas culpas\npela vossa infinita misericórdia.\nAmém."
+            }
+          ]
+        },
+        {
+          "title": "A parábola do pai misericordioso",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Leia devagar este trecho do Evangelho. O filho que volta é cada um de nós."
+            },
+            {
+              "t": "verse",
+              "ref": "Lc 15,17-24"
+            },
+            {
+              "t": "p",
+              "x": "Repare nos gestos do pai: **corre, abraça, beija, veste, calça, faz festa**. É assim que Deus recebe quem volta."
+            }
+          ]
+        },
+        {
+          "title": "Depois da absolvição",
+          "blocks": [
+            {
+              "t": "prayer",
+              "title": "Ação de graças",
+              "x": "Obrigado, Senhor, pelo teu perdão.\nObrigado por não desistires de mim.\nAjuda-me a cumprir a minha penitência,\na reparar o que preciso reparar\ne a viver como alguém que foi perdoado.\nGuarda-me do mal e conduz os meus passos.\nAmém."
+            },
+            {
+              "t": "verse",
+              "ref": "1Jo 1,9"
+            }
+          ]
+        },
+        {
+          "title": "Orações a Nossa Senhora",
+          "blocks": [
+            {
+              "t": "prayer",
+              "title": "Ave Maria",
+              "x": "Ave Maria, cheia de graça, o Senhor é convosco.\nBendita sois vós entre as mulheres,\ne bendito é o fruto do vosso ventre, Jesus.\nSanta Maria, Mãe de Deus,\nrogai por nós, pecadores,\nagora e na hora da nossa morte.\nAmém."
+            },
+            {
+              "t": "prayer",
+              "title": "Salve Rainha",
+              "x": "Salve, Rainha, Mãe de misericórdia,\nvida, doçura e esperança nossa, salve!\nA vós bradamos, os degredados filhos de Eva;\na vós suspiramos, gemendo e chorando\nneste vale de lágrimas.\nEia, pois, advogada nossa,\nesses vossos olhos misericordiosos a nós volvei;\ne depois deste desterro mostrai-nos Jesus,\nbendito fruto do vosso ventre,\nó clemente, ó piedosa, ó doce sempre Virgem Maria.\nRogai por nós, Santa Mãe de Deus,\npara que sejamos dignos das promessas de Cristo.\nAmém."
+            },
+            {
+              "t": "prayer",
+              "title": "Oração a Nossa Senhora para uma boa confissão",
+              "x": "Maria, Mãe de misericórdia,\nrefúgio dos pecadores,\ntoma-me pela mão e leva-me ao teu Filho.\nAjuda-me a lembrar do que preciso confessar,\na falar com humildade\ne a confiar no perdão de Jesus.\nE depois da confissão, ajuda-me a recomeçar\ncom o teu sim no coração.\nAmém."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "VI",
+      "title": "Depois da Confissão",
+      "epigraph": {
+        "ref": "Mt 18,12-14"
+      },
+      "image": {
+        "q": "Doré Prodigal Son",
+        "caption": "O filho perdoado"
+      },
+      "sections": [
+        {
+          "title": "O que fazer ao sair",
+          "blocks": [
+            {
+              "t": "ul",
+              "items": [
+                "**Cumpra a penitência hoje.** Se for possível, ainda na igreja.",
+                "**Agradeça a Deus**, em silêncio, por alguns minutos.",
+                "**Repare o que for possível:** devolva, peça perdão, desfaça o mal.",
+                "**Escolha um propósito prático** para as próximas semanas (veja os bônus).",
+                "**Participe da Eucaristia**, que é o alimento de quem foi perdoado."
+              ]
+            },
+            {
+              "t": "box",
+              "kind": "dica",
+              "title": "Marque no calendário",
+              "x": "Anote já a data da próxima confissão. Quem espera “sentir vontade” costuma deixar passar meses."
+            }
+          ]
+        },
+        {
+          "title": "E se eu cair de novo?",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Vai acontecer. Quase todos nós voltamos a cair nas mesmas coisas. Isso **não torna a confissão inútil**. Ela fortalece, mesmo quando a gente não percebe."
+            },
+            {
+              "t": "verse",
+              "ref": "Pr 24,16"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Não desanime.** Cair não é o fim. Ficar no chão é que é.",
+                "**Volte logo.** Quanto mais cedo você retornar, mais leve fica.",
+                "**Mude o ambiente.** Quase sempre o que nos faz cair é o lugar, a hora ou a companhia.",
+                "**Procure um confessor fixo**, que acompanhe a sua caminhada."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Viva como perdoado",
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Quem foi perdoado deseja perdoar. Pense em alguém com quem você precisa se reconciliar e dê o primeiro passo. A confissão não termina na igreja: ela continua em casa, no trabalho, na família."
+            },
+            {
+              "t": "p",
+              "x": "E nunca esqueça: **o passado confessado é passado perdoado.** Deus não volta a falar nele. Você também não precisa."
+            }
+          ]
+        },
+        {
+          "title": "Plano de 7 dias para voltar à confissão",
+          "break": true,
+          "blocks": [
+            {
+              "t": "p",
+              "x": "Se faz muito tempo, não tente fazer tudo em uma tarde. Siga este plano, um passo por dia. Em sete dias, você estará pronto."
+            },
+            {
+              "t": "verse",
+              "ref": "Mt 5,23-24"
+            },
+            {
+              "t": "h",
+              "x": "Dia 1 · Decidir"
+            },
+            {
+              "t": "p",
+              "x": "Leia *Antes de começar* e a Parte I. Reze o Salmo 129. **Escolha a data** da sua confissão e anote."
+            },
+            {
+              "t": "p",
+              "x": "*Reze uma Ave Maria pedindo a graça de ir.*"
+            },
+            {
+              "t": "h",
+              "x": "Dia 2 · Procurar"
+            },
+            {
+              "t": "p",
+              "x": "Descubra o **horário de confissões** na paróquia ou no santuário mais próximo. Se você tem vergonha do padre que conhece, escolha outra igreja."
+            },
+            {
+              "t": "p",
+              "x": "*Reze o Salmo 50 (51).*"
+            },
+            {
+              "t": "h",
+              "x": "Dia 3 · Examinar (1)"
+            },
+            {
+              "t": "p",
+              "x": "Faça o exame de consciência do **1º ao 4º mandamento**. Marque e anote."
+            },
+            {
+              "t": "p",
+              "x": "*Reze a oração antes do exame.*"
+            },
+            {
+              "t": "h",
+              "x": "Dia 4 · Examinar (2)"
+            },
+            {
+              "t": "p",
+              "x": "Continue, do **5º ao 8º mandamento**. Se a lembrança trouxer tristeza, respire e continue."
+            },
+            {
+              "t": "p",
+              "x": "*Reze a oração antes do exame.*"
+            },
+            {
+              "t": "h",
+              "x": "Dia 5 · Examinar (3)"
+            },
+            {
+              "t": "p",
+              "x": "Termine: **9º e 10º**, mandamentos da Igreja, pecados capitais e deveres do seu estado de vida."
+            },
+            {
+              "t": "p",
+              "x": "*Reze o ato de contrição.*"
+            },
+            {
+              "t": "h",
+              "x": "Dia 6 · Preparar"
+            },
+            {
+              "t": "p",
+              "x": "Escreva o **resumo** para o confessionário. Leia o roteiro da Parte IV. Se houver alguém com quem você precisa se reconciliar, dê o primeiro passo."
+            },
+            {
+              "t": "p",
+              "x": "*Reze a oração a Nossa Senhora para uma boa confissão.*"
+            },
+            {
+              "t": "h",
+              "x": "Dia 7 · Confessar"
+            },
+            {
+              "t": "p",
+              "x": "Vá. Respire. Diga o que anotou. Cumpra a penitência e **agradeça**. Marque a data da próxima confissão."
+            },
+            {
+              "t": "p",
+              "x": "*Reze a oração de ação de graças.*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "num": "VII",
+      "title": "Perguntas Frequentes",
+      "epigraph": {
+        "ref": "Jo 20,22-23"
+      },
+      "image": null,
+      "sections": [
+        {
+          "title": "Dúvidas mais comuns",
+          "blocks": [
+            {
+              "t": "faq",
+              "items": [
+                [
+                  "E se eu esquecer um pecado?",
+                  "Se o esquecimento foi sem culpa, o pecado também foi perdoado. Diga na próxima confissão."
+                ],
+                [
+                  "E se eu escondi um pecado grave de propósito?",
+                  "Essa confissão não é válida. Procure um padre, conte o que aconteceu e confesse tudo de novo. Ele vai ajudar com carinho."
+                ],
+                [
+                  "O padre pode contar a alguém?",
+                  "Nunca. O selo da confissão é absoluto."
+                ],
+                [
+                  "Preciso contar os detalhes?",
+                  "Não. Basta dizer o tipo de pecado e, se for grave, quantas vezes."
+                ],
+                [
+                  "Posso me confessar com qualquer padre?",
+                  "Sim. Em geral, qualquer padre numa paróquia pode ouvir a sua confissão."
+                ],
+                [
+                  "E se o padre ficar bravo?",
+                  "É raro. Se acontecer, não desista: procure outro. A Igreja quer que o confessor seja acolhedor."
+                ],
+                [
+                  "Preciso confessar de novo o que já confessei?",
+                  "Não. O que foi perdoado numa confissão bem feita não precisa ser confessado outra vez."
+                ],
+                [
+                  "Posso me confessar por WhatsApp ou telefone?",
+                  "Não. A absolvição exige a presença do sacerdote."
+                ],
+                [
+                  "Divorciado e recasado, posso me confessar?",
+                  "Pode e deve conversar com um padre. A sua situação merece uma orientação pessoal, e você não está excluído da Igreja."
+                ],
+                [
+                  "Quanto tempo demora?",
+                  "Em geral, de cinco a quinze minutos. Se precisar de mais, peça ao padre um horário."
+                ],
+                [
+                  "Tenho pecado grave e quero comungar. E agora?",
+                  "Confesse-se antes. Se estiver em dúvida, converse com o padre."
+                ],
+                [
+                  "Me confesso e logo caio de novo. Adianta?",
+                  "Adianta. A confissão dá graça para lutar. O importante é voltar."
+                ],
+                [
+                  "O que é confissão geral?",
+                  "É confessar, com calma, os pecados graves de toda a vida (ou de um longo período). É útil para quem se afastou por muitos anos ou quer começar de novo. Converse com o padre antes."
+                ],
+                [
+                  "Preciso estar com a roupa “certa”?",
+                  "Não. Vá com roupa decente e confortável. O que importa é o coração."
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bonus": [
+    {
+      "title": "Roteiro Rápido",
+      "break": true,
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Imprima esta página e leve com você."
+        },
+        {
+          "t": "q",
+          "items": [
+            "**Antes:** rezei a oração inicial e examinei a consciência.",
+            "**Antes:** anotei os pecados graves e quantas vezes.",
+            "**Cheguei:** sei há quanto tempo foi a minha última confissão.",
+            "**Disse:** *“Abençoai-me, Padre, porque pequei.”*",
+            "**Disse:** estado de vida e pecados, dos mais graves aos mais leves.",
+            "**Ouvi:** o conselho e a penitência do padre.",
+            "**Rezei:** o ato de contrição.",
+            "**Depois:** cumpri a penitência e agradeci."
+          ]
+        },
+        {
+          "t": "prayer",
+          "title": "Ato de contrição (resumo)",
+          "x": "Meu Deus, eu me arrependo de todo o coração de ter pecado,\nporque Vós sois infinitamente bom.\nProponho, com a vossa graça, não mais pecar.\nSenhor, tende piedade de mim, pecador. Amém."
+        }
+      ]
+    },
+    {
+      "title": "Meu propósito",
+      "break": true,
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Escolha **uma ou duas** coisas concretas. Pequenas, mas possíveis."
+        },
+        {
+          "t": "lines",
+          "label": "Neste mês eu vou...",
+          "n": 4
+        },
+        {
+          "t": "lines",
+          "label": "Para me ajudar, vou evitar...",
+          "n": 3
+        },
+        {
+          "t": "lines",
+          "label": "E vou fazer mais...",
+          "n": 3
+        },
+        {
+          "t": "lines",
+          "label": "Quem pode me ajudar nisso?",
+          "n": 2
+        }
+      ]
+    },
+    {
+      "title": "Meu calendário de confissões",
+      "break": true,
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Marque a data em que você se confessou. A sugestão é uma vez por mês."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Mês",
+            "Data",
+            "Anotações"
+          ],
+          "rows": [
+            [
+              "Janeiro",
+              "",
+              ""
+            ],
+            [
+              "Fevereiro",
+              "",
+              ""
+            ],
+            [
+              "Março",
+              "",
+              ""
+            ],
+            [
+              "Abril",
+              "",
+              ""
+            ],
+            [
+              "Maio",
+              "",
+              ""
+            ],
+            [
+              "Junho",
+              "",
+              ""
+            ],
+            [
+              "Julho",
+              "",
+              ""
+            ],
+            [
+              "Agosto",
+              "",
+              ""
+            ],
+            [
+              "Setembro",
+              "",
+              ""
+            ],
+            [
+              "Outubro",
+              "",
+              ""
+            ],
+            [
+              "Novembro",
+              "",
+              ""
+            ],
+            [
+              "Dezembro",
+              "",
+              ""
+            ]
+          ],
+          "tall": true
+        }
+      ]
+    },
+    {
+      "title": "Anotações para a próxima vez",
+      "break": true,
+      "blocks": [
+        {
+          "t": "lines",
+          "label": "O que eu preciso lembrar de dizer",
+          "n": 8
+        },
+        {
+          "t": "lines",
+          "label": "O que o padre me aconselhou",
+          "n": 8
+        }
+      ]
+    }
+  ],
+  "about": {
+    "title": "Sobre a Ave Maria Mater Dei",
+    "x": "A **Ave Maria Mater Dei** é uma página dedicada a levar a fé católica de forma simples, bonita e acessível: orações, o Evangelho do dia, quizzes, vídeos e guias de oração.\n\nSe este guia fez bem a você, **siga a nossa página** nas redes sociais e compartilhe com alguém que precisa ouvir que Deus perdoa."
+  }
+}

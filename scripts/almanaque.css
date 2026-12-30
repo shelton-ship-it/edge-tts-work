@@ -1,0 +1,24 @@
+/* tema "almanaque": data grande, cor do tempo litúrgico e separador lateral por mês */
+.cover, .back { background: radial-gradient(ellipse at 50% 36%, #1f6a66 0%, #0f3b42 55%, #071c24 100%); }
+.dv { break-before: page; position: relative; }
+.tab { position: absolute; right: -15mm; width: 6mm; height: 13mm; color: #fff; font-size: 6.4pt; font-weight: 700; text-align: center; line-height: 13mm; text-transform: uppercase; border-radius: 2mm 0 0 2mm; }
+.dh { display: flex; align-items: center; gap: 3.5mm; }
+.num { font-size: 46pt; line-height: 1; font-weight: 700; min-width: 21mm; }
+.dw { flex: 1; font-size: 9pt; color: #4a4a4a; line-height: 1.35; }
+.tp2 { font-size: 7pt; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; border: .3mm solid; border-radius: 4mm; padding: 1mm 3mm; }
+.bar { height: .9mm; background: #ece7dc; margin-top: 2mm; } .bar div { height: .9mm; }
+.cnt { font-size: 6.8pt; color: #999; text-align: right; }
+h2.dvt { border: 0; margin: 3mm 0 3mm; padding: 0; font-size: 16pt; }
+.vx { border-left: 1.2mm solid; padding-left: 4mm; margin-bottom: 4mm; }
+.vx .verse { margin: 0; border: 0; padding: 0; } .vx .verse p, .vx .verse .ref { text-align: left; }
+.refl { font-size: 10.6pt; }
+.lb { display: block; font-size: 7pt; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: #8a6a1f; }
+.or { margin: 4mm 0; padding: 2.6mm 0; border-top: .25mm solid #c9a227; border-bottom: .25mm solid #c9a227; }
+.or p { margin: 0; font-style: italic; }
+.gs { display: flex; gap: 3mm; align-items: flex-start; margin-bottom: 3mm; } .gs p { margin: 0; }
+.bx { width: 5mm; height: 5mm; border: .5mm solid; margin-top: 1mm; flex: 0 0 5mm; }
+.nt { font-size: 8.4pt; color: #666; }
+.mh { text-align: center; margin-top: 6mm; }
+.ms { font-size: 15pt; font-style: italic; color: #0f3b42; }
+.mi { margin-top: 3mm; font-size: 10pt; } .mi span { display: block; font-size: 7pt; letter-spacing: .22em; text-transform: uppercase; color: #8a6a1f; }
+.toc li.top { margin-bottom: 3mm; }

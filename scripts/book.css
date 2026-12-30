@@ -193,3 +193,24 @@ h2::after { content: ""; display: block; height: 0; border-bottom: 0.3mm solid v
 .inl img { width: 100%; max-height: 70mm; object-fit: cover; border: 0.4mm solid var(--gold2); }
 .inl figcaption { font-size: 8pt; font-style: italic; color: #777; margin-top: 1mm; }
 @page plate { }
+
+.wl { break-inside: avoid; }
+.cr ul.imgs { columns: 2; font-size: 7.4pt; }
+/* aberturas e estampas: imagem, versículo e nota na mesma página */
+.open figure img { height: 64mm; }
+.open .epi { margin-top: 3mm; }
+.open .verse p { font-size: 9.6pt; }
+.plate img { max-height: 104mm; }
+.plate .verse p { font-size: 9.6pt; }
+.pnote { font-size: 9.4pt; }
+/* plano de 7 dias: um dia por página */
+.compact { font-size: 9pt; line-height: 1.36; }
+.compact p, .compact .verse p { font-size: 9pt; }
+.compact .verse { margin: 1.5mm 0; }
+.compact .prayer { margin: 2mm 0; padding: 2mm 4mm; }
+.compact .prayer p { font-size: 9pt; margin: 0; }
+.compact h3 { margin: 2mm 0 1mm; }
+.compact .wl { margin: 2mm 0 0; }
+.compact .ln { height: 6mm; }
+/* aberturas: a pintura aparece inteira, sem cortar cabeças */
+.open figure img { object-fit: contain; border: 0; }

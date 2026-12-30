@@ -15,6 +15,7 @@ import math
 import os
 import re
 import sys
+import time
 
 import requests
 
@@ -66,7 +67,19 @@ class Bible:
         return [(v["v"], v["texto"].strip()) for v in out]
 
 
-# ---------------------------------------------------------------- Imagens (Commons)
+# ---------------------------------------------------------------- Imagens (locais e Commons)
+def baixar(url, **kw):
+    """GET com novas tentativas quando o Commons limita os pedidos (429/5xx)."""
+    for n in range(5):
+        r = requests.get(url, headers=UA, **kw)
+        if r.status_code != 429 and r.status_code < 500:
+            break
+        ra = r.headers.get("Retry-After", "")
+        time.sleep(min(int(ra) if ra.isdigit() else 5 * (n + 1), 60))
+    r.raise_for_status()
+    return r
+
+
 class Images:
     """Busca pinturas livres (domínio público / CC0) no Commons.
     Cada espaço aceita várias buscas ("q": [..]), palavras que o título deve ter ("any") e que não pode ter ("none").
@@ -101,17 +114,38 @@ class Images:
 
     def _search(self, q):
         try:
-            r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=40, params={
+            r = baixar("https://commons.wikimedia.org/w/api.php", timeout=40, params={
                 "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 40,
                 "gsrsearch": f"filetype:bitmap {q}", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
                 "iiurlwidth": 1920})
-            r.raise_for_status()
             return sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
         except Exception as e:  # noqa: BLE001
             print(f"::warning::Commons indisponível para '{q}': {e}", file=sys.stderr)
             return []
 
+    def _local(self, key, slot):
+        cap = json.load(open(os.path.join(ROOT, "images", "legendas.json"), encoding="utf-8"))[key]
+        credit = {"title": cap, "artist": "", "license": "Public domain", "page": "", "caption": cap}
+        if cap not in [c["caption"] for c in self.used]:
+            self.used.append(credit)
+        self.report.append(f"OK   {slot or '-'} | ficheiro local {key}.jpg | {cap}")
+        return os.path.join(ROOT, "images", f"{key}.jpg"), credit
+
     def get(self, spec, slot=""):
+        if not (self.enabled and spec):
+            return None
+        if spec.get("img"):
+            return self._local(spec["img"], slot)
+        opts = [spec] + [dict(a, q=a["q"]) for a in spec.get("alt", [])]
+        for opt in opts:
+            found = self._commons(opt, slot)
+            if found:
+                return found
+        if spec.get("reserva"):
+            return self._local(spec["reserva"], slot)
+        return None
+
+    def _commons(self, spec, slot):
         if not (self.enabled and spec and spec.get("q")):
             return None
         qs = spec["q"] if isinstance(spec["q"], list) else [spec["q"]]
@@ -131,6 +165,10 @@ class Images:
                 obj = self._clean(meta.get("ObjectName", {}).get("value"))
                 desc = self._clean(meta.get("ImageDescription", {}).get("value"))
                 hay = (p.get("title", "") + " " + obj + " " + desc).lower()
+                must = spec.get("must", "").lower()
+                artista = self._clean(meta.get("Artist", {}).get("value")).lower()
+                if must and must not in hay and must not in artista:
+                    continue
                 if want and not any(w in hay for w in want):
                     continue
                 if any(w in hay for w in ban):
@@ -139,8 +177,8 @@ class Images:
                 path = os.path.join(self.cache, f"{p['pageid']}.jpg")
                 try:
                     if not os.path.exists(path):
-                        img = requests.get(url, headers=UA, timeout=90)
-                        img.raise_for_status()
+                        img = baixar(url, timeout=90)
+                        time.sleep(1)
                         open(path, "wb").write(img.content)
                 except Exception as e:  # noqa: BLE001
                     print(f"::warning::falha ao baixar {url}: {e}", file=sys.stderr)
@@ -150,7 +188,7 @@ class Images:
                 title = self._short_title(name, obj)
                 artist = self._short_artist(self._clean(meta.get("Artist", {}).get("value")))
                 credit = {"title": title, "artist": artist, "license": lic, "page": info.get("descriptionurl", ""),
-                          "caption": title + (f" — {artist}" if artist else "")}
+                          "caption": spec.get("caption") or title + (f" — {artist}" if artist else "")}
                 self.used.append(credit)
                 self.report.append(f"OK   {slot or '-'} | busca: {q} | {credit['caption']}")
                 return path, credit
@@ -164,8 +202,16 @@ def esc(s):
     return html.escape(s, quote=False)
 
 
+def nw(s):
+    """Une as duas últimas palavras, para nenhuma ficar sozinha na última linha."""
+    head, sep, last = s.rpartition(" ")
+    if sep and len(last) <= 14 and len(head.split()) > 3:
+        return head + "\u00a0" + last
+    return s
+
+
 def md(s):
-    s = esc(s)
+    s = esc(nw(s))
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
     return s.replace("\n", "<br>")
@@ -204,7 +250,7 @@ class Builder:
     def verse(self, ref, plain=False):
         vs = self.bible.verses(ref)
         multi = len(vs) > 1
-        text = " ".join((f'<sup>{n}</sup>' if multi else "") + esc(t) for n, t in vs)
+        text = nw(" ".join((f'<sup>{n}</sup>' if multi else "") + esc(t) for n, t in vs))
         cls = "verse" + (" epig" if plain else "")
         return f'<blockquote class="{cls}"><p>{text}</p><div class="ref">{esc(ref.replace(",", ", ", 1))}</div></blockquote>'
 
@@ -246,12 +292,79 @@ class Builder:
             return '<div class="steps">' + "".join(f'<div class="step"><span class="sn">{esc(n)}</span><div><strong>{esc(a)}</strong><br>{esc(b)}</div></div>' for n, a, b in bl["items"]) + "</div>"
         if t == "faq":
             return "".join(f'<div class="faq"><div class="fq">{esc(q)}</div><div class="fa">{md(a)}</div></div>' for q, a in bl["items"])
+        if t == "obj":
+            return f'<div class="obj"><span class="lb">O que dizem</span><p>“{md(bl["x"])}”</p></div>'
+        if t == "curta":
+            return f'<div class="curta"><span class="lb">Resposta curta</span><p>{md(bl["x"])}</p></div>'
+        if t == "insist":
+            return f'<div class="insist"><div class="lb">Se insistirem</div><p class="iq">“{md(bl["q"])}”</p><p class="ia">{md(bl["a"])}</p></div>'
+        if t == "selo":
+            seal = ('<svg class="seal" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><circle cx="30" cy="30" r="28" fill="#8c2f22"/>'
+                    '<circle cx="30" cy="30" r="22" fill="none" stroke="#e8c9a0" stroke-width="1" stroke-dasharray="2 2.6"/>'
+                    '<path d="M27 14h6v10h9v6h-9v17h-6V30h-9v-6h9z" fill="#f3dfc0"/></svg>')
+            return f'<div class="selo">{seal}<div><span class="lb">Para guardar</span><p>{md(bl["x"])}</p></div></div><div class="cic">Catecismo da Igreja Católica · {esc(bl["cic"])}</div>'
         raise ValueError(f"Tipo de bloco desconhecido: {t}")
 
     def section(self, s, level="h2"):
         brk = " pb" if s.get("break") else ""
         inner = "".join(self.block(b) for b in s["blocks"])
+        if s.get("cls"):
+            brk += " " + s["cls"]
         return f'<div class="sec{brk}"><{level}>{esc(s["title"])}</{level}>{inner}</div>'
+
+    def full(self, spec):
+        img = self.images.get(spec, "página inteira")
+        if not img:
+            return ""
+        return f'<section class="full"><div class="pw"><img src="file://{img[0]}"></div><div class="pc">{esc(img[1]["caption"])}</div></section>'
+
+    def month_head(self, ch):
+        if "intent" not in ch:
+            return ""
+        return f'<div class="mh"><div class="ms">{esc(ch["sub"])}</div><div class="mi"><span>Intenção do mês</span>{esc(ch["intent"])}</div></div>'
+
+    def dev(self, s):
+        tab = f'<div class="tab" style="top:{(s["m"]-1)*13}mm;background:{s["cor"]}">{esc(s["mes"][:3])}</div>'
+        pct = s["yd"] / 365 * 100
+        return (f'<div class="dv">{tab}<div class="dh"><div class="num" style="color:{s["cor"]}">{s["dev"]}</div>'
+                f'<div class="dw"><b>{esc(s["wd"])}</b><br>{esc(s["mes"])} de 2027</div>'
+                f'<div class="tp2" style="border-color:{s["cor"]};color:{s["cor"]}">{esc(s["tempo"])}</div></div>'
+                f'<div class="bar"><div style="width:{pct:.1f}%;background:{s["cor"]}"></div></div><div class="cnt">dia {s["yd"]} de 365</div>'
+                f'<h2 class="dvt">{esc(s["title"])}</h2><div class="vx" style="border-color:{s["cor"]}">{self.verse(s["ref"], plain=True)}</div>'
+                f'<p class="refl">{esc(nw(s["x"]))}</p>'
+                f'<div class="or"><span class="lb">Oração</span><p>{esc(nw(s["prayer"]))}</p></div>'
+                f'<div class="gs"><span class="bx" style="border-color:{s["cor"]}"></span><div><span class="lb">Gesto de hoje</span><p>{esc(nw(s["gesture"]))}</p></div></div>'
+                '<div class="nt">Hoje Deus me falou:<div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln"></div></div></div>')
+
+    def answer(self, s):
+        sid = self.nid("a")
+        self.toc.append((sid, f'{s["num"]}. {s["title"]}', "sub"))
+        inner = "".join(self.block(b) for b in s["blocks"])
+        arch = ('<svg class="arco" viewBox="0 0 80 90" xmlns="http://www.w3.org/2000/svg"><path d="M4 88V42C4 22 22 8 40 2c18 6 36 20 36 40v46z" fill="#0b1d5c"/>'
+                '<path d="M10 82V43c0-16 15-28 30-33 15 5 30 17 30 33v39z" fill="none" stroke="#e3b341" stroke-width="1.2"/></svg>')
+        head = f'<div class="qh" id="{sid}"><div class="qa">{arch}<span>{s["num"]}</span></div><h2 class="qt">{esc(s["title"])}</h2></div>'
+        return f'<div class="ans">{head}{inner}</div>' + self.full(s.get("plate"))
+
+    def intro(self, ch):
+        return (f'<div class="hist"><div class="hs">{esc(ch["sub"])}</div><p>{esc(nw(ch["history"]))}</p></div>'
+                f'<div class="exv"><span class="lb">Oração inicial · todos os dias</span><p>{esc(nw(ch["ini"]))}</p></div>'
+                f'<div class="exv"><span class="lb">Oração final · todos os dias</span><p>{esc(nw(ch["fim"]))}</p></div>')
+
+    def day(self, s):
+        candles = ""
+        for k in range(9):
+            x = 6 + k * 14
+            lit = k < s["day"]
+            candles += f'<rect x="{x}" y="12" width="6" height="16" fill="{"#7a1f2b" if lit else "#e4d9cc"}"/>'
+            if lit:
+                candles += f'<path d="M{x+3} 1 C{x+8} 7 {x+6} 11 {x+3} 11 C{x} 11 {x-2} 7 {x+3} 1Z" fill="#d8961f"/>'
+        svg = f'<svg class="velas" viewBox="0 0 130 30" xmlns="http://www.w3.org/2000/svg">{candles}</svg>'
+        return (f'<div class="day">{svg}<div class="dn">{s["day"]}º dia</div><h2 class="dt">{esc(s["title"])}</h2>'
+                f'{self.verse(s["ref"])}<p class="med"><span class="ini">{esc(s["x"][0])}</span>{esc(nw(s["x"][1:]))}</p>'
+                f'<div class="exv"><span class="lb">O meu pedido</span><p>{esc(nw(s["prayer"]))}</p></div>'
+                f'<div class="fita"><span class="lb">Gesto de hoje</span><p>{esc(nw(s["gesture"]))}</p></div>'
+                '<div class="hoje">Hoje coloco diante de Deus:<div class="ln"></div><div class="ln"></div><div class="ln"></div></div>'
+                '<div class="fecho">Pai Nosso · Ave Maria · Glória · Oração final</div></div>') + self.full(s.get("plate"))
 
     # ---- partes do livro
     def cover(self):
@@ -282,8 +395,8 @@ class Builder:
         b = self.b
         imgs = ""
         if image_credits:
-            names = "; ".join(esc(c["caption"]) for c in image_credits)
-            imgs = f'<h4>Imagens</h4><p>Obras de domínio público, reproduzidas a partir do acervo do Wikimedia Commons: {names}.</p>'
+            lis = "".join(f"<li>{esc(c['caption'])}</li>" for c in image_credits)
+            imgs = f'<h4>Imagens</h4>{b.get("credits_images_note", "<p>Obras em domínio público (Wikimedia Commons):</p>")}<ul class="imgs">{lis}</ul>'
         return f'''<section class="cr"><h4>{esc(b["title"])}</h4>
           <p><strong>© {b["year"]} {esc(b["brand"])}. Todos os direitos reservados.</strong></p>
           <p>Esta obra, incluindo a seleção e organização dos textos, as orações, a diagramação, a capa e a marca, é protegida pela Lei nº 9.610/1998 (Lei de Direitos Autorais). É proibida a reprodução, a distribuição, a revenda ou o compartilhamento, total ou parcial, em qualquer meio, sem autorização prévia e por escrito de {esc(b["brand"])}.</p>
@@ -293,7 +406,7 @@ class Builder:
           <p class="fine">{esc(b["edition"])} · {b["year"]}</p></section>'''
 
     def toc_page(self):
-        items = "".join(f'<li><span class="tl">{esc(l)}</span><a class="pn" href="#{i}"></a></li>' for i, l in self.toc)
+        items = "".join(f'<li class="{x[2] if len(x) > 2 else "top"}"><span class="tl">{esc(x[1])}</span><a class="pn" href="#{x[0]}"></a></li>' for x in self.toc)
         return f'<section class="toc pb"><h2 class="tocT">Sumário</h2><ul>{items}</ul></section>'
 
     def plate(self, pl):
@@ -307,17 +420,22 @@ class Builder:
 
     def chapter(self, ch):
         cid = self.nid("c")
-        self.toc.append((cid, f'{ch["num"]} · {ch["title"]}'))
+        self.toc.append((cid, f'{ch["num"]} · {ch["title"]}', "top"))
         img = self.images.get(ch.get("image"), f"abertura {ch['num']}")
         art = f'<figure><img src="file://{img[0]}"><figcaption>{esc(img[1]["caption"])}</figcaption></figure>' if img else ORNAMENT
         epi = ""
         if ch.get("epigraph"):
             epi = self.verse(ch["epigraph"]["ref"], plain=True)
-        opener = f'''<section class="open" id="{cid}"><div class="roman">{ch["num"]}</div><div class="pnum">PARTE</div>
-          <h1 class="chap">{esc(ch["title"])}</h1>{art}<div class="epi">{epi}</div></section>'''
+        opener = f'''<section class="open" id="{cid}"><div class="roman">{ch["num"]}</div><div class="pnum">{self.b.get("chapter_label", "PARTE")}</div>
+          <h1 class="chap">{esc(ch["title"])}</h1>{art}<div class="epi">{epi}</div>{self.month_head(ch)}</section>'''
         out, opened = [], False
         for sec in ch["sections"]:
-            if "plate" in sec:
+            if "num" in sec or "day" in sec or "dev" in sec:
+                if opened:
+                    out.append("</section>")
+                    opened = False
+                out.append(self.dev(sec) if "dev" in sec else self.day(sec) if "day" in sec else self.answer(sec))
+            elif "plate" in sec:
                 if opened:
                     out.append("</section>")
                     opened = False
@@ -329,7 +447,7 @@ class Builder:
                 out.append(self.section(sec))
         if opened:
             out.append("</section>")
-        body = "".join(out)
+        body = (f'<section class="body">{self.intro(ch)}</section>' if "history" in ch else "") + "".join(out)
         return opener + body
 
     def plain_group(self, title, sections, tid=None):
@@ -346,7 +464,7 @@ class Builder:
 
     def render(self):
         b = self.b
-        front = self.plain_group("Antes de começar", b["front"][:1]) + self.plain_group("Como usar este guia", b["front"][1:])
+        front = self.plain_group("Antes de começar", b["front"][:1]) + self.plain_group(b.get("howto_title", "Como usar este guia"), b["front"][1:])
         chapters = "".join(self.chapter(c) for c in b["chapters"])
         bonus_ids = ""
         bonus = ""
@@ -371,6 +489,8 @@ class Builder:
         toc = self.toc_page()
         title = self.titlepage()
         css = open(os.path.join(HERE, "book.css"), encoding="utf-8").read().replace("__FONTS__", os.path.join(ROOT, "fonts"))
+        if self.b.get("theme"):
+            css += open(os.path.join(HERE, self.b["theme"] + ".css"), encoding="utf-8").read()
         return f'<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{esc(self.b["title"])}</title><style>{css}</style></head><body>{cover}{title}{credits}{toc}{front}{chapters}{bonus}{about}{back}</body></html>'
 
 

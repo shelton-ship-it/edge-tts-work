@@ -14,10 +14,7 @@
  "year": 2026,
  "edition": "Edição digital 1.0",
  "cover_image": {
-  "q": "Millet The Angelus",
-  "must": "Millet",
-  "caption": "O Ângelus, Jean-François Millet",
-  "alt": []
+  "img": "angelus"
  },
  "disclaimer": "Este livro é um auxílio devocional. Não promete graças determinadas nem substitui o sacerdote, o médico, o psicólogo ou o advogado. As orações das novenas foram compostas para esta edição.",
  "about": {
@@ -147,10 +144,7 @@
      "prayer": "Santa Rita, ajudai-me a querer perdoar, mesmo que ainda não consiga sentir.",
      "gesture": "Reze uma Ave Maria por uma pessoa que o feriu.",
      "plate": {
-      "q": "Guido Reni Crucifixion",
-      "must": "Reni",
-      "caption": "A Crucificação, Guido Reni",
-      "alt": []
+      "img": "crucificado"
      }
     },
     {
@@ -177,10 +171,7 @@
      "prayer": "Jesus crucificado, recebei o que hoje me custa e dai-lhe sentido.",
      "gesture": "Ofereça um incômodo do dia por alguém que sofre mais.",
      "plate": {
-      "q": "Michelangelo Pieta",
-      "must": "Pieta",
-      "caption": "A Pietà, Michelangelo",
-      "alt": []
+      "img": "samaritano"
      }
     },
     {
@@ -213,21 +204,7 @@
    "fim": "Santa Rita, mulher de fé provada, apresentai a Deus o meu pedido e alcançai-me um coração que não desista. Que eu faça a minha parte e deixe a Deus a parte dele. Por Cristo, nosso Senhor. Amém.",
    "num": "I",
    "image": {
-    "q": "Saint Rita of Cascia painting",
-    "must": "rita",
-    "caption": "Santa Rita de Cássia",
-    "alt": [
-     {
-      "q": "Rita da Cascia santa dipinto",
-      "must": "rita",
-      "caption": "Santa Rita de Cássia"
-     },
-     {
-      "q": "Zurbaran Saint in prayer",
-      "must": "Zurbar",
-      "caption": "Santa em oração, Zurbarán"
-     }
-    ]
+    "img": "santa-rita"
    }
   },
   {
@@ -258,10 +235,7 @@
      "prayer": "Senhor, vinde morar em mim, também nas minhas dúvidas.",
      "gesture": "Escreva a pergunta que você quer fazer a Deus.",
      "plate": {
-      "q": "Rembrandt Christ in the Storm on the Sea of Galilee",
-      "must": "Rembrandt",
-      "caption": "Cristo na tempestade, Rembrandt",
-      "alt": []
+      "img": "tiberiades"
      }
     },
     {
@@ -288,10 +262,7 @@
      "prayer": "Senhor, fortalecei quem sofre e iluminai quem cuida.",
      "gesture": "Visite ou telefone a um doente.",
      "plate": {
-      "q": "Murillo Return of the Prodigal Son",
-      "must": "Murillo",
-      "caption": "O regresso do filho pródigo, Murillo",
-      "alt": []
+      "img": "ovelha"
      }
     },
     {
@@ -324,21 +295,7 @@
    "fim": "São Judas, amigo do Senhor, levai a ele a minha necessidade. Alcançai-me esperança para hoje e fidelidade para amanhã. Por Cristo, nosso Senhor. Amém.",
    "num": "II",
    "image": {
-    "q": "Saint Jude Thaddeus apostle painting",
-    "must": "Jud",
-    "caption": "São Judas Tadeu",
-    "alt": [
-     {
-      "q": "El Greco Saint Jude Thaddeus",
-      "must": "Greco",
-      "caption": "São Judas Tadeu, El Greco"
-     },
-     {
-      "q": "La Tour Saint Jude Thaddeus",
-      "must": "Tour",
-      "caption": "São Judas Tadeu, Georges de La Tour"
-     }
-    ]
+    "img": "judas"
    }
   },
   {
@@ -369,10 +326,7 @@
      "prayer": "Senhor, dai-me coragem de pedir desculpa.",
      "gesture": "Reconheça um erro diante de quem atingiu, com prudência.",
      "plate": {
-      "q": "Leonardo Virgin of the Rocks",
-      "must": "Leonardo",
-      "caption": "A Virgem dos Rochedos, Leonardo da Vinci",
-      "alt": []
+      "img": "anunciacao"
      }
     },
     {
@@ -399,10 +353,7 @@
      "prayer": "Senhor, dai-me a humildade de aceitar ajuda.",
      "gesture": "Afaste hoje uma ocasião concreta e fale com alguém.",
      "plate": {
-      "q": "Murillo Virgin and Child painting",
-      "must": "Murillo",
-      "caption": "A Virgem com o Menino, Murillo",
-      "alt": []
+      "img": "assuncao"
      }
     },
     {
@@ -435,21 +386,7 @@
    "fim": "Santa Maria, que soubestes dizer sim, ajudai-me a soltar o que me prende ao mal e a esperar com serenidade o que só o tempo de Deus desfaz. Por Cristo, nosso Senhor. Amém.",
    "num": "III",
    "image": {
-    "q": "Schmidtner Maria Knotenlöserin",
-    "must": "Knot",
-    "caption": "Maria Desatadora dos Nós, Johann Schmidtner",
-    "alt": [
-     {
-      "q": "Mary Untier of Knots painting",
-      "must": "Knot",
-      "caption": "Maria Desatadora dos Nós"
-     },
-     {
-      "q": "Murillo Virgin and Child painting",
-      "must": "Murillo",
-      "caption": "A Virgem com o Menino, Murillo"
-     }
-    ]
+    "img": "nos"
    }
   },
   {
@@ -480,10 +417,7 @@
      "prayer": "São José, protegei a minha família de todo mal.",
      "gesture": "Reze pelo nome de cada pessoa da casa.",
      "plate": {
-      "q": "La Tour Saint Joseph the Carpenter",
-      "must": "Tour",
-      "caption": "São José carpinteiro, Georges de La Tour",
-      "alt": []
+      "img": "prodigo"
      }
     },
     {
@@ -510,10 +444,7 @@
      "prayer": "São José, guardai os nossos filhos e orientai quem os educa.",
      "gesture": "Dê a um filho, sobrinho ou afilhado um tempo sem telefone.",
      "plate": {
-      "q": "Murillo Holy Family with a bird",
-      "must": "Murillo",
-      "caption": "A Sagrada Família do passarinho, Murillo",
-      "alt": []
+      "img": "criancas"
      }
     },
     {
@@ -546,16 +477,7 @@
    "fim": "São José, guarda fiel, velai pelos meus, pelo nosso pão e pelo nosso teto. Alcançai-nos honestidade, trabalho e paz. Por Cristo, nosso Senhor. Amém.",
    "num": "IV",
    "image": {
-    "q": "Guido Reni Saint Joseph with the Infant Jesus",
-    "must": "Reni",
-    "caption": "São José com o Menino, Guido Reni",
-    "alt": [
-     {
-      "q": "Saint Joseph and Child painting",
-      "must": "Joseph",
-      "caption": "São José com o Menino"
-     }
-    ]
+    "img": "sao-jose"
    }
   },
   {
@@ -586,10 +508,7 @@
      "prayer": "Espírito Santo, mostrai-me o caminho reto.",
      "gesture": "Antes de assinar ou prometer algo, ouça um conselho.",
      "plate": {
-      "q": "Caravaggio Calling of Saint Matthew",
-      "must": "Caravaggio",
-      "caption": "A vocação de São Mateus, Caravaggio",
-      "alt": []
+      "img": "mateus"
      }
     },
     {
@@ -616,10 +535,7 @@
      "prayer": "Senhor, fazei-me fiel no pouco.",
      "gesture": "Cumpra uma promessa esquecida.",
      "plate": {
-      "q": "Rembrandt Jacob wrestling with the Angel",
-      "must": "Rembrandt",
-      "caption": "Jacó e o anjo, Rembrandt",
-      "alt": []
+      "img": "jaco"
      }
     },
     {
@@ -652,21 +568,7 @@
    "fim": "Santo Expedito, testemunha corajosa, alcançai-me prontidão para obedecer a Deus e serenidade para esperar a sua hora. Por Cristo, nosso Senhor. Amém.",
    "num": "V",
    "image": {
-    "q": "Saint Expeditus image",
-    "must": "Exped",
-    "caption": "Santo Expedito",
-    "alt": [
-     {
-      "q": "Expeditus Heiliger",
-      "must": "Exped",
-      "caption": "Santo Expedito"
-     },
-     {
-      "q": "Guido Reni Saint Michael Archangel",
-      "must": "Reni",
-      "caption": "São Miguel Arcanjo, Guido Reni"
-     }
-    ]
+    "img": "santo-expedito"
    }
   },
   {
@@ -697,10 +599,7 @@
      "prayer": "Senhor, curai os corações partidos.",
      "gesture": "Conserte um objeto ou uma relação, um pouco.",
      "plate": {
-      "q": "Raphael Miraculous Draught of Fishes",
-      "must": "Raphael",
-      "caption": "A pesca milagrosa, Rafael",
-      "alt": []
+      "img": "pesca"
      }
     },
     {
@@ -727,10 +626,7 @@
      "prayer": "Senhor, dai-nos justiça e governantes retos.",
      "gesture": "Recuse uma pequena desonestidade.",
      "plate": {
-      "q": "Fra Angelico Coronation of the Virgin",
-      "must": "Angelico",
-      "caption": "A coroação da Virgem, Fra Angelico",
-      "alt": []
+      "img": "coroacao"
      }
     },
     {
@@ -763,16 +659,7 @@
    "fim": "Senhora Aparecida, mãe dos pobres e dos que esperam, pedi por nós. Que sejamos um povo de fé, justiça e paz. Por Cristo, nosso Senhor. Amém.",
    "num": "VI",
    "image": {
-    "q": "Nossa Senhora Aparecida pintura",
-    "must": "Aparecida",
-    "caption": "Nossa Senhora Aparecida",
-    "alt": [
-     {
-      "q": "Murillo Immaculate Conception",
-      "must": "Murillo",
-      "caption": "A Imaculada Conceição, Murillo"
-     }
-    ]
+    "img": "aparecida"
    }
   },
   {
@@ -803,10 +690,7 @@
      "prayer": "Senhor, lavai-me nas águas da vossa misericórdia.",
      "gesture": "Contemple um crucifixo por cinco minutos.",
      "plate": {
-      "q": "Carl Bloch Christus Consolator",
-      "must": "Bloch",
-      "caption": "Cristo consolador, Carl Bloch",
-      "alt": []
+      "img": "abencoa"
      }
     },
     {
@@ -833,10 +717,7 @@
      "prayer": "Jesus, vinde ao meu coração.",
      "gesture": "Visite o Santíssimo ou faça uma comunhão espiritual.",
      "plate": {
-      "q": "Caravaggio Incredulity of Saint Thomas",
-      "must": "Caravaggio",
-      "caption": "A incredulidade de São Tomé, Caravaggio",
-      "alt": []
+      "img": "tome"
      }
     },
     {
@@ -869,10 +750,7 @@
    "fim": "Coração de Jesus, fonte de vida, tende piedade de nós. Que o vosso amor me sustente, o vosso perdão me levante e a vossa vontade me conduza. Amém.",
    "num": "VII",
    "image": {
-    "q": "Pompeo Batoni Sacred Heart of Jesus",
-    "must": "Batoni",
-    "caption": "Sagrado Coração de Jesus, Pompeo Batoni",
-    "alt": []
+    "img": "coracao"
    }
   }
  ],
@@ -1110,5 +988,6 @@
     }
    ]
   }
- ]
+ ],
+ "credits_images_note": ""
 }

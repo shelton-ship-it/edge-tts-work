@@ -13,9 +13,7 @@
  "year": 2026,
  "edition": "Edição digital 1.0",
  "cover_image": {
-  "q": "Raphael Disputation of the Holy Sacrament",
-  "must": "Raphael",
-  "caption": "A disputa do Santíssimo Sacramento, Rafael"
+  "img": "coroacao"
  },
  "disclaimer": "Este livro é um auxílio de estudo, baseado na Sagrada Escritura, no Catecismo da Igreja Católica e na tradição da Igreja. Não substitui o Magistério nem a orientação de um sacerdote. As objeções são apresentadas como costumam ser ouvidas e não representam todos os cristãos de outras comunidades.",
  "about": {
@@ -273,9 +271,7 @@
       }
      ],
      "plate": {
-      "q": "Rembrandt Moses with the Ten Commandments",
-      "must": "Rembrandt",
-      "caption": "Moisés com as tábuas da Lei, Rembrandt"
+      "img": "moises"
      }
     },
     {
@@ -434,9 +430,7 @@
       }
      ],
      "plate": {
-      "q": "Rembrandt Apostle Paul",
-      "must": "Rembrandt",
-      "caption": "O apóstolo Paulo, Rembrandt"
+      "img": "tiberiades"
      }
     },
     {
@@ -545,9 +539,7 @@
     }
    ],
    "image": {
-    "q": "Caravaggio Saint Jerome Writing",
-    "must": "Caravaggio",
-    "caption": "São Jerônimo escrevendo, Caravaggio"
+    "img": "jeronimo"
    }
   },
   {
@@ -661,9 +653,7 @@
       }
      ],
      "plate": {
-      "q": "El Greco Saint Peter and Saint Paul",
-      "must": "Greco",
-      "caption": "São Pedro e São Paulo, El Greco"
+      "img": "pedro-paulo"
      }
     },
     {
@@ -926,9 +916,7 @@
       }
      ],
      "plate": {
-      "q": "Murillo The Good Shepherd",
-      "must": "Murillo",
-      "caption": "O Bom Pastor, Murillo"
+      "img": "ovelha"
      }
     },
     {
@@ -985,9 +973,7 @@
     }
    ],
    "image": {
-    "q": "Perugino Delivery of the Keys",
-    "must": "Perugino",
-    "caption": "A entrega das chaves, Perugino"
+    "img": "chaves"
    }
   },
   {
@@ -1105,9 +1091,7 @@
       }
      ],
      "plate": {
-      "q": "Velazquez Christ Crucified",
-      "must": "Vel",
-      "caption": "Cristo crucificado, Velázquez"
+      "img": "crucificado"
      }
     },
     {
@@ -1266,9 +1250,7 @@
       }
      ],
      "plate": {
-      "q": "Tissot The Sermon on the Mount",
-      "must": "Tissot",
-      "caption": "O Sermão da Montanha, James Tissot"
+      "img": "adultera"
      }
     },
     {
@@ -1377,9 +1359,7 @@
     }
    ],
    "image": {
-    "q": "Rembrandt Return of the Prodigal Son",
-    "must": "Rembrandt",
-    "caption": "O retorno do filho pródigo, Rembrandt"
+    "img": "prodigo"
    }
   },
   {
@@ -1545,9 +1525,7 @@
       }
      ],
      "plate": {
-      "q": "Verrocchio Baptism of Christ",
-      "must": "Verrocchio",
-      "caption": "O Batismo de Cristo, Verrocchio e Leonardo"
+      "img": "samaritano"
      }
     },
     {
@@ -1706,9 +1684,7 @@
       }
      ],
      "plate": {
-      "q": "Caravaggio Supper at Emmaus",
-      "must": "Caravaggio",
-      "caption": "A ceia em Emaús, Caravaggio"
+      "img": "mateus"
      }
     },
     {
@@ -1869,9 +1845,7 @@
     }
    ],
    "image": {
-    "q": "Leonardo da Vinci Last Supper",
-    "must": "Leonardo",
-    "caption": "A Última Ceia, Leonardo da Vinci"
+    "img": "ceia"
    }
   },
   {
@@ -1985,9 +1959,7 @@
       }
      ],
      "plate": {
-      "q": "Raphael Sistine Madonna",
-      "must": "Raphael",
-      "caption": "A Madona Sistina, Rafael"
+      "img": "oracao"
      }
     },
     {
@@ -2146,9 +2118,7 @@
       }
      ],
      "plate": {
-      "q": "Titian Assumption of the Virgin Frari",
-      "must": "Titian",
-      "caption": "A Assunção da Virgem, Ticiano"
+      "img": "assuncao"
      }
     },
     {
@@ -2307,16 +2277,12 @@
       }
      ],
      "plate": {
-      "q": "Veronese Wedding at Cana",
-      "must": "Veronese",
-      "caption": "As bodas de Caná, Veronese"
+      "img": "criancas"
      }
     }
    ],
    "image": {
-    "q": "Fra Angelico Annunciation",
-    "must": "Angelico",
-    "caption": "A Anunciação, Fra Angelico"
+    "img": "anunciacao"
    }
   },
   {
@@ -2482,9 +2448,7 @@
       }
      ],
      "plate": {
-      "q": "Raphael Transfiguration",
-      "must": "Raphael",
-      "caption": "A Transfiguração, Rafael"
+      "img": "pesca"
      }
     },
     {
@@ -2593,9 +2557,7 @@
     }
    ],
    "image": {
-    "q": "Fra Angelico Forerunners of Christ with Saints and Martyrs",
-    "must": "Angelico",
-    "caption": "Santos e mártires, Fra Angelico"
+    "img": "abencoa"
    }
   },
   {
@@ -2657,9 +2619,7 @@
       }
      ],
      "plate": {
-      "q": "Caravaggio Incredulity of Saint Thomas",
-      "must": "Caravaggio",
-      "caption": "A incredulidade de São Tomé, Caravaggio"
+      "img": "tome"
      }
     },
     {
@@ -2818,9 +2778,7 @@
       }
      ],
      "plate": {
-      "q": "Honthorst Adoration of the Shepherds",
-      "must": "Honthorst",
-      "caption": "A adoração dos pastores, Gerard van Honthorst"
+      "img": "pastores"
      }
     },
     {
@@ -2877,9 +2835,7 @@
     }
    ],
    "image": {
-    "q": "Millet The Angelus",
-    "must": "Millet",
-    "caption": "O Ângelus, Jean-François Millet"
+    "img": "angelus"
    }
   }
  ],

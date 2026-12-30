@@ -18,8 +18,8 @@ h2.dt { border: 0; margin: 1mm 0 2mm; padding: 0; font-size: 15pt; color: #5a152
 .hoje { text-align: left; font-size: 8.8pt; color: #5a1520; font-weight: 600; }
 .fecho { margin-top: 3mm; font-size: 7.8pt; letter-spacing: .1em; color: #8a6a1f; }
 .hist .hs { text-align: center; font-style: italic; color: var(--vinho); font-size: 11pt; margin-bottom: 3mm; }
-@page plate { margin: 0; @top-center{content:none} @bottom-center{content:none} }
-.plate { page: plate; break-before: page; width: 148mm; height: 210mm; background: #1c0a0e; position: relative; }
+@page full { margin: 0; @top-center{content:none} @bottom-center{content:none} }
+.full { page: full; break-before: page; width: 148mm; height: 210mm; background: #1c0a0e; position: relative; }
 .pw { position: absolute; left: 8mm; top: 10mm; width: 132mm; height: 176mm; }
 .pw img { width: 100%; height: 100%; object-fit: contain; }
 .pc { position: absolute; left: 10mm; right: 10mm; bottom: 9mm; text-align: center; color: #e3b341; font-style: italic; font-size: 9pt; }
@@ -28,3 +28,4 @@ h2.dt { border: 0; margin: 1mm 0 2mm; padding: 0; font-size: 15pt; color: #5a152
 /* orações de todos os dias: cabem numa só página */
 .plain .prayer { margin: 2mm 0; padding: 2mm 4mm; font-size: 9.2pt; line-height: 1.36; }
 .plain .prayer .pt { margin-bottom: .6mm; font-size: 8pt; }
+.open figure img { height: 112mm; }
